@@ -75897,6 +75897,211 @@ window.MOVIES = [
   "wikiquote": "The Curious Case of Benjamin Button (film)"
  },
  {
+  "slug": "tmdb-4538",
+  "tmdb": "4538",
+  "title": "The Darjeeling Limited",
+  "year": 2007,
+  "directors": [
+   "Wes Anderson"
+  ],
+  "cast": [
+   "Owen Wilson",
+   "Adrien Brody",
+   "Jason Schwartzman",
+   "Amara Karan",
+   "Wallace Wolodarsky",
+   "Waris Ahluwalia",
+   "Irrfan Khan",
+   "Barbet Schroeder",
+   "Camilla Rutherford",
+   "Bill Murray",
+   "Anjelica Huston",
+   "A. P. Singh",
+   "Kumar Pallana",
+   "Dalpat Singh",
+   "Trudy Mathis"
+  ],
+  "genres": [
+   "Adventure",
+   "Drama",
+   "Comedy"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 92,
+  "tagline": "I want us to be brothers again, like we used to be.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/hKJ513GbmTSmTXJU1uCXclh5Wkh.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/hKJ513GbmTSmTXJU1uCXclh5Wkh.jpg",
+   "https://image.tmdb.org/t/p/w1280/qNWSO46cXxXqIR7zKimGqgDudZh.jpg",
+   "https://image.tmdb.org/t/p/w1280/961whEpBogUiP8JWvacwR7WWrLD.jpg",
+   "https://image.tmdb.org/t/p/w1280/5Jb0aeSgLGpn31vY9fzaX9edtRc.jpg",
+   "https://image.tmdb.org/t/p/w1280/le4j9kEJQCkuUHxTwIVaED4TpKC.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/the-darjeeling-limited/",
+  "rating": 7.139,
+  "roles": [
+   {
+    "name": "Owen Wilson",
+    "character": "Francis",
+    "photo": "https://image.tmdb.org/t/p/w185/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
+   },
+   {
+    "name": "Adrien Brody",
+    "character": "Peter",
+    "photo": "https://image.tmdb.org/t/p/w185/1dBItgLFBNGEXnI48VvnnN2vFaX.jpg"
+   },
+   {
+    "name": "Jason Schwartzman",
+    "character": "Jack",
+    "photo": "https://image.tmdb.org/t/p/w185/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
+   },
+   {
+    "name": "Amara Karan",
+    "character": "Rita",
+    "photo": "https://image.tmdb.org/t/p/w185/7TmZdx6Z9C8E0gAWwfnXrYZQtgP.jpg"
+   },
+   {
+    "name": "Wallace Wolodarsky",
+    "character": "Brendan",
+    "photo": "https://image.tmdb.org/t/p/w185/a6npTg5wUQIHkyH17m5FPc9hJPV.jpg"
+   },
+   {
+    "name": "Waris Ahluwalia",
+    "character": "The Chief Steward",
+    "photo": "https://image.tmdb.org/t/p/w185/nQcDj3vBskmP6CfxxnMb0BGYOZK.jpg"
+   },
+   {
+    "name": "Irrfan Khan",
+    "character": "The Father",
+    "photo": "https://image.tmdb.org/t/p/w185/qkA9PpWJRw3rNjVkWfNZdwLvRZx.jpg"
+   },
+   {
+    "name": "Barbet Schroeder",
+    "character": "The Mechanic",
+    "photo": "https://image.tmdb.org/t/p/w185/1TPSTSKLasI6LEXR5Fk7YisEHla.jpg"
+   },
+   {
+    "name": "Camilla Rutherford",
+    "character": "Alice",
+    "photo": "https://image.tmdb.org/t/p/w185/rVoFC3VLv5JWsBN0mlyTLrF1Zg5.jpg"
+   },
+   {
+    "name": "Bill Murray",
+    "character": "The Businessman",
+    "photo": "https://image.tmdb.org/t/p/w185/nnCsJc9x3ZiG3AFyiyc3FPehppy.jpg"
+   },
+   {
+    "name": "Anjelica Huston",
+    "character": "Patricia",
+    "photo": "https://image.tmdb.org/t/p/w185/6hnYeHa7Rc1w1MmQ3JsLSIb7yCX.jpg"
+   },
+   {
+    "name": "A. P. Singh",
+    "character": "Taxi Driver",
+    "photo": null
+   },
+   {
+    "name": "Kumar Pallana",
+    "character": "Old Man",
+    "photo": "https://image.tmdb.org/t/p/w185/xmwvYrmg2DDvUH79Be54V7r905J.jpg"
+   },
+   {
+    "name": "Dalpat Singh",
+    "character": "Waiter",
+    "photo": null
+   },
+   {
+    "name": "Trudy Mathis",
+    "character": "German Lady #1",
+    "photo": null
+   },
+   {
+    "name": "Margot Gödrös",
+    "character": "German Lady #2",
+    "photo": null
+   },
+   {
+    "name": "Hitesh Sindi",
+    "character": "Electronics Vendor",
+    "photo": null
+   },
+   {
+    "name": "Kishen Lal",
+    "character": "Shoe Vendor",
+    "photo": null
+   },
+   {
+    "name": "Bhawani Sankar",
+    "character": "Pepper Spray Vendor",
+    "photo": null
+   },
+   {
+    "name": "Mukhtiar Bhai",
+    "character": "Pet Shop Vendor",
+    "photo": null
+   },
+   {
+    "name": "Suraj Kumar",
+    "character": "Shoeshine Boy",
+    "photo": null
+   },
+   {
+    "name": "Kapil Dubey",
+    "character": "Boy on Bicycle",
+    "photo": null
+   },
+   {
+    "name": "Mulchand Dedhia",
+    "character": "Engineer",
+    "photo": null
+   },
+   {
+    "name": "Dinesh Bishnoi",
+    "character": "Oldest Boy",
+    "photo": null
+   },
+   {
+    "name": "Mukesh Bishnoi",
+    "character": "Middle Boy",
+    "photo": null
+   },
+   {
+    "name": "Ramesh Bishnoi",
+    "character": "Youngest Boy",
+    "photo": null
+   },
+   {
+    "name": "Sriharsh Sharma",
+    "character": "Boy with Handkerchief",
+    "photo": null
+   },
+   {
+    "name": "Chanduram Bishnoi",
+    "character": "Village Elder",
+    "photo": null
+   },
+   {
+    "name": "Sajjanji Bishnoi",
+    "character": "Doctor",
+    "photo": null
+   },
+   {
+    "name": "Pukaram Bishnoi",
+    "character": "Old Man in Village",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Ah, bon soir. S'il vous plait, je voudrais un verre de lait au chocolat et une soupe de oignon et un sandwich avec... How do you say grilled cheese? Merci, exactement, merci beaucoup.",
+    "speaker": "Jack"
+   }
+  ],
+  "wikiquote": "The Darjeeling Limited"
+ },
+ {
   "slug": "tmdb-155",
   "tmdb": "155",
   "title": "The Dark Knight",
@@ -100805,6 +101010,214 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "Wonder (film)"
+ },
+ {
+  "slug": "tv-198178",
+  "kind": "tv",
+  "tmdb": "198178",
+  "title": "Wonder Man",
+  "year": 2026,
+  "directors": [
+   "Andrew Guest",
+   "Destin Daniel Cretton"
+  ],
+  "cast": [
+   "Yahya Abdul-Mateen II",
+   "Arian Moayed",
+   "X Mayo",
+   "Ben Kingsley",
+   "Julieta Ortega",
+   "Ashley Greene",
+   "Bechir Sylvain",
+   "Olivia Thirlby",
+   "Phumzile Sitole",
+   "Jon Abrahams",
+   "Kameron J Meadows",
+   "Earl Baylon",
+   "Makela Yepez",
+   "Amanda Reed",
+   "Peter Banifaz"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 35,
+  "seasons": 1,
+  "watchedSeasons": null,
+  "tagline": "He was born to play this role, but the spotlight reveals everything.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/ldz9THIHaV4orMsUrPT1nlQF51T.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/ldz9THIHaV4orMsUrPT1nlQF51T.jpg",
+   "https://image.tmdb.org/t/p/w1280/los8S8iCRn5Q7irl0LNAp6C6Gmz.jpg",
+   "https://image.tmdb.org/t/p/w1280/qcg0bvWTxFPQnYu6HUwaeOu5JhN.jpg",
+   "https://image.tmdb.org/t/p/w1280/52vXqTamLBw2VhaNRoyT6SamwfX.jpg",
+   "https://image.tmdb.org/t/p/w1280/3xdtP9D78ZFFBwIBXf3XWWQiqMB.jpg"
+  ],
+  "lb": "",
+  "rating": 7.079,
+  "roles": [
+   {
+    "name": "Yahya Abdul-Mateen II",
+    "character": "Simon Williams",
+    "photo": "https://image.tmdb.org/t/p/w185/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg"
+   },
+   {
+    "name": "Arian Moayed",
+    "character": "Agent Cleary",
+    "photo": "https://image.tmdb.org/t/p/w185/hYBqwt0HelUqgKSd1VDUAyvfDME.jpg"
+   },
+   {
+    "name": "X Mayo",
+    "character": "Janelle Jackson",
+    "photo": "https://image.tmdb.org/t/p/w185/7rmo3N6EOzsKxvlk78NJLjEboys.jpg"
+   },
+   {
+    "name": "Ben Kingsley",
+    "character": "Trevor Slattery",
+    "photo": "https://image.tmdb.org/t/p/w185/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg"
+   },
+   {
+    "name": "Julieta Ortega",
+    "character": "Melanie",
+    "photo": "https://image.tmdb.org/t/p/w185/ht1EOCdVgbJH9tbgGk5KescKfea.jpg"
+   },
+   {
+    "name": "Ashley Greene",
+    "character": "Ashley Greene",
+    "photo": "https://image.tmdb.org/t/p/w185/7crsfr0klw5iaYvZ3n9ps6RCIhp.jpg"
+   },
+   {
+    "name": "Bechir Sylvain",
+    "character": "Sanford",
+    "photo": "https://image.tmdb.org/t/p/w185/wpZZVoUR9IrtsdxsX6A7Rth6AXz.jpg"
+   },
+   {
+    "name": "Olivia Thirlby",
+    "character": "Vivian",
+    "photo": "https://image.tmdb.org/t/p/w185/x9ZlUX617wi9li2TJ5UuYpHzPfN.jpg"
+   },
+   {
+    "name": "Phumzile Sitole",
+    "character": "Lauren",
+    "photo": "https://image.tmdb.org/t/p/w185/l1s9oknuAwR8osuvVcoiN9ieKCz.jpg"
+   },
+   {
+    "name": "Jon Abrahams",
+    "character": "Frank Preminger",
+    "photo": "https://image.tmdb.org/t/p/w185/1gQkeDCmoJ3gjq7VbwvlYKKTKTz.jpg"
+   },
+   {
+    "name": "Kameron J Meadows",
+    "character": "Young Simon",
+    "photo": "https://image.tmdb.org/t/p/w185/fe725gGozRs6TGDYSwG2xMidgpK.jpg"
+   },
+   {
+    "name": "Earl Baylon",
+    "character": "Gaffer",
+    "photo": "https://image.tmdb.org/t/p/w185/m4uqcwo4GvSsN2DWYdTORh5wJ7x.jpg"
+   },
+   {
+    "name": "Makela Yepez",
+    "character": "Props",
+    "photo": "https://image.tmdb.org/t/p/w185/jGuJTgBFr0mXM52iZ05aw84MCp6.jpg"
+   },
+   {
+    "name": "Amanda Reed",
+    "character": "Linda the LP",
+    "photo": "https://image.tmdb.org/t/p/w185/5Mk1X7WTJgDrLu2OLcSIsdrbuV2.jpg"
+   },
+   {
+    "name": "Peter Banifaz",
+    "character": "First AD",
+    "photo": "https://image.tmdb.org/t/p/w185/fQXcGOpKU8mzkYNyzXrmtXP5In4.jpg"
+   },
+   {
+    "name": "Beth Stelling",
+    "character": "Writer",
+    "photo": "https://image.tmdb.org/t/p/w185/v3gfzW8TsIi0mNgayH0MsNKgKog.jpg"
+   },
+   {
+    "name": "Talha Ehtasham",
+    "character": "Kiran (Set PA)",
+    "photo": null
+   },
+   {
+    "name": "Doug Long",
+    "character": "Talent Agent",
+    "photo": "https://image.tmdb.org/t/p/w185/gmmcrMXlVl9VqSYDbBI9NVHsYIl.jpg"
+   },
+   {
+    "name": "Bilal Mir",
+    "character": "Bartender",
+    "photo": "https://image.tmdb.org/t/p/w185/ezZ30zfwHsm9hBc7EHgpYdvU6Tg.jpg"
+   },
+   {
+    "name": "A.J. Rafael",
+    "character": "Brian",
+    "photo": null
+   },
+   {
+    "name": "Iman Crosson",
+    "character": "Actor in Hallway",
+    "photo": "https://image.tmdb.org/t/p/w185/hLGY59jkk5B3E2Gw4pWDWvNy5S3.jpg"
+   },
+   {
+    "name": "Hollie Meyer",
+    "character": "Casting Assistant",
+    "photo": null
+   },
+   {
+    "name": "Jaspreet Sabrina Dosanjh",
+    "character": "Ruth Bakshi (voice)",
+    "photo": null
+   },
+   {
+    "name": "Ben Shields",
+    "character": "Interviewer",
+    "photo": "https://image.tmdb.org/t/p/w185/5KZzPCFgwvrzJMvBEP9OK8l8zzE.jpg"
+   },
+   {
+    "name": "Christian Jordan Brown",
+    "character": "Stunt Alien #1",
+    "photo": null
+   },
+   {
+    "name": "Shane Yan",
+    "character": "Stunt Alien #2",
+    "photo": null
+   },
+   {
+    "name": "Qiang Li",
+    "character": "Stunt Alien #4",
+    "photo": null
+   },
+   {
+    "name": "Joe Pantoliano",
+    "character": "Joe Pantoliano",
+    "photo": "https://image.tmdb.org/t/p/w185/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg"
+   },
+   {
+    "name": "Natsuko Ohama",
+    "character": "Trevor's Plane Seatmate",
+    "photo": "https://image.tmdb.org/t/p/w185/vbs957u45zcriZGYfUgeftk4YH0.jpg"
+   },
+   {
+    "name": "Billy Griffin",
+    "character": "Federal Agent",
+    "photo": "https://image.tmdb.org/t/p/w185/txxpTONKAFNmIjcGpOcIrcuiHll.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Our ideas about heroes and gods, they only get in the way. It's too difficult to comprehend them. So, let's get past them. Let's... Let's find the human underneath. I want you to see who you really are. I want us to explore the place between fiction and non-fiction.",
+    "speaker": "Von Kovak"
+   }
+  ],
+  "wikiquote": "Wonder Man (TV series)"
  },
  {
   "slug": "tmdb-297762",
