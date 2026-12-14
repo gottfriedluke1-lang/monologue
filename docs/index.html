@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monologue</title>
+<style>
+  :root {
+    --bg: #14171c; --panel: #1d2128; --panel2: #252a33; --line: #323843;
+    --text: #e6e8eb; --muted: #8b93a1; --accent: #e8b04a;
+    --hit: #3f9b5c; --near: #c99a2e; --miss: #3a404b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 20px 16px 60px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+  header h1 { margin: 0; font: 700 22px/1 Georgia, serif; letter-spacing: .04em; }
+  header h1 span { color: var(--accent); }
+  .day { color: var(--muted); font-size: 13px; }
+  header .sp { flex: 1; }
+  button { font: inherit; color: var(--text); background: var(--panel2); border: 1px solid var(--line);
+           border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+  button:hover { border-color: var(--muted); }
+  button.on { border-color: var(--accent); color: var(--accent); }
+  button.primary { background: var(--accent); color: #1a1a1a; border-color: var(--accent); font-weight: 600; }
+
+  /* screenplay page */
+  .script { background: #f4f1e8; color: #1e1e1e; margin: 18px auto; max-width: 640px; padding: 28px 40px 30px;
+            font: 15px/1.55 "Courier Prime", "Courier New", Courier, monospace; border-radius: 3px;
+            box-shadow: 0 6px 30px rgba(0,0,0,.45); max-height: 52vh; overflow: auto; }
+  .script .cue { text-align: center; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 6px; }
+  .script .cue.hidden { color: #9a958a; }
+  .script .lines { margin: 0 auto; max-width: 30em; white-space: pre-wrap; }
+  .result .body { min-width: 0; }               /* lets the cast row scroll instead of widening the page */
+  .castwrap { position: relative; margin-top: 6px; }
+  .cast { display: flex; gap: 10px; overflow-x: auto; padding: 10px 2px 8px; scroll-snap-type: x proximity;
+          scroll-behavior: smooth; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  .role { flex: 0 0 92px; text-align: center; font-size: 12px; line-height: 1.3; scroll-snap-align: start; }
+  .castwrap .arrow { position: absolute; top: 30px; z-index: 2; width: 34px; height: 34px; padding: 0; border-radius: 50%;
+                     font-size: 20px; line-height: 1; background: rgba(20,20,24,.85); }
+  .castwrap .arrow.l { left: -6px; } .castwrap .arrow.r { right: -6px; }
+  .castwrap .arrow[hidden] { display: none; }
+  .role img, .role .noimg { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: top;
+                            border: 2px solid var(--line); display: block; margin: 0 auto 6px; background: var(--panel2); }
+  .role .noimg { display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 18px; }
+  .role .who { font-weight: 600; }
+  .role .as { color: var(--muted); }
+  .role.speaking img, .role.speaking .noimg { border-color: var(--accent); }
+  .role .tag { color: var(--accent); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; margin-top: 2px; }
+  .tvtag { font-size: 10px; letter-spacing: .06em; padding: 1px 5px; border-radius: 4px; vertical-align: 2px;
+           border: 1px solid var(--muted); color: var(--muted); margin-left: 4px; }
+  .redact { background: #111; color: #111; border-radius: 2px; user-select: none; }
+
+  .guessbar { position: relative; max-width: 640px; margin: 0 auto; display: flex; gap: 8px; }
+  .guessbar input { flex: 1; font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line);
+                    border-radius: 6px; padding: 10px 12px; }
+  .guessbar input:focus { outline: none; border-color: var(--accent); }
+  .left { text-align: center; color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+  .left b { color: var(--text); }
+  .suggest { position: absolute; top: 100%; left: 0; right: 90px; z-index: 5; background: var(--panel2);
+             border: 1px solid var(--line); border-radius: 6px; margin-top: 4px; max-height: 280px; overflow: auto; }
+  .suggest div { padding: 7px 12px; cursor: pointer; }
+  .suggest div.sel, .suggest div:hover { background: var(--line); }
+  .suggest small { color: var(--muted); }
+
+  /* hints */
+  .hints { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; margin: 18px 0; }
+  .hint { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; min-height: 58px; }
+  .hint .k { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+  .hint.locked { opacity: .45; }
+  .hint.locked .v { color: var(--muted); font-size: 13px; }
+  .snapshot { margin: 0 0 18px; text-align: center; }
+  .snapshot img { max-width: 100%; border-radius: 8px; box-shadow: 0 6px 30px rgba(0,0,0,.5); }
+  .snapshot .k { color: var(--accent); font-size: 12px; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 6px; }
+
+  /* guess grid */
+  table { width: 100%; border-collapse: separate; border-spacing: 0 6px; }
+  th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; font-weight: 500; text-align: left; padding: 0 6px; }
+  td { padding: 8px; vertical-align: top; font-size: 13px; background: var(--miss); }
+  td:first-child { border-radius: 6px 0 0 6px; background: var(--panel2); font-weight: 600; font-size: 14px; }
+  td:last-child { border-radius: 0 6px 6px 0; }
+  td.hit { background: var(--hit); } td.near { background: var(--near); color: #1a1a1a; }
+  tr.win td { background: var(--hit); }
+  .arrow { font-weight: 700; margin-left: 4px; }
+  .chip { display: inline-block; background: var(--hit); border-radius: 4px; padding: 1px 6px; margin: 1px 2px 1px 0; }
+  td .dim { color: #c8ccd3; opacity: .65; }
+  td.near .dim { color: #1a1a1a; }
+  .known { background: var(--panel); border: 1px dashed var(--line); border-radius: 8px; padding: 10px 14px; margin: 8px 0 14px; font-size: 13px; color: var(--muted); }
+  .known b { color: var(--text); font-weight: 600; }
+
+  /* result */
+  .result { display: grid; grid-template-columns: 1fr; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 18px 0; }
+  .result > img { width: 100%; max-height: 340px; object-fit: cover; display: block; }
+  .result .body { padding: 16px 20px; }
+  .result h2 { margin: 0 0 4px; font: 700 24px Georgia, serif; }
+  .result .meta { color: var(--muted); }
+  .result .row { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .result a { color: var(--accent); }
+
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none; align-items: center; justify-content: center; z-index: 20; }
+  .modal.open { display: flex; }
+  .modal .box { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; width: min(440px, 92vw); max-height: 86vh; overflow: auto; }
+  .modal h3 { margin: 0 0 12px; }
+  .stats { display: flex; gap: 18px; text-align: center; margin-bottom: 14px; }
+  .stats div b { display: block; font-size: 24px; }
+  .stats div { font-size: 11px; color: var(--muted); }
+  .dist div { display: flex; align-items: center; gap: 6px; margin: 3px 0; font-size: 13px; }
+  .dist span.bar { background: var(--miss); padding: 1px 6px; text-align: right; min-width: 22px; border-radius: 3px; }
+  .dist span.bar.cur { background: var(--hit); }
+  .help li { margin: 4px 0; }
+  .empty { text-align: center; margin-top: 60px; color: var(--muted); }
+  .empty code { background: var(--panel2); padding: 2px 6px; border-radius: 4px; color: var(--text); }
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--text); color: var(--bg);
+           padding: 8px 14px; border-radius: 6px; font-weight: 600; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.show { opacity: 1; }
+  .foot { color: var(--muted); font-size: 12px; margin-top: 30px; text-align: center; }
+  .foot a { color: var(--muted); }
+  @media (max-width: 700px) {
+    .script { padding: 20px; }
+    .hide-sm { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>MONO<span>LOGUE</span></h1>
+    <div class="day" id="dayLabel"></div>
+    <div class="sp"></div>
+    <button id="modeDaily" class="on">Daily</button>
+    <button id="modeRandom">Random</button>
+    <button id="statsBtn" title="Stats">Stats</button>
+    <button id="helpBtn" title="How to play">?</button>
+  </header>
+  <main id="app"></main>
+  <div class="foot">Monologues from <a href="https://en.wikiquote.org" target="_blank">Wikiquote</a> (CC BY-SA) · Subtitles provided by <a href="https://opensubtitles.com" target="_blank">OpenSubtitles.com</a> · film data and stills from <a href="https://www.themoviedb.org" target="_blank">TMDB</a>.
+    This product uses the TMDB API but is not endorsed or certified by TMDB.</div>
+</div>
+
+<div class="modal" id="statsModal"><div class="box" id="statsBox"></div></div>
+<div class="modal" id="helpModal"><div class="box help">
+  <h3>How to play</h3>
+  <p>Every day a film or show you've watched is picked, and you get a monologue from it. Name it in <b>6 guesses</b>. You can only guess films and shows you've watched; shows are marked <span class="tvtag">TV</span>. For a show, Director means who created it, and runtime is per episode (it's only compared show to show).</p>
+  <p>Each guess is compared with the answer:</p>
+  <ul>
+    <li><b>Year</b> and <b>Runtime</b>: green if exact, yellow if close (within 5 years / 15 min); the arrow points toward the answer.</li>
+    <li><b>Director</b>, <b>Genres</b>, <b>Country</b>: green if they match exactly, yellow if some overlap.</li>
+    <li><b>Shared cast</b>: any actors your guess has in common with the answer.</li>
+  </ul>
+  <p>Genre and year are yours to work out from the grid. After 3 wrong guesses you learn who's speaking (or the lead actor, when the monologue came from subtitles and the speaker isn't known), after 4 the director and tagline, and on your final guess you get a still from the film. Words from the title are blacked out.</p>
+  <button class="primary" onclick="closeModals()">Got it</button>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<!-- the time stamp stops the browser from reusing an old copy after a rebuild -->
+<script>document.write('<script src="movies.js?v=' + Date.now() + '"><\/script><script src="schedule.js?v=' + Date.now() + '"><\/script>');</script>
+<script>
+// ------------------------------------------------------------------ settings
+const MAX_GUESSES = 6;
+const EPOCH = new Date(2026, 11, 2);          // Day #1
+const ORDER_SEED = "monologue";               // change to reshuffle the daily order
+// Clues unlocked after N wrong guesses. The snapshot always shows on the final guess.
+const HINTS = [
+  // monologues taken from subtitles often have no known speaker: then this clue names the lead actor
+  { after: 3, label: (m, mono) => mono.speaker ? "Spoken by" : "Starring",
+              value: (m, mono) => mono.speaker || m.cast[0] || "Unknown", cue: true },
+  { after: 4, label: m => isTV(m) ? "Created by" : "Director", value: m => m.directors.join(", ") || "Unknown" },
+  { after: 4, label: "Tagline",  value: m => m.tagline || "(none)" },
+];
+const YEAR_NEAR = 5, RUNTIME_NEAR = 15;
+
+// ------------------------------------------------------------------ data
+const ALL = (window.MOVIES || []).filter(m => m.title);
+const BY_SLUG = Object.fromEntries(ALL.map(m => [m.slug, m]));
+const POOL = ALL.filter(m => m.monologues && m.monologues.length).map(m => m.slug).sort();
+
+function hash(str) { let h = 1779033703 ^ str.length;
+  for (let i = 0; i < str.length; i++) { h = Math.imul(h ^ str.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; }
+  return () => { h = Math.imul(h ^ h >>> 16, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); return (h ^= h >>> 16) >>> 0; }; }
+function rng(seed) { let a = hash(seed)(); return () => { a |= 0; a = a + 0x6D2B79F5 | 0;
+  let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffled(arr, seed) { const r = rng(seed), a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+const today = new Date(); today.setHours(0, 0, 0, 0);
+const DAY_NUM = Math.round((today - EPOCH) / 864e5) + 1;
+// Every monologue of every film is its own daily puzzle, so a film comes back with a different speech.
+const PAIRS = POOL.flatMap(s => BY_SLUG[s].monologues.map((_, i) => ({ slug: s, mono: i })));
+const ORDER = shuffled(PAIRS, ORDER_SEED);
+const FILM_GAP_DAYS = 30;                     // a film won't be the answer again within this many days
+
+// The pool grows when new films are added, which reshuffles ORDER. So a day's puzzle is saved the
+// first time it's shown and never changes after that, and a monologue that was used isn't reused.
+function dailyPuzzle() {
+  const key = "daily:" + DAY_NUM;
+  const saved = store.get(key, null);
+  if (saved && BY_SLUG[saved.slug]) {
+    const mono = Math.min(saved.mono || 0, BY_SLUG[saved.slug].monologues.length - 1);
+    return { slug: saved.slug, mono, key, label: "Day #" + DAY_NUM, daily: true };
+  }
+  // schedule.js (from daily.py) fixes each day's puzzle, so your phone, PC and the morning push agree
+  const sch = (window.SCHEDULE || {})[DAY_NUM];
+  if (sch && BY_SLUG[sch.slug] && BY_SLUG[sch.slug].monologues && BY_SLUG[sch.slug].monologues[sch.mono]) {
+    store.set(key, { slug: sch.slug, mono: sch.mono, guesses: [], done: false });
+    return { slug: sch.slug, mono: sch.mono, key, label: "Day #" + DAY_NUM, daily: true };
+  }
+  const usedPairs = new Set(), recentFilms = new Set();
+  for (let i = 0; i < localStorage.length; i++) {
+    const m = localStorage.key(i).match(/^mono:daily:(\d+)$/);
+    if (!m || +m[1] === DAY_NUM) continue;
+    const s = store.get("daily:" + m[1], null);
+    if (!s || !s.slug) continue;
+    usedPairs.add(s.slug + "#" + (s.mono || 0));
+    if (DAY_NUM - +m[1] > 0 && DAY_NUM - +m[1] <= FILM_GAP_DAYS) recentFilms.add(s.slug);
+  }
+  const idx = ((DAY_NUM - 1) % ORDER.length + ORDER.length) % ORDER.length;
+  const rotated = ORDER.slice(idx).concat(ORDER.slice(0, idx));
+  const pick = rotated.find(p => !usedPairs.has(p.slug + "#" + p.mono) && !recentFilms.has(p.slug))
+            || rotated.find(p => !recentFilms.has(p.slug))       // every monologue used: start over
+            || rotated[0];
+  store.set(key, { slug: pick.slug, mono: pick.mono, guesses: [], done: false });
+  return { slug: pick.slug, mono: pick.mono, key, label: "Day #" + DAY_NUM, daily: true };
+}
+function randomPuzzle() {
+  const slug = POOL[Math.floor(Math.random() * POOL.length)];
+  const mono = Math.floor(Math.random() * BY_SLUG[slug].monologues.length);
+  return { slug, mono, key: "random", label: "Random", daily: false };
+}
+
+// ------------------------------------------------------------------ state
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem("mono:" + k)) ?? d; } catch { return d; } },
+  set(k, v) { localStorage.setItem("mono:" + k, JSON.stringify(v)); },
+};
+let puzzle, guesses, done;
+
+function start(p) {
+  puzzle = p;
+  const saved = p.daily ? store.get(p.key, null) : null;
+  guesses = saved ? saved.guesses : [];
+  done = saved ? saved.done : false;
+  render();
+}
+function save() { if (puzzle.daily) store.set(puzzle.key, { slug: puzzle.slug, mono: puzzle.mono, guesses, done }); }
+
+// ------------------------------------------------------------------ comparing
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+function overlap(a, b) { const B = new Set(b); return a.filter(x => B.has(x)); }
+function setCell(a, b) {
+  const o = overlap(a, b);
+  if (a.length && o.length === a.length && o.length === b.length) return "hit";
+  return o.length ? "near" : "";
+}
+function numCell(g, t, near) {
+  if (g == null || t == null) return { cls: "", arrow: "" };
+  if (g === t) return { cls: "hit", arrow: "" };
+  return { cls: Math.abs(g - t) <= near ? "near" : "", arrow: t > g ? "↑" : "↓" };
+}
+function compare(guess, target) {
+  return {
+    year: numCell(guess.year, target.year, YEAR_NEAR),
+    // a show's episode length says nothing about a film's runtime, so only compare like with like
+    runtime: isTV(guess) === isTV(target) ? numCell(guess.runtime, target.runtime, RUNTIME_NEAR) : { cls: "", arrow: "" },
+    director: setCell(guess.directors, target.directors),
+    genres: setCell(guess.genres, target.genres),
+    country: setCell(guess.countries, target.countries),
+    cast: overlap(guess.cast, target.cast),
+    sharedGenres: overlap(guess.genres, target.genres),
+  };
+}
+
+// ------------------------------------------------------------------ rendering
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+// Black out the film's title while the puzzle is being played: the whole title, each part of
+// "Title: Subtitle", and any title word that isn't an everyday word.
+const COMMON = new Set(("the a an of and in on at to for from with by is it its my me you your our his her their " +
+  "are was be all not no but or as this that what who how why when where part episode chapter vol volume " +
+  "one two three man men woman women girl boy day days night life love world story time new old big little " +
+  "good bad last first great best right get got will before after about out up down over into back there here " +
+  "now then just like real thing things home house guy guys kid kids ten").split(" "));
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function titleRegex(film) {
+  const t = film.title || "";
+  const parts = new Set([t, ...t.split(/\s*(?::|\s-\s|–|—)\s*/)]);
+  for (const w of t.split(/[^\p{L}\p{N}']+/u)) if (w.length >= 3 && !COMMON.has(w.toLowerCase())) parts.add(w);
+  const list = [...parts].map(p => p.trim()).filter(p => p.length >= 2).sort((a, b) => b.length - a.length);
+  if (!list.length) return null;
+  return new RegExp(`(?<![\\p{L}\\p{N}])(?:${list.map(reEsc).join("|")})(?:'s)?(?![\\p{L}\\p{N}])`, "giu");
+}
+const isTV = m => m.kind === "tv";
+const tvTag = m => isTV(m) ? ` <span class="tvtag">TV</span>` : "";
+const hintLabel =(x, m, mono) => typeof x.label === "function" ? x.label(m, mono) : x.label;
+function redact(text, film, on) {
+  const re = on && titleRegex(film);
+  if (!re) return esc(text);
+  let out = "", last = 0;
+  for (const m of String(text ?? "").matchAll(re)) {
+    out += esc(text.slice(last, m.index)) + `<span class="redact">${"█".repeat(m[0].length)}</span>`;
+    last = m.index + m[0].length;
+  }
+  return out + esc(text.slice(last));
+}
+
+function render() {
+  $("#dayLabel").textContent = puzzle.label + (puzzle.daily ? ` · ${today.toLocaleDateString(undefined, { month: "short", day: "numeric" })}` : "");
+  $("#modeDaily").classList.toggle("on", puzzle.daily);
+  $("#modeRandom").classList.toggle("on", !puzzle.daily);
+
+  const target = BY_SLUG[puzzle.slug];
+  const mono = target.monologues[puzzle.mono] || target.monologues[0];
+  const wrong = guesses.filter(g => g !== puzzle.slug).length;
+  const won = guesses.includes(puzzle.slug);
+  const shown = done ? 99 : wrong;
+  const cueRevealed = HINTS.some(h => h.cue && shown >= h.after);
+  const onFinal = !done && wrong === MAX_GUESSES - 1;
+
+  let h = `<div class="script"><div class="cue ${cueRevealed ? "" : "hidden"}">${cueRevealed ? redact(mono.speaker || "???", target, !done) : "? ? ?"}</div>
+    <div class="lines">${redact(mono.text, target, !done)}</div></div>`;
+
+  if (done) h += resultHTML(target, mono, won);
+  else h += `<div class="guessbar"><input id="guess" placeholder="Which film is this from?" autocomplete="off" autofocus>
+      <button class="primary" id="go">Guess</button><div class="suggest" id="suggest" hidden></div></div>
+      <div class="left"><b>${MAX_GUESSES - guesses.length}</b> guess${MAX_GUESSES - guesses.length === 1 ? "" : "es"} left${onFinal ? " · <b style='color:var(--accent)'>final guess, here's a still</b>" : ""}</div>`;
+
+  const still = (target.stills && (target.stills[1] || target.stills[0])) || target.backdrop;
+  if (onFinal) h += `<div class="snapshot" style="margin-top:16px"><div class="k">Scene still</div>${still
+      ? `<img src="${esc(still)}" alt="still from the film" referrerpolicy="no-referrer">`
+      : `<div class="hint">No still available, so here's the top-billed actor: <b>${esc(target.cast[0] || "unknown")}</b></div>`}</div>`;
+
+  h += `<div class="hints">` + HINTS.map(x => shown >= x.after
+      ? `<div class="hint"><div class="k">${hintLabel(x, target, mono)}</div><div class="v">${redact(x.value(target, mono), target, !done)}</div></div>`
+      : `<div class="hint locked"><div class="k">${hintLabel(x, target, mono)}</div><div class="v">after ${x.after} wrong guess${x.after > 1 ? "es" : ""}</div></div>`
+    ).join("") + `</div>`;
+
+  if (guesses.length) h += knownHTML(target) + gridHTML(target);
+  $("#app").innerHTML = h;
+  if (!done) wireInput();
+  wireCast();
+}
+
+function gridHTML(target) {
+  const rows = guesses.slice().reverse().map(slug => {
+    const g = BY_SLUG[slug], c = compare(g, target);
+    if (slug === puzzle.slug) return `<tr class="win"><td>${esc(g.title)}</td><td colspan="6">✓ That's it</td></tr>`;
+    const list = (arr, keep) => arr.map(x => keep.includes(x) ? `<b>${esc(x)}</b>` : `<span class="dim">${esc(x)}</span>`).join(", ") || "—";
+    return `<tr><td>${esc(g.title)}${tvTag(g)}</td>
+      <td class="${c.year.cls}">${g.year ?? "?"}<span class="arrow">${c.year.arrow}</span></td>
+      <td class="${c.director}">${esc(g.directors.join(", ")) || "—"}</td>
+      <td class="${c.genres}">${list(g.genres, c.sharedGenres)}</td>
+      <td class="${c.runtime.cls} hide-sm">${g.runtime ?? "?"}m${isTV(g) ? '<span class="dim">/ep</span>' : ""}<span class="arrow">${c.runtime.arrow}</span></td>
+      <td class="${c.country} hide-sm">${esc(g.countries.join(", ")) || "—"}</td>
+      <td class="${c.cast.length ? "near" : ""}">${c.cast.length ? c.cast.map(a => `<span class="chip">${esc(a)}</span>`).join("") : '<span class="dim">none</span>'}</td></tr>`;
+  }).join("");
+  return `<table><thead><tr><th>Guess</th><th>Year</th><th>Director</th><th>Genres</th><th class="hide-sm">Runtime</th><th class="hide-sm">Country</th><th>Shared cast</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+// what the guesses so far have proven, so you don't have to work it out from the grid
+function knownHTML(target) {
+  let lo = -Infinity, hi = Infinity;
+  const actors = new Set(), genres = new Set(); let director = null;
+  for (const slug of guesses) {
+    if (slug === puzzle.slug) continue;
+    const g = BY_SLUG[slug], c = compare(g, target);
+    if (g.year != null) { if (target.year > g.year) lo = Math.max(lo, g.year + 1); else if (target.year < g.year) hi = Math.min(hi, g.year - 1); else lo = hi = g.year; }
+    c.cast.forEach(a => actors.add(a)); c.sharedGenres.forEach(x => genres.add(x));
+    if (c.director === "hit") director = g.directors.join(", ");
+  }
+  const parts = [];
+  if (lo > -Infinity || hi < Infinity) parts.push(`Year <b>${lo === hi ? lo : (lo > -Infinity ? lo : "…") + "–" + (hi < Infinity ? hi : "…")}</b>`);
+  if (director) parts.push(`Director <b>${esc(director)}</b>`);
+  if (genres.size) parts.push(`Genres include <b>${esc([...genres].join(", "))}</b>`);
+  if (actors.size) parts.push(`Stars <b>${esc([...actors].join(", "))}</b>`);
+  return parts.length && !done ? `<div class="known">What you know: ${parts.join(" · ")}</div>` : "";
+}
+
+// Which cast member plays the speaker: "Mr. Potter" matches "Henry F. Potter", "George" matches "George Bailey".
+const NAME_FILLER = new Set("mr mrs ms miss dr sir lady lord the old young uncle aunt captain capt agent officer detective".split(" "));
+function speakerRole(t, mono) {
+  if (!mono.speaker || !t.roles) return -1;
+  const words = s => norm(s).replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length > 1 && !NAME_FILLER.has(w));
+  const want = words(mono.speaker);
+  if (!want.length) return -1;
+  const full = t.roles.findIndex(r => want.every(w => words(r.character).includes(w)));
+  return full >= 0 ? full : t.roles.findIndex(r => want.some(w => words(r.character).includes(w)));
+}
+function castHTML(t, mono) {
+  const roles = t.roles || t.cast.slice(0, 10).map(name => ({ name, character: "", photo: null }));
+  const sp = speakerRole(t, mono);
+  const line = mono.speaker
+    ? `Spoken by <b>${esc(mono.speaker)}</b>${sp >= 0 ? ` (${esc(roles[sp].name)})` : ""}.`
+    : mono.source === "subtitles" ? "Taken from the film's subtitles." : "";
+  const initials = n => n.split(/\s+/).map(w => w[0] || "").slice(0, 2).join("");
+  return `<div style="margin-top:8px">${line}</div>
+    <div class="castwrap"><button class="arrow l" aria-label="Scroll cast left" hidden>‹</button>
+    <button class="arrow r" aria-label="Scroll cast right" hidden>›</button>
+    <div class="cast">${roles.map((r, i) => `<div class="role${i === sp ? " speaking" : ""}">
+      ${r.photo ? `<img src="${esc(r.photo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<div class="noimg">${esc(initials(r.name))}</div>`}
+      <div class="who">${esc(r.name)}</div>${r.character ? `<div class="as">${esc(r.character)}</div>` : ""}
+      ${i === sp ? `<div class="tag">speaking</div>` : ""}</div>`).join("")}</div></div>`;
+}
+// Arrows and the mouse wheel move the cast row sideways; the arrows hide at either end.
+function wireCast() {
+  const wrap = document.querySelector(".castwrap");
+  if (!wrap) return;
+  const row = wrap.querySelector(".cast"), l = wrap.querySelector(".arrow.l"), r = wrap.querySelector(".arrow.r");
+  const update = () => {
+    l.hidden = row.scrollLeft <= 2;
+    r.hidden = row.scrollLeft + row.clientWidth >= row.scrollWidth - 2;
+  };
+  const page = dir => row.scrollBy({ left: dir * Math.max(row.clientWidth - 92, 92) });
+  l.onclick = () => page(-1);
+  r.onclick = () => page(1);
+  row.addEventListener("scroll", update, { passive: true });
+  row.addEventListener("wheel", e => {
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;          // trackpads already scroll sideways
+    const atEnd = e.deltaY > 0 ? row.scrollLeft + row.clientWidth >= row.scrollWidth - 2 : row.scrollLeft <= 2;
+    if (atEnd) return;                                              // let the page scroll once the row runs out
+    e.preventDefault();
+    row.scrollBy({ left: e.deltaY, behavior: "auto" });
+  }, { passive: false });
+  // the speaker may be far down the cast list: start the row with them in view
+  const sp = row.querySelector(".role.speaking");
+  if (sp && sp.offsetLeft + sp.offsetWidth > row.clientWidth) row.scrollLeft = sp.offsetLeft - 40;
+  update();
+  window.onresize = update;                                         // one handler, replaced on each render
+}
+
+function resultHTML(t, mono, won) {
+  const n = guesses.length;
+  return `<div class="result">${t.backdrop ? `<img src="${esc(t.backdrop)}" alt="" referrerpolicy="no-referrer">` : ""}
+    <div class="body"><div class="meta">${won ? `Got it in ${n}/${MAX_GUESSES}` : "Out of guesses. It was"}</div>
+    <h2>${esc(t.title)} <span class="meta" style="font-size:18px">(${t.year ?? "?"})</span></h2>
+    <div class="meta">${isTV(t)
+      ? `TV series${t.seasons ? ` · ${t.seasons} season${t.seasons > 1 ? "s" : ""}` : ""}${t.directors.length ? ` · created by ${esc(t.directors.join(", "))}` : ""} · ${esc(t.genres.join(", "))}${t.runtime ? ` · ${t.runtime} min episodes` : ""}`
+      : `${esc(t.directors.join(", "))} · ${esc(t.genres.join(", "))} · ${t.runtime ?? "?"} min`}</div>
+    ${castHTML(t, mono)}
+    <div class="row">${puzzle.daily ? `<button class="primary" onclick="share()">Share result</button>` : ""}
+      <button onclick="start(randomPuzzle())">Play a random one</button>
+      ${t.lb ? `<a href="${esc(t.lb)}" target="_blank">Letterboxd ↗</a>` : ""}
+      ${t.tmdb ? `<a href="https://www.themoviedb.org/${isTV(t) ? "tv" : "movie"}/${esc(t.tmdb)}" target="_blank">TMDB ↗</a>` : ""}
+      ${t.wikiquote ? `<a href="https://en.wikiquote.org/wiki/${encodeURIComponent(t.wikiquote.replace(/ /g, "_"))}" target="_blank">Wikiquote ↗</a>` : ""}</div></div></div>`;
+}
+
+// ------------------------------------------------------------------ input + autocomplete
+let sel = 0, matches = [];
+function wireInput() {
+  const input = $("#guess"), box = $("#suggest");
+  const show = () => {
+    const q = norm(input.value.trim());
+    if (!q) { box.hidden = true; matches = []; return; }
+    matches = ALL.filter(m => !guesses.includes(m.slug) && norm(m.title).includes(q))
+      .sort((a, b) => (norm(b.title).startsWith(q) - norm(a.title).startsWith(q)) || a.title.length - b.title.length)
+      .slice(0, 12);
+    sel = 0;
+    box.innerHTML = matches.map((m, i) => `<div data-i="${i}" class="${i === sel ? "sel" : ""}">${esc(m.title)}${tvTag(m)}</div>`).join("")
+      || `<div style="cursor:default;color:var(--muted)">Not in what you've watched</div>`;
+    box.hidden = false;
+  };
+  const highlight = () => [...box.children].forEach((d, i) => d.classList.toggle("sel", i === sel));
+  input.addEventListener("input", show);
+  input.addEventListener("keydown", e => {
+    if (e.key === "ArrowDown") { sel = Math.min(sel + 1, matches.length - 1); highlight(); e.preventDefault(); }
+    else if (e.key === "ArrowUp") { sel = Math.max(sel - 1, 0); highlight(); e.preventDefault(); }
+    else if (e.key === "Enter") { if (matches[sel]) guess(matches[sel].slug); }
+    else if (e.key === "Escape") box.hidden = true;
+  });
+  box.addEventListener("mousedown", e => { const d = e.target.closest("[data-i]"); if (d) { e.preventDefault(); guess(matches[+d.dataset.i].slug); } });
+  $("#go").onclick = () => { if (matches[sel]) guess(matches[sel].slug); else toast("Pick a film from the list"); };
+  input.focus();
+}
+
+function guess(slug) {
+  if (done || guesses.includes(slug)) return;
+  guesses.push(slug);
+  const won = slug === puzzle.slug;
+  if (won || guesses.length >= MAX_GUESSES) { done = true; if (puzzle.daily) recordStats(won); }
+  save(); render();
+  if (done) toast(won ? ["Genius!", "Brilliant!", "Great!", "Nice!", "Phew!", "Clutch!"][guesses.length - 1] : "Better luck tomorrow");
+}
+
+// ------------------------------------------------------------------ stats + share
+function recordStats(won) {
+  const s = store.get("stats", { played: 0, wins: 0, streak: 0, best: 0, dist: [0, 0, 0, 0, 0, 0], last: null });
+  if (s.lastDay === DAY_NUM) return;
+  s.played++; s.lastDay = DAY_NUM;
+  if (won) { s.wins++; s.dist[guesses.length - 1]++; s.streak = s.lastWin === DAY_NUM - 1 ? s.streak + 1 : 1; s.lastWin = DAY_NUM; s.best = Math.max(s.best, s.streak); }
+  else s.streak = 0;
+  store.set("stats", s);
+}
+function showStats() {
+  const s = store.get("stats", { played: 0, wins: 0, streak: 0, best: 0, dist: [0, 0, 0, 0, 0, 0] });
+  const mx = Math.max(1, ...s.dist), cur = done && guesses.includes(puzzle.slug) && puzzle.daily ? guesses.length - 1 : -1;
+  $("#statsBox").innerHTML = `<h3>Stats</h3><div class="stats">
+    <div><b>${s.played}</b>played</div><div><b>${s.played ? Math.round(100 * s.wins / s.played) : 0}</b>win %</div>
+    <div><b>${s.streak}</b>streak</div><div><b>${s.best}</b>best</div></div>
+    <div class="dist">${s.dist.map((n, i) => `<div>${i + 1}<span class="bar ${i === cur ? "cur" : ""}" style="width:${8 + 88 * n / mx}%">${n}</span></div>`).join("")}</div>
+    <p style="color:var(--muted);font-size:13px">${PAIRS.length} monologues from ${POOL.length} films in the daily rotation (${ALL.length} films you can guess).</p>
+    <button onclick="closeModals()">Close</button>`;
+  $("#statsModal").classList.add("open");
+}
+function share() {
+  const target = BY_SLUG[puzzle.slug];
+  const won = guesses.includes(puzzle.slug);
+  const rows = guesses.map(slug => {
+    if (slug === puzzle.slug) return "🟩🟩🟩🟩🟩";
+    const c = compare(BY_SLUG[slug], target), sq = k => k === "hit" ? "🟩" : k === "near" ? "🟨" : "⬛";
+    return sq(c.year.cls) + sq(c.director) + sq(c.genres) + sq(c.country) + (c.cast.length ? "🟨" : "⬛");
+  }).join("\n");
+  const text = `Monologue #${DAY_NUM} ${won ? guesses.length : "X"}/${MAX_GUESSES}\n\n${rows}`;
+  navigator.clipboard.writeText(text).then(() => toast("Copied to clipboard"), () => prompt("Copy this:", text));
+}
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 1800); }
+function closeModals() { document.querySelectorAll(".modal").forEach(m => m.classList.remove("open")); }
+document.querySelectorAll(".modal").forEach(m => m.addEventListener("click", e => { if (e.target === m) closeModals(); }));
+$("#statsBtn").onclick = showStats;
+$("#helpBtn").onclick = () => $("#helpModal").classList.add("open");
+$("#modeDaily").onclick = () => start(dailyPuzzle());
+$("#modeRandom").onclick = () => start(randomPuzzle());
+
+// ------------------------------------------------------------------ go
+if (!POOL.length) {
+  $("#app").innerHTML = `<div class="empty"><p>No films loaded yet.</p><p>Run <code>py build_pool.py YOUR_LETTERBOXD_USERNAME</code> in this folder, then reload.</p></div>`;
+} else {
+  start(dailyPuzzle());
+  if (!store.get("seenHelp", false)) { store.set("seenHelp", true); $("#helpModal").classList.add("open"); }
+}
+</script>
+</body>
+</html>

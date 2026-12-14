@@ -1,0 +1,20 @@
+name: Morning push
+
+on:
+  schedule:
+    # 7:20 AM New York time: 11:20 UTC in daylight time, 12:20 UTC in standard time.
+    # notify.py sends only from the run that lands in the 7 o'clock hour.
+    - cron: "20 11,12 * * *"
+  workflow_dispatch:     # "Run workflow" on the Actions tab sends one right away
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python notify.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
