@@ -8023,6 +8023,344 @@ window.MOVIES = [
   "wikiquote": "Barnyard (film)"
  },
  {
+  "slug": "tmdb-1560520",
+  "tmdb": "1560520",
+  "title": "Batman: Knightfall Part 1: Knightfall",
+  "year": 2026,
+  "directors": [
+   "Jeff Wamester"
+  ],
+  "cast": [
+   "Anson Mount",
+   "Michael Mando",
+   "Pablo Schreiber",
+   "Jeff Bennett",
+   "Luis Bermudez",
+   "Bruce Boxleitner",
+   "Jessica Camacho",
+   "Anthony Crivello",
+   "David Dastmalchian",
+   "Jason Flemyng",
+   "Jack Griffo",
+   "Jason Hightower",
+   "Adriana Isabel",
+   "Noah Mendes",
+   "Max Mittelman"
+  ],
+  "genres": [
+   "Animation",
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 79,
+  "tagline": null,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+   "https://image.tmdb.org/t/p/w1280/6c78xuvSoFLJkwlmx8Z2FGmMtzr.jpg",
+   "https://image.tmdb.org/t/p/w1280/mVSI9AjayLvbMyky8KPWCiGBCNS.jpg",
+   "https://image.tmdb.org/t/p/w1280/bwzP2VgpbCLcZeEFDwPGUpkZR6U.jpg",
+   "https://image.tmdb.org/t/p/w1280/bPuIY2nS5FY7TVEt2YlI6eCpIq3.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/batman-knightfall-part-1-knightfall/",
+  "rating": 8.975,
+  "roles": [
+   {
+    "name": "Anson Mount",
+    "character": "Batman / Bruce Wayne (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/A4YBdwnzJKRcZXfodjT4UalHOK9.jpg"
+   },
+   {
+    "name": "Michael Mando",
+    "character": "Bane (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/gvM2wG66bjEpiirdeQdyG9EzUfv.jpg"
+   },
+   {
+    "name": "Pablo Schreiber",
+    "character": "Jean-Paul Valley / Azrael (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/trKW3kwhwx4UeCNZg43A1x1h4Uv.jpg"
+   },
+   {
+    "name": "Jeff Bennett",
+    "character": "Ventriloquist / Scarface / Vincent (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/6Fq3Q1e0Oz0j2J2fnFSl7fKCHd9.jpg"
+   },
+   {
+    "name": "Luis Bermudez",
+    "character": "Catman / Doctor / Guard (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/cn1yzMsCrUatAqjDEIxTb8h38X9.jpg"
+   },
+   {
+    "name": "Bruce Boxleitner",
+    "character": "Commissioner Jim Gordon (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/fff4NtuRhJbKUrIHCo96X9XAh4z.jpg"
+   },
+   {
+    "name": "Jessica Camacho",
+    "character": "Renee Montoya (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/rmms55MpLdBWRDX8LLDTctgXUuA.jpg"
+   },
+   {
+    "name": "Anthony Crivello",
+    "character": "Franco Bertinelli / Priest / Prisoner (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/AmeKWIanHlHYEDXpDfySEk95Myo.jpg"
+   },
+   {
+    "name": "David Dastmalchian",
+    "character": "The Riddler (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
+   },
+   {
+    "name": "Jason Flemyng",
+    "character": "Mad Hatter (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/nYl0180ACnLzVlGbaAfuPtdGr9K.jpg"
+   },
+   {
+    "name": "Jack Griffo",
+    "character": "Robin / Tim Drake (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/tPXgQ7FRoN2SOxkDncLOjwSiPdH.jpg"
+   },
+   {
+    "name": "Jason Hightower",
+    "character": "The Riddler Henchman / Behemoth / Prisoner (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/wdNUd3qVk66VunB2wH9iYLqgxhk.jpg"
+   },
+   {
+    "name": "Adriana Isabel",
+    "character": "Bane's Mother (voice)",
+    "photo": null
+   },
+   {
+    "name": "Noah Mendes",
+    "character": "Boy Bane (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/9kgtQm9p5aj1FcvEjNi5XKb1mtR.jpg"
+   },
+   {
+    "name": "Max Mittelman",
+    "character": "Jason Todd / Cop (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/zQqiIgestpxssPrUXQXkY2Sq0y8.jpg"
+   },
+   {
+    "name": "Andrew Morgado",
+    "character": "Victor Zsasz / Book Man / Cop (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/or0uFYnXsFs5td9GYRukUN56sRy.jpg"
+   },
+   {
+    "name": "Bayardo De Murguia",
+    "character": "Warden / Henchman (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/lk9A9gi6l1jqPh6gA52NleRil3q.jpg"
+   },
+   {
+    "name": "Toks Olagundoye",
+    "character": "Shondra Kinsolving (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/2tKnfTA0gh6QnTcHb18hj8o70uG.jpg"
+   },
+   {
+    "name": "Stephen Oyoung",
+    "character": "Chen (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/oMdNxSd8cSZaYhpaDkaYQ40Z5o0.jpg"
+   },
+   {
+    "name": "Bill Rogers",
+    "character": "Gino / Tony / Guard (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/bXxSUzXNSV5WR46ZL2bGmX7leSM.jpg"
+   },
+   {
+    "name": "Simon Templeman",
+    "character": "Alfred Pennyworth (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/g0c8inA8Kboiqr6uGRq4gcesrK5.jpg"
+   },
+   {
+    "name": "Mick Wingert",
+    "character": "Harvey Bullock / Prisoner (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/2Apga68BihekhCSPHNk5pXqC5Gq.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Mr. Wayne, we both know you understand. You may have all of your board, the media, whatever debutante you take out on the town fooled. But I've been listening to you for a few days, and I know how intelligent you are. I know the mask you put on for those around you. I'm here because I thought you might be able to help me with some of my physical issues. No. You're here because your surrogate father said he'd quit if you didn't find help. I want to help you, Mr. Wayne. And in order for me to help, I need to know what and who I'm helping.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Right now, we're all that stands between those inmates and the fall of Gotham. Well, maybe we should ask Jean-Paul for help. His training is coming along and he hasn't had an outburst in-- I told you, he's a bomb that needs to be defused. The only reason he's in the cave is that we have a chance to help him where no one else would. We just need to keep an eye on him, to give him purpose, to show him his skills can be a blessing instead of a curse.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "I'm not staying here. Master Bruce wanted you to stay in the Batcave. He didn't say stay in the Batcave. He said, \"Figure out how Arkham exploded with Jean-Paul.\" And that's exactly what we're gonna do. I don't think Master Bruce will take kindly to your semantic loophole. If Batman's gonna push himself to the edge, I have to try to help him as best I can. I need to check out the bomb site in person. I'll be careful, I promise.",
+    "speaker": null,
+    "source": "subtitles"
+   }
+  ],
+  "wikiquote": null
+ },
+ {
+  "slug": "tmdb-1389765",
+  "tmdb": "1389765",
+  "title": "Batman: Knightfall Part 2: Knightquest",
+  "year": 2026,
+  "directors": [
+   "Jeff Wamester"
+  ],
+  "cast": [
+   "Anson Mount",
+   "Michael Mando",
+   "Pablo Schreiber",
+   "Bruce Boxleitner",
+   "Jessica Camacho",
+   "Darin De Paul",
+   "Alex Désert",
+   "Jason Flemyng",
+   "Jack Griffo",
+   "Paul Guyet",
+   "Chukwudi Iwuji",
+   "Toks Olagundoye",
+   "Rebecca Riedy",
+   "Andrew Russell",
+   "Keith Silverstein"
+  ],
+  "genres": [
+   "Animation",
+   "Action",
+   "Adventure"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 76,
+  "tagline": null,
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+   "https://image.tmdb.org/t/p/w1280/jOvZD4VpU4Wx4XmNG2uTDNjUdDT.jpg",
+   "https://image.tmdb.org/t/p/w1280/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
+   "https://image.tmdb.org/t/p/w1280/vi9zyqaHrMT9GsVPIRCvdZaNmSj.jpg",
+   "https://image.tmdb.org/t/p/w1280/AwjIhUpfVb4RTdpvVPRvjNcJTgv.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/batman-knightfall-part-2-knightquest/",
+  "rating": 8.1,
+  "roles": [
+   {
+    "name": "Anson Mount",
+    "character": "Batman / Bruce Wayne (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/A4YBdwnzJKRcZXfodjT4UalHOK9.jpg"
+   },
+   {
+    "name": "Michael Mando",
+    "character": "Bane (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/gvM2wG66bjEpiirdeQdyG9EzUfv.jpg"
+   },
+   {
+    "name": "Pablo Schreiber",
+    "character": "Azrael / Jean-Paul Valley (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/trKW3kwhwx4UeCNZg43A1x1h4Uv.jpg"
+   },
+   {
+    "name": "Bruce Boxleitner",
+    "character": "Commissioner Jim Gordon (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/fff4NtuRhJbKUrIHCo96X9XAh4z.jpg"
+   },
+   {
+    "name": "Jessica Camacho",
+    "character": "Renee Montoya (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/rmms55MpLdBWRDX8LLDTctgXUuA.jpg"
+   },
+   {
+    "name": "Darin De Paul",
+    "character": "Two-Face / William Clay / Cab Driver (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/vGzewVsLWtXyEU7X3iNdjWEd6y9.jpg"
+   },
+   {
+    "name": "Alex Désert",
+    "character": "Akumu / Lucius Fox / Paramedic (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/iz5fLxrOTKYUkpUmGXgVfCfIZxn.jpg"
+   },
+   {
+    "name": "Jason Flemyng",
+    "character": "Saint Dumas (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/nYl0180ACnLzVlGbaAfuPtdGr9K.jpg"
+   },
+   {
+    "name": "Jack Griffo",
+    "character": "Robin / Tim Drake (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/tPXgQ7FRoN2SOxkDncLOjwSiPdH.jpg"
+   },
+   {
+    "name": "Paul Guyet",
+    "character": "Anarky / Mayor Krol / Bartender (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/fPIagPjIFfv16VpgPK0521G0zip.jpg"
+   },
+   {
+    "name": "Chukwudi Iwuji",
+    "character": "Benedict Asp (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/5JILtFNmAmA8T4gRQrO5sn8krDv.jpg"
+   },
+   {
+    "name": "Toks Olagundoye",
+    "character": "Shondra Kinsolving / Zambesi Woman (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/2tKnfTA0gh6QnTcHb18hj8o70uG.jpg"
+   },
+   {
+    "name": "Rebecca Riedy",
+    "character": "Paramedic / Police Dispatcher (voice)",
+    "photo": null
+   },
+   {
+    "name": "Andrew Russell",
+    "character": "Nightwing / Dick Grayson / Goon / Mercenary (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/1XpxBqOfZOJOKzOMLhjTcvdDpRX.jpg"
+   },
+   {
+    "name": "Keith Silverstein",
+    "character": "The Tallyman / Cashier / Thug (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/eVdUcExD9N57knSIa8kmoSnVibd.jpg"
+   },
+   {
+    "name": "Brent Spiner",
+    "character": "Jonas 'The Forger' (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/wHaOTfxOEKOPssDYaSSB5zenml4.jpg"
+   },
+   {
+    "name": "Simon Templeman",
+    "character": "Alfred Pennyworth (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/g0c8inA8Kboiqr6uGRq4gcesrK5.jpg"
+   },
+   {
+    "name": "Myrna Velasco",
+    "character": "Dispatch / Executive Assistant / TV Newscaster (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/phsTZL5kHzqpOwJIWhwa7wvNgYS.jpg"
+   },
+   {
+    "name": "Mick Wingert",
+    "character": "Harvey Bullock / Tweedle Dee / Tweedle Dum (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/2Apga68BihekhCSPHNk5pXqC5Gq.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "You mustn't torture yourself, sir. I'm not brooding, Alfred. I'm studying the crime scene. There's nothing more you could have done. There's a great deal I could have done. I was a fool to assume I was the target here. Now Shondra's paying the price for my incompetence. I'll alert Jean-Paul and Timothy. They'll get on her trail immediately. Alfred, this is investigative work, and they have their hands full just keeping a lid on Gotham. I'll handle this myself. It shan't be easy. Those mercenaries were professionals.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "That's just it, Alfred. There is no Shondra Kinsolving. In researching why anyone would want to kidnap her, I discovered that there was no record of Shondra before five years ago. Then suddenly, every database, social security, DMV, IRS, school records, there she is, her whole life. Apparently legit, but a complete fabrication. I looked into her past before hiring her, sir. Not your fault, Alfred. It was a perfectly constructed lie, and there aren't many forgers who can pull that off.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Then I shall drop all pretense, Mr. Asp. I am a rich man with many enemies. I would like it very much if they, let's say, mmm, sickened and died. From what I've heard from anonymous sources, you're the man for the job. You'd find me very generous. Well, Sir Hemingford, you've shown great resourcefulness and tenacity in finding me. Let me just check my availability",
+    "speaker": null,
+    "source": "subtitles"
+   }
+  ],
+  "wikiquote": null
+ },
+ {
   "slug": "tmdb-40662",
   "tmdb": "40662",
   "title": "Batman: Under the Red Hood",
@@ -9792,6 +10130,205 @@ window.MOVIES = [
     "source": "subtitles"
    }
   ],
+  "wikiquote": null
+ },
+ {
+  "slug": "tmdb-1452168",
+  "tmdb": "1452168",
+  "title": "Behemoth!",
+  "year": 2026,
+  "directors": [
+   "Tony Gilroy"
+  ],
+  "cast": [
+   "Pedro Pascal",
+   "Olivia Wilde",
+   "Eva Victor",
+   "Will Arnett",
+   "Erik Griffin",
+   "Kaya Ralls",
+   "Alexa Swinton",
+   "JoBeth Williams",
+   "Hank Azaria",
+   "Margarita Levieva",
+   "Thomas Kretschmann",
+   "Matthew Lillard",
+   "Alia Shawkat",
+   "Vincent Oppido",
+   "Aidan Laprete"
+  ],
+  "genres": [
+   "Music",
+   "Drama"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 127,
+  "tagline": "A life. In pieces.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+   "https://image.tmdb.org/t/p/w1280/6Slr93mtWhQ55Ps6yLVqXrYQB2.jpg",
+   "https://image.tmdb.org/t/p/w1280/nywscXKqGMKvOkeLtzhNYJwaJH3.jpg",
+   "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+   "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/behemoth-2026/",
+  "rating": 6.948,
+  "roles": [
+   {
+    "name": "Pedro Pascal",
+    "character": "Alex Serian",
+    "photo": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+   },
+   {
+    "name": "Olivia Wilde",
+    "character": "Carol Spedding",
+    "photo": "https://image.tmdb.org/t/p/w185/uNJOdMesDWGiv5Y3O10D2Axu3Es.jpg"
+   },
+   {
+    "name": "Eva Victor",
+    "character": "Nadia Hynes",
+    "photo": "https://image.tmdb.org/t/p/w185/nlEirkGOQPVUVgNzIqEJysnt70q.jpg"
+   },
+   {
+    "name": "Will Arnett",
+    "character": "Andy Serian",
+    "photo": "https://image.tmdb.org/t/p/w185/cXupYqk2ERP13XBkw816skYdVDO.jpg"
+   },
+   {
+    "name": "Erik Griffin",
+    "character": "Bobby Royster",
+    "photo": "https://image.tmdb.org/t/p/w185/1YxirENyYn87iteQDQNiIZvkT.jpg"
+   },
+   {
+    "name": "Kaya Ralls",
+    "character": "Bronte",
+    "photo": "https://image.tmdb.org/t/p/w185/ocbRqyzn2BNOE4qWeFFUmFG0HSw.jpg"
+   },
+   {
+    "name": "Alexa Swinton",
+    "character": "Viviana Glenn",
+    "photo": "https://image.tmdb.org/t/p/w185/tSmHfRNqZNqBGH1FD43C1SYL3W4.jpg"
+   },
+   {
+    "name": "JoBeth Williams",
+    "character": "Ginnie Serian",
+    "photo": "https://image.tmdb.org/t/p/w185/nL9ZdnI50y1yRVvmz0P61TxjZsF.jpg"
+   },
+   {
+    "name": "Hank Azaria",
+    "character": "Peter Serian",
+    "photo": "https://image.tmdb.org/t/p/w185/yFDw4b0jucuFWNnGcBPfpYUtn16.jpg"
+   },
+   {
+    "name": "Margarita Levieva",
+    "character": "Marika",
+    "photo": "https://image.tmdb.org/t/p/w185/7rSf7C5oKuvjgEBfe2GVv064Le.jpg"
+   },
+   {
+    "name": "Thomas Kretschmann",
+    "character": "Timo",
+    "photo": "https://image.tmdb.org/t/p/w185/7M0P39a3CVA22dJyv5YQEkTThU7.jpg"
+   },
+   {
+    "name": "Matthew Lillard",
+    "character": "Dennis Glenn",
+    "photo": "https://image.tmdb.org/t/p/w185/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
+   },
+   {
+    "name": "Alia Shawkat",
+    "character": "Dr. Lau",
+    "photo": "https://image.tmdb.org/t/p/w185/kcTFBrPSQkenbPK76Iwj49c3Dku.jpg"
+   },
+   {
+    "name": "Vincent Oppido",
+    "character": "Lee Rydell",
+    "photo": "https://image.tmdb.org/t/p/w185/pPCqw0NDkZRppCkkD31ls7kDzMF.jpg"
+   },
+   {
+    "name": "Aidan Laprete",
+    "character": "Pushy",
+    "photo": "https://image.tmdb.org/t/p/w185/ipfzLeDycmV9qqpiyN4yzGj8Ure.jpg"
+   },
+   {
+    "name": "Eden Epstein",
+    "character": "Theresa",
+    "photo": "https://image.tmdb.org/t/p/w185/6ZYbrwHUR3VyGeWx7obPKDASGCJ.jpg"
+   },
+   {
+    "name": "Miles Anderson",
+    "character": "Harold",
+    "photo": "https://image.tmdb.org/t/p/w185/i4VFdmtrRrQoagTlHHlC1klwJAE.jpg"
+   },
+   {
+    "name": "Zlatko Burić",
+    "character": "Milos Riga",
+    "photo": "https://image.tmdb.org/t/p/w185/2b9ErKvUwblnByewNMXqBtFEIzQ.jpg"
+   },
+   {
+    "name": "Kate Lyn Sheil",
+    "character": "Darcee",
+    "photo": "https://image.tmdb.org/t/p/w185/hsdhRIGxyD4fi7b9Xp90qUTmDRB.jpg"
+   },
+   {
+    "name": "Stephanie Sigman",
+    "character": "Toya",
+    "photo": "https://image.tmdb.org/t/p/w185/7jSt9h30UV0S2GDZpzt8xNq2GVQ.jpg"
+   },
+   {
+    "name": "Abby Quinn",
+    "character": "Dorys Glenn",
+    "photo": "https://image.tmdb.org/t/p/w185/rvBCOVLxkk83JXfOZPrltq4mTXK.jpg"
+   },
+   {
+    "name": "Abe Farrelly",
+    "character": "Quinn",
+    "photo": "https://image.tmdb.org/t/p/w185/zXpkKupbssBbqdadRoxFVglk4Nc.jpg"
+   },
+   {
+    "name": "Piotr Michael",
+    "character": "Johnny Carson (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/A1ph4jVLA1sQmpYOSZ3X0DdQvQs.jpg"
+   },
+   {
+    "name": "Amanda Reed",
+    "character": "Dr. Rhonda",
+    "photo": "https://image.tmdb.org/t/p/w185/5Mk1X7WTJgDrLu2OLcSIsdrbuV2.jpg"
+   },
+   {
+    "name": "Joe Adler",
+    "character": "Zander",
+    "photo": "https://image.tmdb.org/t/p/w185/bsle7zqj6HBs6NYstkwDwQY7EEf.jpg"
+   },
+   {
+    "name": "Adam Rose",
+    "character": "Husband",
+    "photo": "https://image.tmdb.org/t/p/w185/1K7sngqZt1dVe5yyVu91yLUdlW2.jpg"
+   },
+   {
+    "name": "Max Adler",
+    "character": "Host",
+    "photo": "https://image.tmdb.org/t/p/w185/tOW5l3r73G6odIZsAKNgRUhFkMI.jpg"
+   },
+   {
+    "name": "Brandon Wardell",
+    "character": "Doorman",
+    "photo": "https://image.tmdb.org/t/p/w185/lzi11UJE5mj9EYYojC73c5nXXZZ.jpg"
+   },
+   {
+    "name": "Bam Hall",
+    "character": "Dallas Bartender",
+    "photo": null
+   },
+   {
+    "name": "Alex Coleman",
+    "character": "Vlogger #1",
+    "photo": null
+   }
+  ],
+  "monologues": [],
   "wikiquote": null
  },
  {
