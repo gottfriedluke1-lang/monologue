@@ -35315,6 +35315,226 @@ window.MOVIES = [
   "wikiquote": "Hereditary (film)"
  },
  {
+  "slug": "tmdb-771",
+  "tmdb": "771",
+  "title": "Home Alone",
+  "year": 1990,
+  "directors": [
+   "Chris Columbus"
+  ],
+  "cast": [
+   "Macaulay Culkin",
+   "Joe Pesci",
+   "Daniel Stern",
+   "John Heard",
+   "Roberts Blossom",
+   "Catherine O'Hara",
+   "Angela Goethals",
+   "Devin Ratray",
+   "Gerry Bamman",
+   "Hillary Wolf",
+   "John Candy",
+   "Larry Hankin",
+   "Michael C. Maronna",
+   "Kristin Minter",
+   "Diana Rein"
+  ],
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 103,
+  "tagline": "A family comedy without the family.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+   "https://image.tmdb.org/t/p/w1280/ySmjHc3LZd4VmmIa6sgwkMIm6xl.jpg",
+   "https://image.tmdb.org/t/p/w1280/vaVaNrscmsG8CUKYxiwZGFNqGJo.jpg",
+   "https://image.tmdb.org/t/p/w1280/en9bAOhdPXZJfx2xTf1WL5d1T5v.jpg",
+   "https://image.tmdb.org/t/p/w1280/6uLhSLXzB1ooJ3522ydrBZ2Hh0W.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/home-alone/",
+  "rating": 7.482,
+  "roles": [
+   {
+    "name": "Macaulay Culkin",
+    "character": "Kevin",
+    "photo": "https://image.tmdb.org/t/p/w185/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg"
+   },
+   {
+    "name": "Joe Pesci",
+    "character": "Harry",
+    "photo": "https://image.tmdb.org/t/p/w185/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
+   },
+   {
+    "name": "Daniel Stern",
+    "character": "Marv",
+    "photo": "https://image.tmdb.org/t/p/w185/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
+   },
+   {
+    "name": "John Heard",
+    "character": "Peter",
+    "photo": "https://image.tmdb.org/t/p/w185/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
+   },
+   {
+    "name": "Roberts Blossom",
+    "character": "Marley",
+    "photo": "https://image.tmdb.org/t/p/w185/CP19Dvjvx2xSrkyJQEdmAC4wug.jpg"
+   },
+   {
+    "name": "Catherine O'Hara",
+    "character": "Kate",
+    "photo": "https://image.tmdb.org/t/p/w185/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg"
+   },
+   {
+    "name": "Angela Goethals",
+    "character": "Linnie",
+    "photo": "https://image.tmdb.org/t/p/w185/uX0ZLfklHtIk4IHZqduEvlOiNBL.jpg"
+   },
+   {
+    "name": "Devin Ratray",
+    "character": "Buzz",
+    "photo": "https://image.tmdb.org/t/p/w185/uQAINK3xU0SdJXupMtdxzwGc4CS.jpg"
+   },
+   {
+    "name": "Gerry Bamman",
+    "character": "Uncle Frank",
+    "photo": "https://image.tmdb.org/t/p/w185/hiMgT6OYvmdgz758vbw4y9iEAns.jpg"
+   },
+   {
+    "name": "Hillary Wolf",
+    "character": "Megan",
+    "photo": "https://image.tmdb.org/t/p/w185/80kzfDHcFnolZaX08MTkdxVGrm9.jpg"
+   },
+   {
+    "name": "John Candy",
+    "character": "Gus Polinski",
+    "photo": "https://image.tmdb.org/t/p/w185/uvLWbMDE6UfWNF5tfrsrC9NqeEA.jpg"
+   },
+   {
+    "name": "Larry Hankin",
+    "character": "Officer Balzak",
+    "photo": "https://image.tmdb.org/t/p/w185/2uR8SZ9geiSQOpBhKrerh9qY7CX.jpg"
+   },
+   {
+    "name": "Michael C. Maronna",
+    "character": "Jeff",
+    "photo": "https://image.tmdb.org/t/p/w185/vLmaPosdi7sLutyg5QkJHceRY5F.jpg"
+   },
+   {
+    "name": "Kristin Minter",
+    "character": "Heather",
+    "photo": "https://image.tmdb.org/t/p/w185/9GFNP3LnCJ6KNK8PnZ5btbCJqXC.jpg"
+   },
+   {
+    "name": "Diana Rein",
+    "character": "Sondra",
+    "photo": "https://image.tmdb.org/t/p/w185/r8zvOGEx3XYBgvzudBo5888LgsH.jpg"
+   },
+   {
+    "name": "Jedidiah Cohen",
+    "character": "Rod",
+    "photo": "https://image.tmdb.org/t/p/w185/m3xXaao4ZeQLoFdAdFx4HcVhRs6.jpg"
+   },
+   {
+    "name": "Kieran Culkin",
+    "character": "Fuller",
+    "photo": "https://image.tmdb.org/t/p/w185/4TiNEWVb5R0E62H9ljkY9RU4PoK.jpg"
+   },
+   {
+    "name": "Senta Moses",
+    "character": "Tracy",
+    "photo": "https://image.tmdb.org/t/p/w185/9BsYsjP79o3cOgliME5ibCPy3gL.jpg"
+   },
+   {
+    "name": "Anna Slotky",
+    "character": "Brook",
+    "photo": "https://image.tmdb.org/t/p/w185/6NvXc8Z8t8rccjliVPparVeUGj0.jpg"
+   },
+   {
+    "name": "Terrie Snell",
+    "character": "Aunt Leslie",
+    "photo": "https://image.tmdb.org/t/p/w185/tcIgyeWXEYVrpynMBUnvuYjLirN.jpg"
+   },
+   {
+    "name": "Jeffrey Wiseman",
+    "character": "Mitch Murphy",
+    "photo": null
+   },
+   {
+    "name": "Virginia Smith",
+    "character": "Georgette",
+    "photo": "https://image.tmdb.org/t/p/w185/lld1tPGqfsCliYWH0mI6R3nlfOc.jpg"
+   },
+   {
+    "name": "Matt Doherty",
+    "character": "Steffan",
+    "photo": "https://image.tmdb.org/t/p/w185/yKB3ulgNLMzIvqDwSYW29OFoZlu.jpg"
+   },
+   {
+    "name": "Ralph Foody",
+    "character": "Gangster #1 (Johnny)",
+    "photo": "https://image.tmdb.org/t/p/w185/4gDiOAnMpu2Fzws5xx3yKlcHUAE.jpg"
+   },
+   {
+    "name": "Michael Guido",
+    "character": "Gangster #2 (Snakes)",
+    "photo": null
+   },
+   {
+    "name": "Ray Toler",
+    "character": "Uncle Rob",
+    "photo": "https://image.tmdb.org/t/p/w185/yqIADehEoHrS0pUvSH3b19MCk4x.jpg"
+   },
+   {
+    "name": "Billie Bird",
+    "character": "Woman in Airport",
+    "photo": "https://image.tmdb.org/t/p/w185/7xFN80OJw3JUk907UBJ1OWSWmcU.jpg"
+   },
+   {
+    "name": "Bill Erwin",
+    "character": "Man in Airport",
+    "photo": "https://image.tmdb.org/t/p/w185/b5QFi1pQOpHmz4oWCJ9ltcHeH2v.jpg"
+   },
+   {
+    "name": "Gerry Becker",
+    "character": "Officer #1",
+    "photo": "https://image.tmdb.org/t/p/w185/qU9Zh8AFTgAIx623j5bFb3Lba7L.jpg"
+   },
+   {
+    "name": "Victor Cole",
+    "character": "Officer #2",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "No. But I did leave one at a funeral parlor once. Yeah, it was terrible too. I was all distraught and everything. The wife and I, we left the little tyke there in the funeral parlor. All day. You know, when we went back at night, when we came to our senses, there he was. Apparently, he was there all day with a corpse. Now, he was okay. You know, after six, seven weeks. He came around and started talking again. They get over it. Kids are resilient like that.",
+    "speaker": "Gus"
+   },
+   {
+    "text": "Can you excuse us for a sec? Can I see you for a second, please? Excuse us. You got a bit of a dilemma. We got a crisis ourselves. Allow me to introduce myself. Gus Polinski. Polka King of the Midwest? The Kenosha Kickers? No? That's okay. I thought you might have recognized I had a few hits a few years ago. That's why I just... \"Polka, Polka, Polka\"? \"Twin Lakes Polka\"? \"Yamahoozie Polka\" a.k.a. \"Kiss Me Polka\"? \"Polka Twist\"?",
+    "speaker": "Gus"
+   },
+   {
+    "text": "No, you're not. You're just beating yourself up there. This happens. These things happen, you know. You wanna talk about bad parents? Look at us. We're on the road 48, 49 weeks out of the year. We hardly see our families. Joe over there, gosh, you know, he forgets his kids' names half the time. Ziggy over there, he's never even met his kid. Eddie... Let's just hope none of them write a book about him.",
+    "speaker": "Gus"
+   },
+   {
+    "text": "No, no, no, no, no! No way! This is Christmas! The season of perpetual hope! I don't care if I have to get on your runway and hitchhike. If it costs me everything I own, if I have to sell my soul to the Devil himself, I am going to get home to my son.",
+    "speaker": "Kate"
+   },
+   {
+    "text": "Anyway, I'm rambling on here. Our flight was canceled, so we gotta drive. See the guy in the yellow jacket over there by the Budget sign? He's gonna rent us a nice big van, and we're gonna drive to Milwaukee. I heard you had some problems getting to Chicago to see your kid or something?",
+    "speaker": "Gus"
+   }
+  ],
+  "wikiquote": "Home Alone"
+ },
+ {
   "slug": "tmdb-12222",
   "tmdb": "12222",
   "title": "Horton Hears a Who!",
@@ -57446,6 +57666,221 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "Reign Over Me"
+ },
+ {
+  "slug": "tmdb-1330021",
+  "tmdb": "1330021",
+  "title": "Remarkably Bright Creatures",
+  "year": 2026,
+  "directors": [
+   "Olivia Newman"
+  ],
+  "cast": [
+   "Sally Field",
+   "Lewis Pullman",
+   "Colm Meaney",
+   "Alfred Molina",
+   "Joan Chen",
+   "Kathy Baker",
+   "Beth Grant",
+   "Sofia Black-D'Elia",
+   "Brandon McEwan",
+   "Donald Sales",
+   "Mapuana Makia",
+   "Laura Harris",
+   "Anthony Harrison",
+   "Dan Payne",
+   "Shauna Johannesen"
+  ],
+  "genres": [
+   "Drama",
+   "Mystery"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 114,
+  "tagline": "Brighter together.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/bVGHSe47W6oCQL1Q88pvRAet51A.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/bVGHSe47W6oCQL1Q88pvRAet51A.jpg",
+   "https://image.tmdb.org/t/p/w1280/cymdiTzW70PABeXhnIQuGExtJyf.jpg",
+   "https://image.tmdb.org/t/p/w1280/hsIb0NrdCUFvrzdXNOzLPR7xK34.jpg",
+   "https://image.tmdb.org/t/p/w1280/pRUefdEHOIjTGoYQRBn3V3dFnXR.jpg",
+   "https://image.tmdb.org/t/p/w1280/vxxYXk5UnKoDAV9MlM442FzjF8m.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/remarkably-bright-creatures/",
+  "rating": 8.295,
+  "roles": [
+   {
+    "name": "Sally Field",
+    "character": "Tova Sullivan",
+    "photo": "https://image.tmdb.org/t/p/w185/iMeq1j9Xwvaf6PbTJ0FQz69fpuA.jpg"
+   },
+   {
+    "name": "Lewis Pullman",
+    "character": "Cameron Cassmore",
+    "photo": "https://image.tmdb.org/t/p/w185/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
+   },
+   {
+    "name": "Colm Meaney",
+    "character": "Ethan Mack",
+    "photo": "https://image.tmdb.org/t/p/w185/guL6RJdlRMtOJN3LoaY3G8hG4Rd.jpg"
+   },
+   {
+    "name": "Alfred Molina",
+    "character": "Marcellus (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/nJo91Czesn6z0d0pkfbDoVZY3sg.jpg"
+   },
+   {
+    "name": "Joan Chen",
+    "character": "Janice Kim",
+    "photo": "https://image.tmdb.org/t/p/w185/jTu4mVKj8sQpgYnuaKchslor585.jpg"
+   },
+   {
+    "name": "Kathy Baker",
+    "character": "Mary Ann Minetti",
+    "photo": "https://image.tmdb.org/t/p/w185/34zuI0qWTD5jdqmJRtPwaW70JcQ.jpg"
+   },
+   {
+    "name": "Beth Grant",
+    "character": "Barb Vanderhoof",
+    "photo": "https://image.tmdb.org/t/p/w185/6THLoPYhIu422TqUmQDgnQRfYxA.jpg"
+   },
+   {
+    "name": "Sofia Black-D'Elia",
+    "character": "Avery",
+    "photo": "https://image.tmdb.org/t/p/w185/pkuqNG8uWAzWH8bSmRYBO5jdiUg.jpg"
+   },
+   {
+    "name": "Brandon McEwan",
+    "character": "Teenage Erik",
+    "photo": "https://image.tmdb.org/t/p/w185/is6xbjlH14ritEVgiogRrcP27WI.jpg"
+   },
+   {
+    "name": "Donald Sales",
+    "character": "Terry",
+    "photo": "https://image.tmdb.org/t/p/w185/kVovZo0ApNC8SRGkbghGNMpWbys.jpg"
+   },
+   {
+    "name": "Mapuana Makia",
+    "character": "Jessica Snell",
+    "photo": "https://image.tmdb.org/t/p/w185/an0wVDWMVWCiwjXUueONP2MLe73.jpg"
+   },
+   {
+    "name": "Laura Harris",
+    "character": "Andie",
+    "photo": "https://image.tmdb.org/t/p/w185/7TpS7olwYEIJAjo0raFu1sadYFR.jpg"
+   },
+   {
+    "name": "Anthony Harrison",
+    "character": "Sheriff",
+    "photo": "https://image.tmdb.org/t/p/w185/r4PW8xY0vecGBuej5xLRdkBkKwe.jpg"
+   },
+   {
+    "name": "Dan Payne",
+    "character": "Adam Wright",
+    "photo": "https://image.tmdb.org/t/p/w185/oaKJV67XtJNQLtSGlO1YVveGqly.jpg"
+   },
+   {
+    "name": "Shauna Johannesen",
+    "character": "Eliza Wright",
+    "photo": "https://image.tmdb.org/t/p/w185/qy4co7G03Oq19UkxGlomCWFg7z3.jpg"
+   },
+   {
+    "name": "Chris William Martin",
+    "character": "Simon Brinks",
+    "photo": "https://image.tmdb.org/t/p/w185/uYIwhNIJA6p72dNgiK5NXmEtAdA.jpg"
+   },
+   {
+    "name": "David Parent",
+    "character": "Police Officer",
+    "photo": "https://image.tmdb.org/t/p/w185/2v3JwCt0panz3DV2enXIBQb0YLa.jpg"
+   },
+   {
+    "name": "Duncan Fraser",
+    "character": "Ex-Cop",
+    "photo": "https://image.tmdb.org/t/p/w185/ckiY9K7fwH5KRuTE3IM5kelwm0c.jpg"
+   },
+   {
+    "name": "Noah Craig",
+    "character": "Marco",
+    "photo": "https://image.tmdb.org/t/p/w185/40hPDM70UH5ch5iXeyoubkCC0Mm.jpg"
+   },
+   {
+    "name": "Kareem Malcolm",
+    "character": "Host",
+    "photo": "https://image.tmdb.org/t/p/w185/turCyivFMoICKB0XHYsu3xObHbr.jpg"
+   },
+   {
+    "name": "Emily Giannozio",
+    "character": "Daphne",
+    "photo": "https://image.tmdb.org/t/p/w185/7jBOW6GT7EhOTr9gWAUOC6oQffn.jpg"
+   },
+   {
+    "name": "Andres Joseph",
+    "character": "Brad",
+    "photo": "https://image.tmdb.org/t/p/w185/oqVXsqI6vUgl2qaJgtR4ZOtbrgG.jpg"
+   },
+   {
+    "name": "Katie Findlay",
+    "character": "Liz",
+    "photo": "https://image.tmdb.org/t/p/w185/lDXpgm8iFyWHyYBO9SGrbiSEhJg.jpg"
+   },
+   {
+    "name": "Arielle Tuliao",
+    "character": "Field Trip Teacher",
+    "photo": "https://image.tmdb.org/t/p/w185/qltcLVD2OoPYYt5SskLxsCy1gcm.jpg"
+   },
+   {
+    "name": "Ezra Wilson",
+    "character": "Kevin",
+    "photo": "https://image.tmdb.org/t/p/w185/hamK42RVhvsqIiJiYuvzdUzqhxy.jpg"
+   },
+   {
+    "name": "Ronald Dario",
+    "character": "Waiter",
+    "photo": "https://image.tmdb.org/t/p/w185/s7JJ4iqmFiFehWaVzE6fF6q9sEv.jpg"
+   },
+   {
+    "name": "Sasha Williams",
+    "character": "Mother",
+    "photo": "https://image.tmdb.org/t/p/w185/AthV1Mw9LYdSBojYyfdMshYQyhz.jpg"
+   },
+   {
+    "name": "Michael Karl Richards",
+    "character": "Will",
+    "photo": "https://image.tmdb.org/t/p/w185/e5WPD9TQDL1YNrvpN2FZ0rQidng.jpg"
+   },
+   {
+    "name": "Miles Marthaller",
+    "character": "5/6 Year Old Erik",
+    "photo": "https://image.tmdb.org/t/p/w185/2NiH8HVhLrGl0ZyWJF7IslmPOd.jpg"
+   },
+   {
+    "name": "Kingston Goodjohn",
+    "character": "9 Year Old Cameron",
+    "photo": "https://image.tmdb.org/t/p/w185/Ap9cx2pJtcFjjeCZEZtrEDOo5Xl.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Sorry, I hope I didn't scare you. I… I just… I came to fix those death traps. I need nothing fixed. I need you to get out of there. Okay. You don't pick up your phone. You don't answer the door-- Doesn't give you the right to trespass! I need you to get out of there. Okay, well, I'm sorry. I thought you needed help. I don't need any help! I don't need anything fixed! I need nothing because I'm moving!",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Yep. Oh, I'm sorry. I mean, real estate deals are very complicated. No, it's not a deal. He's my dad. I mean, like, technically. Biologically, or whatever. Yeah, he left my mom when she was pregnant. I didn't know who he was until months ago, and then I found out he's insanely rich. And so I came here to get the 18 years of child support that he owes me. But I can't find him.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Each of my eight arms is covered with suckers, capable of touch, smell, and taste. The signals I perceive with one touch are beyond humans' limited comprehension. Indeed, I likely have more intelligence in a single tentacle than a human does in its entire skull. Despite my vision dimming by the day, my suckers have detected this. The cleaning lady and the juvenile share a similar affliction. Helping one might heal the other.",
+    "speaker": null,
+    "source": "subtitles"
+   }
+  ],
+  "wikiquote": null
  },
  {
   "slug": "tmdb-10637",
