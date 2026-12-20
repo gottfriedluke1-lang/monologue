@@ -11629,6 +11629,228 @@ window.MOVIES = [
   "wikiquote": "Black Widow (2021 film)"
  },
  {
+  "slug": "tmdb-335984",
+  "tmdb": "335984",
+  "title": "Blade Runner 2049",
+  "year": 2017,
+  "directors": [
+   "Denis Villeneuve"
+  ],
+  "cast": [
+   "Ryan Gosling",
+   "Harrison Ford",
+   "Ana de Armas",
+   "Dave Bautista",
+   "Robin Wright",
+   "Sylvia Hoeks",
+   "Mackenzie Davis",
+   "Jared Leto",
+   "Carla Juri",
+   "Hiam Abbass",
+   "Lennie James",
+   "David Dastmalchian",
+   "Sean Young",
+   "Edward James Olmos",
+   "Barkhad Abdi"
+  ],
+  "genres": [
+   "Science Fiction",
+   "Drama"
+  ],
+  "countries": [
+   "Canada",
+   "UK",
+   "USA"
+  ],
+  "runtime": 164,
+  "tagline": "The key to the future is finally unearthed.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+   "https://image.tmdb.org/t/p/w1280/mVr0UiqyltcfqxbAUcLl9zWL8ah.jpg",
+   "https://image.tmdb.org/t/p/w1280/3bWUP9kyf9BxVc0hmZdqXB2w4UP.jpg",
+   "https://image.tmdb.org/t/p/w1280/askFH4GSk2u9z3ZE5ypdKIMeqLJ.jpg",
+   "https://image.tmdb.org/t/p/w1280/bfdMaY3aCJd8wOR5AhmDsBfmwKt.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/blade-runner-2049/",
+  "rating": 7.617,
+  "roles": [
+   {
+    "name": "Ryan Gosling",
+    "character": "'K'",
+    "photo": "https://image.tmdb.org/t/p/w185/9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg"
+   },
+   {
+    "name": "Harrison Ford",
+    "character": "Rick Deckard",
+    "photo": "https://image.tmdb.org/t/p/w185/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg"
+   },
+   {
+    "name": "Ana de Armas",
+    "character": "Joi",
+    "photo": "https://image.tmdb.org/t/p/w185/ngHnBOofQzCO3AvMyuW3UMRWg1B.jpg"
+   },
+   {
+    "name": "Dave Bautista",
+    "character": "Sapper Morton",
+    "photo": "https://image.tmdb.org/t/p/w185/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+   },
+   {
+    "name": "Robin Wright",
+    "character": "Lieutenant Joshi",
+    "photo": "https://image.tmdb.org/t/p/w185/d3rIv0y2p0jMsQ7ViR7O1606NZa.jpg"
+   },
+   {
+    "name": "Sylvia Hoeks",
+    "character": "Luv",
+    "photo": "https://image.tmdb.org/t/p/w185/wKC9LgqgJRCXuzs1kUKaK7Uicv.jpg"
+   },
+   {
+    "name": "Mackenzie Davis",
+    "character": "Mariette",
+    "photo": "https://image.tmdb.org/t/p/w185/ekQbEIKh26jbz17P0wwLbo6uNs9.jpg"
+   },
+   {
+    "name": "Jared Leto",
+    "character": "Niander Wallace",
+    "photo": "https://image.tmdb.org/t/p/w185/ca3x0OfIKbJppZh8S1Alx3GfUZO.jpg"
+   },
+   {
+    "name": "Carla Juri",
+    "character": "Dr. Ana Stelline",
+    "photo": "https://image.tmdb.org/t/p/w185/7Tu9PCmTyLD1wWP8PGCzZpuImre.jpg"
+   },
+   {
+    "name": "Hiam Abbass",
+    "character": "Freysa",
+    "photo": "https://image.tmdb.org/t/p/w185/2cz9mO3qhUQeGdVHzWkS2Pwx94l.jpg"
+   },
+   {
+    "name": "Lennie James",
+    "character": "Mister Cotton",
+    "photo": "https://image.tmdb.org/t/p/w185/lUcouck90jXNzyJr5uBJJiYMHAN.jpg"
+   },
+   {
+    "name": "David Dastmalchian",
+    "character": "Coco",
+    "photo": "https://image.tmdb.org/t/p/w185/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
+   },
+   {
+    "name": "Sean Young",
+    "character": "Rachael",
+    "photo": "https://image.tmdb.org/t/p/w185/yfJADYt6xYPpg1g7Z7TTW0bcL2s.jpg"
+   },
+   {
+    "name": "Edward James Olmos",
+    "character": "Gaff",
+    "photo": "https://image.tmdb.org/t/p/w185/yleTij2PUEgaMLw8xYbLAt7UqIo.jpg"
+   },
+   {
+    "name": "Barkhad Abdi",
+    "character": "Doc Badger",
+    "photo": "https://image.tmdb.org/t/p/w185/utfeg8GnGyW3aVNcRfhII9RCXB6.jpg"
+   },
+   {
+    "name": "Wood Harris",
+    "character": "Nandez",
+    "photo": "https://image.tmdb.org/t/p/w185/v3puIl2KncqUd6amDyD1Y0crzkF.jpg"
+   },
+   {
+    "name": "Tómas Lemarquis",
+    "character": "File Clerk",
+    "photo": "https://image.tmdb.org/t/p/w185/1R9CGk1kSePpzfRjdJjGfK1Pz5x.jpg"
+   },
+   {
+    "name": "Sallie Harmsen",
+    "character": "Replicant",
+    "photo": "https://image.tmdb.org/t/p/w185/2JNkJ7UUAKwLkaPeOdzi0bQUzK4.jpg"
+   },
+   {
+    "name": "Loren Peta",
+    "character": "Rachael Double",
+    "photo": "https://image.tmdb.org/t/p/w185/XuWNeNu7g3stBzPX6n2PjNBOr1.jpg"
+   },
+   {
+    "name": "Mark Arnold",
+    "character": "Interviewer",
+    "photo": "https://image.tmdb.org/t/p/w185/dTfoxBUC6jpZry0ijlS8g4Y5cuS.jpg"
+   },
+   {
+    "name": "Krista Kosonen",
+    "character": "Doxie #2",
+    "photo": "https://image.tmdb.org/t/p/w185/7iW2mxbxBgV5sX2y0fSY78lewW4.jpg"
+   },
+   {
+    "name": "Elarica Johnson",
+    "character": "Doxie #3",
+    "photo": "https://image.tmdb.org/t/p/w185/iiMfkwUSyUki9Q6YbfoVBOGSheq.jpg"
+   },
+   {
+    "name": "David Benson",
+    "character": "Liberace Look-A-Like",
+    "photo": "https://image.tmdb.org/t/p/w185/5xA8oSRBfzBN9QAOC0MAI8Jqb0.jpg"
+   },
+   {
+    "name": "Kingston Taylor",
+    "character": "Boy with One Ear",
+    "photo": "https://image.tmdb.org/t/p/w185/pwivZzhZf1JCV49YBlkRycUGGTB.jpg"
+   },
+   {
+    "name": "Ben Thompson",
+    "character": "Elvis Look-A-Like",
+    "photo": null
+   },
+   {
+    "name": "Ellie Wright",
+    "character": "Little Ellie",
+    "photo": "https://image.tmdb.org/t/p/w185/xF7ww2FNyQGOOKQ1kdH4COkQEZ5.jpg"
+   },
+   {
+    "name": "Suzie Kennedy",
+    "character": "Marilyn Look-A-Like",
+    "photo": "https://image.tmdb.org/t/p/w185/qEm5LOUIvVYp5iTGALj76pxkcyr.jpg"
+   },
+   {
+    "name": "Stephen Triffitt",
+    "character": "Sinatra Look-A-Like",
+    "photo": "https://image.tmdb.org/t/p/w185/eoiyH3cJ7wpa5ED9Dbpehl8poXg.jpg"
+   },
+   {
+    "name": "Vilma Szécsi",
+    "character": "Angry Old Lady",
+    "photo": "https://image.tmdb.org/t/p/w185/6bQYnho9aP3WEdQQa4PaO0jxbKr.jpg"
+   },
+   {
+    "name": "Kincsö Sánta",
+    "character": "Birthday Girl",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Replicants are bioengineered humans, designed by Tyrell Corporation for use off-world. Their enhanced strength made them ideal slave labor. After a series of violent rebellions, their manufacture became prohibited and Tyrell Corp went bankrupt. The collapse of ecosystems in the mid 2020s led to the rise of industrialist Niander Wallace, whose mastery of synthetic farming averted famine. Wallace acquired the remains of Tyrell Corp and created a new line of replicants who obey. Many older model replicants--NEXUS 8s with open-ended lifespans--survived. They are hunted down and \"Retired\" Those that hunt them still go by the name...Blade Runner.",
+    "speaker": "Narration"
+   },
+   {
+    "text": "That barren pasture. Empty, and salted. The dead space between the stars. / Right here. / And this is the seed that we must change for Heaven. / I cannot breed them. So help me, I have tried. We need more Replicants than can ever be assembled. Millions, so we can be trillions more. We could storm Eden and retake her.",
+    "speaker": "Niander Wallace"
+   },
+   {
+    "text": "They all think it's about more detail. But that's not how memory works. We recall with our feelings. Anything real should be a mess. I can show you. Sit. Now, think about the memory you want me to see. Someone lived this, yes. This happened.",
+    "speaker": "Ana Stelline"
+   },
+   {
+    "text": "Fire again. Fire again. Fire. Two hundred feet to the East. Fire. Go North. Fire. Stop. Twenty degrees East, stop. Zoom in. Closer. Aw, come on. Get up. Do your fucking job. Find the child.",
+    "speaker": "Luv"
+   },
+   {
+    "text": "I'm coming with you. But not like this. If they come here looking for you, they'll have access to all my memories. You have to delete me from the console. My present. Put me there.",
+    "speaker": "Joi"
+   }
+  ],
+  "wikiquote": "Blade Runner 2049"
+ },
+ {
   "slug": "tmdb-408508",
   "tmdb": "408508",
   "title": "Blue Jay",
@@ -51759,6 +51981,229 @@ window.MOVIES = [
   "wikiquote": "Obi-Wan Kenobi (TV series)"
  },
  {
+  "slug": "tmdb-466272",
+  "tmdb": "466272",
+  "title": "Once Upon a Time... in Hollywood",
+  "year": 2019,
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "cast": [
+   "Leonardo DiCaprio",
+   "Brad Pitt",
+   "Margot Robbie",
+   "Emile Hirsch",
+   "Margaret Qualley",
+   "Timothy Olyphant",
+   "Julia Butters",
+   "Austin Butler",
+   "Dakota Fanning",
+   "Bruce Dern",
+   "Mike Moh",
+   "Luke Perry",
+   "Damian Lewis",
+   "Al Pacino",
+   "Nicholas Hammond"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Thriller"
+  ],
+  "countries": [
+   "China",
+   "UK",
+   "USA"
+  ],
+  "runtime": 162,
+  "tagline": "In this town, it can all change… Like that.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
+   "https://image.tmdb.org/t/p/w1280/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
+   "https://image.tmdb.org/t/p/w1280/aQLygZOIKai6aaiBAeeKpIWO5nc.jpg",
+   "https://image.tmdb.org/t/p/w1280/xwgBHC2FgoIrQitl8jZwXXdsR9u.jpg",
+   "https://image.tmdb.org/t/p/w1280/oRiUKwDpcqDdoLwPoA4FIRh3hqY.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/once-upon-a-time-in-hollywood/",
+  "rating": 7.418,
+  "roles": [
+   {
+    "name": "Leonardo DiCaprio",
+    "character": "Rick Dalton",
+    "photo": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+   },
+   {
+    "name": "Brad Pitt",
+    "character": "Cliff Booth",
+    "photo": "https://image.tmdb.org/t/p/w185/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+   },
+   {
+    "name": "Margot Robbie",
+    "character": "Sharon Tate",
+    "photo": "https://image.tmdb.org/t/p/w185/rvkpaosyMm5tyVIs7mkmBNT0xx2.jpg"
+   },
+   {
+    "name": "Emile Hirsch",
+    "character": "Jay Sebring",
+    "photo": "https://image.tmdb.org/t/p/w185/NQjX6KjtDDyLnvbxhrU9xQWaYJ.jpg"
+   },
+   {
+    "name": "Margaret Qualley",
+    "character": "'Pussycat'",
+    "photo": "https://image.tmdb.org/t/p/w185/jStNyMj3acpLuH48awLVLqqlyaV.jpg"
+   },
+   {
+    "name": "Timothy Olyphant",
+    "character": "Jim Stacy",
+    "photo": "https://image.tmdb.org/t/p/w185/ccQzw9I1BYBv0HHVJr4cvAWjtkI.jpg"
+   },
+   {
+    "name": "Julia Butters",
+    "character": "Trudi Fraser",
+    "photo": "https://image.tmdb.org/t/p/w185/uVlPm7s3J1pLg6pLa5rYg43wd1.jpg"
+   },
+   {
+    "name": "Austin Butler",
+    "character": "'Tex'",
+    "photo": "https://image.tmdb.org/t/p/w185/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
+   },
+   {
+    "name": "Dakota Fanning",
+    "character": "'Squeaky'",
+    "photo": "https://image.tmdb.org/t/p/w185/hwcO08SVWkelfvgfIa5HsTMxsK8.jpg"
+   },
+   {
+    "name": "Bruce Dern",
+    "character": "George Spahn",
+    "photo": "https://image.tmdb.org/t/p/w185/xh9e0AeDHsaiQWOhs3t7uPuSvb0.jpg"
+   },
+   {
+    "name": "Mike Moh",
+    "character": "Bruce Lee",
+    "photo": "https://image.tmdb.org/t/p/w185/8BdgFHa3V74fITOjji4zLCeaHZi.jpg"
+   },
+   {
+    "name": "Luke Perry",
+    "character": "Wayne Maunder",
+    "photo": "https://image.tmdb.org/t/p/w185/78TAr0wLoRHyubnYxjyHNCt70V2.jpg"
+   },
+   {
+    "name": "Damian Lewis",
+    "character": "Steve McQueen",
+    "photo": "https://image.tmdb.org/t/p/w185/puOXtVatFnAxoOmsFO8z7KTfyJW.jpg"
+   },
+   {
+    "name": "Al Pacino",
+    "character": "Marvin Schwarz",
+    "photo": "https://image.tmdb.org/t/p/w185/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
+   },
+   {
+    "name": "Nicholas Hammond",
+    "character": "Sam Wanamaker",
+    "photo": "https://image.tmdb.org/t/p/w185/H1OuDU9pbRxgdrfXtXPZvQX8KU.jpg"
+   },
+   {
+    "name": "Samantha Robinson",
+    "character": "Abigail Folger",
+    "photo": "https://image.tmdb.org/t/p/w185/uA7HT2XwOSxXAsEY8NVM5GX5D97.jpg"
+   },
+   {
+    "name": "Rafał Zawierucha",
+    "character": "Roman Polanski",
+    "photo": "https://image.tmdb.org/t/p/w185/dqI32lryiPq0RDnXL0N9J8YLD0x.jpg"
+   },
+   {
+    "name": "Lorenza Izzo",
+    "character": "Francesca Capucci",
+    "photo": "https://image.tmdb.org/t/p/w185/tz0uevfqM0da5k5xDoHq5EkI1hw.jpg"
+   },
+   {
+    "name": "Costa Ronin",
+    "character": "Voytek Frykowski",
+    "photo": "https://image.tmdb.org/t/p/w185/6PjUNZ6HYCT5PlQdXFI1ue2tOls.jpg"
+   },
+   {
+    "name": "Damon Herriman",
+    "character": "Charlie",
+    "photo": "https://image.tmdb.org/t/p/w185/hzh9i0BlAEQDAhJxEgkEcBxMlJv.jpg"
+   },
+   {
+    "name": "Lena Dunham",
+    "character": "'Gypsy'",
+    "photo": "https://image.tmdb.org/t/p/w185/qII1QOuKOiGUT5OxDf7c90bakYA.jpg"
+   },
+   {
+    "name": "Madisen Beaty",
+    "character": "'Katie'",
+    "photo": "https://image.tmdb.org/t/p/w185/918cRrEML3EmKeRnrckcX39p6hU.jpg"
+   },
+   {
+    "name": "Mikey Madison",
+    "character": "'Sadie'",
+    "photo": "https://image.tmdb.org/t/p/w185/nsWQNYBTBYE2TCzGpyXTpA0TTEz.jpg"
+   },
+   {
+    "name": "James Landry Hébert",
+    "character": "'Clem'",
+    "photo": "https://image.tmdb.org/t/p/w185/1WC4pv2BWJGNqqoo3CnCelXmGEE.jpg"
+   },
+   {
+    "name": "Maya Hawke",
+    "character": "'Flowerchild'",
+    "photo": "https://image.tmdb.org/t/p/w185/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
+   },
+   {
+    "name": "Victoria Pedretti",
+    "character": "'Lulu'",
+    "photo": "https://image.tmdb.org/t/p/w185/lzGbKFIBdecraIkofCB6YAOg1VR.jpg"
+   },
+   {
+    "name": "Sydney Sweeney",
+    "character": "'Snake'",
+    "photo": "https://image.tmdb.org/t/p/w185/qYiaSl0Eb7G3VaxOg8PxExCFwon.jpg"
+   },
+   {
+    "name": "Harley Quinn Smith",
+    "character": "'Froggie'",
+    "photo": "https://image.tmdb.org/t/p/w185/6aUlJSKXJrRc2GzcSr9gsrg6wZH.jpg"
+   },
+   {
+    "name": "Dallas Jay Hunter",
+    "character": "'Deliah'",
+    "photo": "https://image.tmdb.org/t/p/w185/cMwv5Id3lcqsHyM9hyoSGz5pd3Z.jpg"
+   },
+   {
+    "name": "Kansas Bowling",
+    "character": "'Blue'",
+    "photo": "https://image.tmdb.org/t/p/w185/dDj02dPMhW4xTMrW5GjgwYn28KH.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Dig it! We all grew up watching TV. You know what I mean? If you grew up watching TV, that means you were watching murder. Every show on TV that wasn't I Love Lucy was about murder. So my idea is: we kill the people who taught us to kill. I mean, where the fuck are we, man? We are in fucking Hollywood, man! The people who an entire generation grew up watching kill people live here and they live in pigshit fucking luxury. I say fuck 'em! I say we cut their cocks off and make 'em eat it!",
+    "speaker": "Sadie"
+   },
+   {
+    "text": "Well, actors are required to do a lot of dangerous stuff. Say Jake Cahill gets shot off his horse. Now, can I fall off a horse? Yes, I can. Yes, I have. But say I fall off wrong and I sprain my wrist or twist my ankle. Now, that can put an undue burden on the production because now maybe I can't work for a week. So Cliff here is meant to help carry the load.",
+    "speaker": "Rick Dalton"
+   },
+   {
+    "text": "Now I admire Cassius Clay, I do. What I admire is, in his sport there is an element of true combat. When Cassius Clay meets Sonny Liston in the ring, that's not two athletes posturing; that's combat. Two men, trying to kill each other right now. If you don't beat him…he kills you. That's beyond athletics. That's beyond Wide World of Sports, you know? That's two warriors engaged in combat; that's what I admire.",
+    "speaker": "Bruce Lee"
+   },
+   {
+    "text": "I believe it's the job of an actor – and I say actor, not actress because the word actress is nonsensical – it's the actor's job to avoid impediments to their performance. It's the actor's job to strive for one hundred percent effectiveness. Naturally, we never succeed, but it's the pursuit..that's meaningful.",
+    "speaker": "Trudi Frazer"
+   },
+   {
+    "text": "You're the one with the big mouth, and I would really enjoy closing it, especially in front of all my friends. But my hands are registered as lethal weapons. That means, we get into a fight, I accidentally kill you? I go to jail.",
+    "speaker": "Bruce Lee"
+   }
+  ],
+  "wikiquote": "Once Upon a Time in Hollywood"
+ },
+ {
   "slug": "tmdb-1054867",
   "tmdb": "1054867",
   "title": "One Battle After Another",
@@ -57230,6 +57675,224 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "Ratatouille"
+ },
+ {
+  "slug": "tmdb-940009",
+  "tmdb": "940009",
+  "title": "Ray Gunn",
+  "year": 2026,
+  "directors": [
+   "Brad Bird"
+  ],
+  "cast": [
+   "Sam Rockwell",
+   "Scarlett Johansson",
+   "Tom Waits",
+   "Bobby Cannavale",
+   "Alan Tudyk",
+   "Matt Berry",
+   "Michelle Rodriguez",
+   "Michael Chernus",
+   "Buck Chavez",
+   "Brad Bird",
+   "Kether Donohue",
+   "Jeff Bennett",
+   "Aasif Mandvi",
+   "Matt Jones",
+   "Kathryn Hunter"
+  ],
+  "genres": [
+   "Animation",
+   "Science Fiction",
+   "Crime",
+   "Mystery"
+  ],
+  "countries": [
+   "USA",
+   "Spain"
+  ],
+  "runtime": 120,
+  "tagline": "Detectives for hire. Seriously, please hire them.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+   "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+   "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+   "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+   "https://image.tmdb.org/t/p/w1280/yDUiFEMdDlnCPR0nA5m965wnET1.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/ray-gunn/",
+  "rating": 7.9,
+  "roles": [
+   {
+    "name": "Sam Rockwell",
+    "character": "Ray Gunn (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
+   },
+   {
+    "name": "Scarlett Johansson",
+    "character": "Venus Nova (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+   },
+   {
+    "name": "Tom Waits",
+    "character": "Eye-Ra Kadok (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg"
+   },
+   {
+    "name": "Bobby Cannavale",
+    "character": "Arnold Dom (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg"
+   },
+   {
+    "name": "Alan Tudyk",
+    "character": "Barry Vogel (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+   },
+   {
+    "name": "Matt Berry",
+    "character": "Francis Xavier (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
+   },
+   {
+    "name": "Michelle Rodriguez",
+    "character": "Roz Dexler (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/wVcbrae4eRqGMFZz8Eh52Dl1biP.jpg"
+   },
+   {
+    "name": "Michael Chernus",
+    "character": "Sam Stelfreeze (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg"
+   },
+   {
+    "name": "Buck Chavez",
+    "character": "Floyd Merkerson (voice)",
+    "photo": null
+   },
+   {
+    "name": "Brad Bird",
+    "character": "Gunsel / Musker (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/uk7cGqV5MYnbXmR6KDpN8iJ3O1x.jpg"
+   },
+   {
+    "name": "Kether Donohue",
+    "character": "Levity Love (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/f1JMAIitNYTOYQCRgNtBGZYgaY1.jpg"
+   },
+   {
+    "name": "Jeff Bennett",
+    "character": "Rock la Rod (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/6Fq3Q1e0Oz0j2J2fnFSl7fKCHd9.jpg"
+   },
+   {
+    "name": "Aasif Mandvi",
+    "character": "Emory Lutz (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/hoBCqgxK2JqV3MOQYncHRMfwu8V.jpg"
+   },
+   {
+    "name": "Matt Jones",
+    "character": "Fazelli (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/x13vFDaJHY1CxNvSPWujYe12bMc.jpg"
+   },
+   {
+    "name": "Kathryn Hunter",
+    "character": "Vanzine Kaluta (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/ni98cNE8kOAj6kcpEVmIfi8iAsw.jpg"
+   },
+   {
+    "name": "Faruq Tauheed",
+    "character": "Lou Blevins (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/2sxcnKVozWucSaltY2XF8RYSYUW.jpg"
+   },
+   {
+    "name": "John Ratzenberger",
+    "character": "Board Member Howard Jaffe (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+   },
+   {
+    "name": "Rich Moore",
+    "character": "Board Member Bill (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/oIAmkZf9LuJuMqR8zSchoD3FJT8.jpg"
+   },
+   {
+    "name": "Justin Peck",
+    "character": "Dennis (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/jQauv3zDFQuKKfgdKF5UCjwD5yU.jpg"
+   },
+   {
+    "name": "Carrie Armstrong",
+    "character": "Board Member / Stage Manager (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/rIOFnIfdfqhPq1YaFpF46mzITSR.jpg"
+   },
+   {
+    "name": "Andrew Morgado",
+    "character": "Tiny / Lug (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/or0uFYnXsFs5td9GYRukUN56sRy.jpg"
+   },
+   {
+    "name": "Ted Barton",
+    "character": "Stickley (voice)",
+    "photo": null
+   },
+   {
+    "name": "Jamie Costa",
+    "character": "Nathan (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/uNrsQHTBg19C7ppmequhhiQXc4Y.jpg"
+   },
+   {
+    "name": "Patton Oswalt",
+    "character": "Orderly / Boardmember / Holo-Ad Announcer (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
+   },
+   {
+    "name": "Nicholas Bird",
+    "character": "Boardmember (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/3Q9j2bOlFjrRy6JEiJZS2a2kKPL.jpg"
+   },
+   {
+    "name": "Ava Acres",
+    "character": "Uber Venus Fan (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/sYMwB6534I4vpfHyxvkdkDo3spa.jpg"
+   },
+   {
+    "name": "Terence Mathews",
+    "character": "Boardmember (voice)",
+    "photo": null
+   },
+   {
+    "name": "Marcella Lentz-Pope",
+    "character": "Vogel’s Assistant (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/vSzzdPYyGtZGj4RqKsDGdXZN6E0.jpg"
+   },
+   {
+    "name": "Scott Menville",
+    "character": "Repo Guy (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/iLoApH8LbyJSKFmdgWxNR314GGa.jpg"
+   },
+   {
+    "name": "Shane Sweet",
+    "character": "Repo Guy (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/3fVAoIbfMO2XKtMsIOVpo5fkXVq.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "I've extended you an olive branch for years with no response. Imagine my surprise at your suddenly requesting a meeting with me. Imagine my surprise that my idiot husband got in deep with you. Yes, the Moon Room. Let's talk about that. If you perform there, I'm willing to forgive your late husband's considerable debts. \"Forgive\"? You probably killed him. I wasn't the one threatening his murder. On television, no less. Come now, I've always believed in you. I discovered you, took a chance on you when no one else would. Then sold my contract at your first opportunity. I regret that. I needed the money. I was an alien blocked from even entering the human business world. But I've tried to make it up to you, keeping your… secrets. I don't want you to make it up to me. I don't need you. I'm famous now. For being a hot-headed tabloid fixture now suspected of murder. Next to you, I'm spotless. We both want legitimacy, my dear. I, as a businessman. You, as an artist. Barry Vogel doesn't have your best interests in mind. Barry Vogel's not a gangster, Slugsy.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Do you have any idea how expensive those windows are?! Shut up and listen. You can arrest me when I'm finished. Megamax hitched its wagon to Venus Nova and went to the top. But Nova was short-tempered, volatile, a growing problem to manage. And when her fourth husband, Arnold Dom, threatened to blackmail her on the eve of her hugely expensive album and tour, Vogel decided that Dom needed to be stopped. Killing Dom after Venus' public threat to do just that only a few hours earlier had an unexpected effect. It made Nova's album sales soar. The \"outlaw\" status was just the makeover Venus needed. The public ate it up. And that's when Vogel here got an idea. Take the technology developed to minimize Venus Nova's workload and use it to replace her instead. Once he got a clean scan and a detailed voiceprint, all he needed was to get the real Venus out of the way.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "We have enough bandwidth to both send and receive information. Our Holo-ads don't just play. They record. Shoot 3D images of the consumer's surroundings. A scan of the room. And transmits those images back to us, analyzing what the consumer might need. Your place, for instance. It says you need a carpet, two chairs, a kinetoscope, two picture frames, a gun, a security system? Two lamps, a secretary. Jesus, Ray! Call up a room scan from a Holo-ad that appeared this morning at 92456 Malango Court, apartment 231G. I can't just go into anyone's place, Ray. There are privacy issues.",
+    "speaker": null,
+    "source": "subtitles"
+   }
+  ],
+  "wikiquote": null
  },
  {
   "slug": "tmdb-39254",
@@ -91552,6 +92215,226 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "The SpongeBob SquarePants Movie"
+ },
+ {
+  "slug": "tmdb-10707",
+  "tmdb": "10707",
+  "title": "The Squid and the Whale",
+  "year": 2005,
+  "directors": [
+   "Noah Baumbach"
+  ],
+  "cast": [
+   "Jeff Daniels",
+   "Laura Linney",
+   "Jesse Eisenberg",
+   "Owen Kline",
+   "William Baldwin",
+   "Halley Feiffer",
+   "Anna Paquin",
+   "David Benger",
+   "Molly Barton",
+   "Bo Berkman",
+   "Matthew Kaplan",
+   "Simon Kaplan",
+   "Matthew Kirsch",
+   "Daniella Markowicz",
+   "Elizabeth Meriwether"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 81,
+  "tagline": "Joint custody blows.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3ZjxENlw4HXioGGwhqaJrvdEXKo.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/3ZjxENlw4HXioGGwhqaJrvdEXKo.jpg",
+   "https://image.tmdb.org/t/p/w1280/oJiK4kVg88CK1bnmdESmks2HpEa.jpg",
+   "https://image.tmdb.org/t/p/w1280/AjQ0f9MnlScffNUWJQxxIbYUWXW.jpg",
+   "https://image.tmdb.org/t/p/w1280/iRYy7d8sk4SlrLYuLwD0DpCQpVf.jpg",
+   "https://image.tmdb.org/t/p/w1280/z2OHAVBfIhebu4RovbL2knnSw3n.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/the-squid-and-the-whale/",
+  "rating": 6.953,
+  "roles": [
+   {
+    "name": "Jeff Daniels",
+    "character": "Bernard Berkman",
+    "photo": "https://image.tmdb.org/t/p/w185/r0mkZJZnTSJO3HJRsMW5HtszxE8.jpg"
+   },
+   {
+    "name": "Laura Linney",
+    "character": "Joan Berkman",
+    "photo": "https://image.tmdb.org/t/p/w185/6I31xZxo9Hq6T0OhSwCUjHd8jkB.jpg"
+   },
+   {
+    "name": "Jesse Eisenberg",
+    "character": "Walt Berkman",
+    "photo": "https://image.tmdb.org/t/p/w185/2ojZrkt5rdkUi857WSeCatxXdGS.jpg"
+   },
+   {
+    "name": "Owen Kline",
+    "character": "Frank Berkman",
+    "photo": "https://image.tmdb.org/t/p/w185/3kAwpT78inoxGzAPGfoJuwlUAJR.jpg"
+   },
+   {
+    "name": "William Baldwin",
+    "character": "Ivan",
+    "photo": "https://image.tmdb.org/t/p/w185/mFCUAl6Rko6ocONhFDCpztcmKXd.jpg"
+   },
+   {
+    "name": "Halley Feiffer",
+    "character": "Sophie Greenberg",
+    "photo": "https://image.tmdb.org/t/p/w185/dfiugl9mWHXhZDEbxamjDSEpxf7.jpg"
+   },
+   {
+    "name": "Anna Paquin",
+    "character": "Lili",
+    "photo": "https://image.tmdb.org/t/p/w185/5FjBCsn3kujldP8LizoCrc3hsHp.jpg"
+   },
+   {
+    "name": "David Benger",
+    "character": "Carl",
+    "photo": null
+   },
+   {
+    "name": "Molly Barton",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Bo Berkman",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Matthew Kaplan",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Simon Kaplan",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Matthew Kirsch",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Daniella Markowicz",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Elizabeth Meriwether",
+    "character": "Graduate Student",
+    "photo": "https://image.tmdb.org/t/p/w185/7HLFAhgpBv4P5Ko5qibEbACAbNV.jpg"
+   },
+   {
+    "name": "Ben Schrank",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Amy Srebnick",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Josh Srebnick",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Emma Straub",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "Alan Wilkis",
+    "character": "Graduate Student",
+    "photo": null
+   },
+   {
+    "name": "James Hamilton",
+    "character": "Man with Joan",
+    "photo": null
+   },
+   {
+    "name": "Adam Rose",
+    "character": "Otto",
+    "photo": "https://image.tmdb.org/t/p/w185/1K7sngqZt1dVe5yyVu91yLUdlW2.jpg"
+   },
+   {
+    "name": "Henry Glovinsky",
+    "character": "Lance",
+    "photo": null
+   },
+   {
+    "name": "Eli Gelb",
+    "character": "Jeffrey",
+    "photo": "https://image.tmdb.org/t/p/w185/pPWQWt7TGqQD4CKUAqgsaCby3wl.jpg"
+   },
+   {
+    "name": "Wayne Lawson",
+    "character": "Talent Show Judge",
+    "photo": null
+   },
+   {
+    "name": "Michael Santiago",
+    "character": "Talent Show Judge",
+    "photo": "https://image.tmdb.org/t/p/w185/bnngCY4sWReQuPX5BnkqddMoUXU.jpg"
+   },
+   {
+    "name": "Juan Torriente",
+    "character": "Talent Show Judge",
+    "photo": null
+   },
+   {
+    "name": "Patricia Towers",
+    "character": "Talent Show Judge",
+    "photo": null
+   },
+   {
+    "name": "Peggy Gormley",
+    "character": "Mrs. Greenberg",
+    "photo": "https://image.tmdb.org/t/p/w185/jcePgWT2Hr69r2WNXXJJE1K8SFp.jpg"
+   },
+   {
+    "name": "Peter Newman",
+    "character": "Mr. Greenberg",
+    "photo": "https://image.tmdb.org/t/p/w185/9PcGOy5tF1KPkI5mbIsJ0sEsn4g.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "It's like... we were pals then... we'd do things together... we'd look at the knight armor at the Met. The scary fish at the Natural History Museum. I was always afraid of the squid and whale fighting. I can only look at it with my hands in front of my face.",
+    "speaker": "Walt Berkman"
+   },
+   {
+    "text": "Walt has a girlfriend. Fuck off, Joan. I don't ask about you and Ivan. Stay out of my life. I can't believe you'd talk to me like this. You left all those fucking ticket stubs and letters lying around! You wanted me to know. It was fucking torture, Joan! FUCKING TORTURE!",
+    "speaker": "Bernard"
+   },
+   {
+    "text": "She's a very risky writer, Lili. Very racy. I mean, exhibiting her cunt in that fashion is very racy. I mean Lili has her influences in post modern literature, it's a bit derivative of Kafka, but for a student, very racy. Did you get that it was her cunt?",
+    "speaker": "Bernard Berkman"
+   },
+   {
+    "text": "It's Welles' masterpiece, really. Many people think it's Citizen Kane, but Magnificent Ambersons, if it hadn't been ruined by the studio, would've been his crowning achievement. As it is, it's still brilliant. It's the old story, genius not being recognized by the industry.",
+    "speaker": "Walt"
+   },
+   {
+    "text": "Joan, let me ask you something. All that work I did at the end of our marriage, making dinners, cleaning up, being more attentive. It never was going to make a difference, was it? You were leaving no matter what...",
+    "speaker": "Bernard"
+   }
+  ],
+  "wikiquote": "The Squid and the Whale"
  },
  {
   "slug": "tmdb-502356",
