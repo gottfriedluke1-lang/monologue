@@ -6964,6 +6964,212 @@ window.MOVIES = [
   "wikiquote": "Avengers: Age of Ultron"
  },
  {
+  "slug": "tmdb-1003596",
+  "tmdb": "1003596",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "directors": [
+   "Joe Russo",
+   "Anthony Russo"
+  ],
+  "cast": [
+   "Robert Downey Jr.",
+   "Chris Evans",
+   "Chris Hemsworth",
+   "Pedro Pascal",
+   "Paul Rudd",
+   "Anthony Mackie",
+   "Florence Pugh",
+   "Vanessa Kirby",
+   "Ebon Moss-Bachrach",
+   "Wyatt Russell",
+   "Channing Tatum",
+   "Simu Liu",
+   "James Marsden",
+   "Joseph Quinn",
+   "Sebastian Stan"
+  ],
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 152,
+  "tagline": "Meet your doom.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+   "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+   "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+   "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/avengers-doomsday/",
+  "rating": 6.623,
+  "roles": [
+   {
+    "name": "Robert Downey Jr.",
+    "character": "Victor von Doom",
+    "photo": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+   },
+   {
+    "name": "Chris Evans",
+    "character": "Steve Rogers",
+    "photo": "https://image.tmdb.org/t/p/w185/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+   },
+   {
+    "name": "Chris Hemsworth",
+    "character": "Thor",
+    "photo": "https://image.tmdb.org/t/p/w185/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+   },
+   {
+    "name": "Pedro Pascal",
+    "character": "Reed Richards / Mr. Fantastic",
+    "photo": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+   },
+   {
+    "name": "Paul Rudd",
+    "character": "Scott Lang / Ant-Man",
+    "photo": "https://image.tmdb.org/t/p/w185/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
+   },
+   {
+    "name": "Anthony Mackie",
+    "character": "Sam Wilson / Captain America",
+    "photo": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+   },
+   {
+    "name": "Florence Pugh",
+    "character": "Yelena Belova",
+    "photo": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+   },
+   {
+    "name": "Vanessa Kirby",
+    "character": "Sue Storm / Invisible Woman",
+    "photo": "https://image.tmdb.org/t/p/w185/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
+   },
+   {
+    "name": "Ebon Moss-Bachrach",
+    "character": "Ben Grimm / The Thing",
+    "photo": "https://image.tmdb.org/t/p/w185/bpynXAyo75U5c3nkPHAEGv37OXK.jpg"
+   },
+   {
+    "name": "Wyatt Russell",
+    "character": "John Walker",
+    "photo": "https://image.tmdb.org/t/p/w185/zIldBzXdBWskPZB7x35G2hYEVDo.jpg"
+   },
+   {
+    "name": "Channing Tatum",
+    "character": "Remy LaBeau / Gambit",
+    "photo": "https://image.tmdb.org/t/p/w185/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
+   },
+   {
+    "name": "Simu Liu",
+    "character": "Shang-Chi",
+    "photo": "https://image.tmdb.org/t/p/w185/cCx2OghLj9KN73oyRZe92i2p3Ih.jpg"
+   },
+   {
+    "name": "James Marsden",
+    "character": "Scott Summers / Cyclops",
+    "photo": "https://image.tmdb.org/t/p/w185/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg"
+   },
+   {
+    "name": "Joseph Quinn",
+    "character": "Johnny Storm / Human Torch",
+    "photo": "https://image.tmdb.org/t/p/w185/zshhuioZaH8S5ZKdMcojzWi1ntl.jpg"
+   },
+   {
+    "name": "Sebastian Stan",
+    "character": "Bucky Barnes / Winter Soldier",
+    "photo": "https://image.tmdb.org/t/p/w185/v20RLWst39klatsqUgSrwHxhwee.jpg"
+   },
+   {
+    "name": "David Harbour",
+    "character": "Alexei Shostakov / Red Guardian",
+    "photo": "https://image.tmdb.org/t/p/w185/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+   },
+   {
+    "name": "Letitia Wright",
+    "character": "Shuri",
+    "photo": "https://image.tmdb.org/t/p/w185/f7PevpEeBqwzACPhoZ8K3ktrKvE.jpg"
+   },
+   {
+    "name": "Danny Ramirez",
+    "character": "Joaquin Torres / Falcon",
+    "photo": "https://image.tmdb.org/t/p/w185/7ZvcfWA5O5ULiupbHZtGGEPwnpI.jpg"
+   },
+   {
+    "name": "Tenoch Huerta Mejía",
+    "character": "Namor",
+    "photo": "https://image.tmdb.org/t/p/w185/cgHc2IeZ5ifsAhTKW4Rddh2EP9h.jpg"
+   },
+   {
+    "name": "Ian McKellen",
+    "character": "Erik Lehnsherr / Magneto",
+    "photo": "https://image.tmdb.org/t/p/w185/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
+   },
+   {
+    "name": "Patrick Stewart",
+    "character": "Professor Charles Xavier / Professor X",
+    "photo": "https://image.tmdb.org/t/p/w185/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg"
+   },
+   {
+    "name": "Hayley Atwell",
+    "character": "Peggy Carter",
+    "photo": "https://image.tmdb.org/t/p/w185/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg"
+   },
+   {
+    "name": "Tom Hiddleston",
+    "character": "Loki",
+    "photo": "https://image.tmdb.org/t/p/w185/mclHxMm8aPlCPKptP67257F5GPo.jpg"
+   },
+   {
+    "name": "Lewis Pullman",
+    "character": "Bob / Sentry",
+    "photo": "https://image.tmdb.org/t/p/w185/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
+   },
+   {
+    "name": "Kelsey Grammer",
+    "character": "Hank McCoy / Beast",
+    "photo": "https://image.tmdb.org/t/p/w185/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg"
+   },
+   {
+    "name": "Kathryn Newton",
+    "character": "Cassie Lang",
+    "photo": "https://image.tmdb.org/t/p/w185/3mos4oK6bps0uhQzW1L7nj5O0Gd.jpg"
+   },
+   {
+    "name": "Owen Wilson",
+    "character": "Mobius",
+    "photo": "https://image.tmdb.org/t/p/w185/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
+   },
+   {
+    "name": "Winston Duke",
+    "character": "M'Baku",
+    "photo": "https://image.tmdb.org/t/p/w185/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg"
+   },
+   {
+    "name": "Alan Cumming",
+    "character": "Kurt Wagner / Nightcrawler",
+    "photo": "https://image.tmdb.org/t/p/w185/axil8ufunARfqyU4ceZNh36fkVQ.jpg"
+   },
+   {
+    "name": "Hannah John-Kamen",
+    "character": "Ava Starr / Ghost",
+    "photo": "https://image.tmdb.org/t/p/w185/2fqNQQW3B7upH4rBubhxXkIIoGk.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Once, there was nothing. Then, there was the new world. The firmament cooled, and he raised up a land. This land. And upon, he set his many kingdoms and peopled it his children. From the witch-breed of Avalon, to the red demons of Savage Land, to the fighting pits of Helios. Doom gave us life and promise. May we be worthy of his gifts. Before the awakening, our souls were lost. But now we have found meaning. We are home. God Emperor Doom has brought us home.",
+    "speaker": "Reed Richards"
+   }
+  ],
+  "wikiquote": "Avengers: Doomsday"
+ },
+ {
   "slug": "tmdb-299534",
   "tmdb": "299534",
   "title": "Avengers: Endgame",
@@ -51979,6 +52185,223 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "Obi-Wan Kenobi (TV series)"
+ },
+ {
+  "slug": "tmdb-5723",
+  "tmdb": "5723",
+  "title": "Once",
+  "year": 2007,
+  "directors": [
+   "John Carney"
+  ],
+  "cast": [
+   "Glen Hansard",
+   "Markéta Irglová",
+   "Hugh Walsh",
+   "Gerard Hendrick",
+   "Alaistair Foley",
+   "Geoff Minogue",
+   "Bill Hodnett",
+   "Danuse Ktrestova",
+   "Darren Healy",
+   "Mal Whyte",
+   "Marcella Plunkett",
+   "Niall Cleary",
+   "Wiltold Owski",
+   "Krzysztos Tlotka",
+   "Tomek Glowacki"
+  ],
+  "genres": [
+   "Drama",
+   "Music",
+   "Romance"
+  ],
+  "countries": [
+   "Ireland",
+   "USA"
+  ],
+  "runtime": 87,
+  "tagline": "How often do you find the right person?",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/p1XSyBriqz7oBWoVcRqYlB6Kve3.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/p1XSyBriqz7oBWoVcRqYlB6Kve3.jpg",
+   "https://image.tmdb.org/t/p/w1280/8p6HdiVBzuOrGZQfNaxkeLXmr9u.jpg",
+   "https://image.tmdb.org/t/p/w1280/77NtTnLxGsLDNZp13RZmVkK8cHT.jpg",
+   "https://image.tmdb.org/t/p/w1280/q3MTqFmOrqtV0sfMC3DJ9dgT5Vb.jpg",
+   "https://image.tmdb.org/t/p/w1280/aSO36UJIfAuryb4gO4FH3jcEfja.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/once/",
+  "rating": 7.431,
+  "roles": [
+   {
+    "name": "Glen Hansard",
+    "character": "Guy",
+    "photo": "https://image.tmdb.org/t/p/w185/pakY1aGMATKzebPUmGuzXeK4zOG.jpg"
+   },
+   {
+    "name": "Markéta Irglová",
+    "character": "Girl",
+    "photo": "https://image.tmdb.org/t/p/w185/9EHdhk4NNja86qSdlDGrgFS6O08.jpg"
+   },
+   {
+    "name": "Hugh Walsh",
+    "character": "Timmy Drummer",
+    "photo": null
+   },
+   {
+    "name": "Gerard Hendrick",
+    "character": "Lead Guitarist",
+    "photo": null
+   },
+   {
+    "name": "Alaistair Foley",
+    "character": "Bassist",
+    "photo": null
+   },
+   {
+    "name": "Geoff Minogue",
+    "character": "Eamon",
+    "photo": "https://image.tmdb.org/t/p/w185/m1YAlawbJEm09DQyAPTromopjpZ.jpg"
+   },
+   {
+    "name": "Bill Hodnett",
+    "character": "Guy's Dad",
+    "photo": null
+   },
+   {
+    "name": "Danuse Ktrestova",
+    "character": "Girl's Mother",
+    "photo": null
+   },
+   {
+    "name": "Darren Healy",
+    "character": "Heroin Addict",
+    "photo": "https://image.tmdb.org/t/p/w185/baLBXjo5WSinDLbOAiULoG6CFC8.jpg"
+   },
+   {
+    "name": "Mal Whyte",
+    "character": "Bill",
+    "photo": "https://image.tmdb.org/t/p/w185/xx3kSQHvfWb5tCgqSeOkqDGrejt.jpg"
+   },
+   {
+    "name": "Marcella Plunkett",
+    "character": "Ex Girlfriend",
+    "photo": "https://image.tmdb.org/t/p/w185/ieeuGpDxOQMvSzNYehDZT7FMCLR.jpg"
+   },
+   {
+    "name": "Niall Cleary",
+    "character": "Bob",
+    "photo": null
+   },
+   {
+    "name": "Wiltold Owski",
+    "character": "Man Watching TV",
+    "photo": null
+   },
+   {
+    "name": "Krzysztos Tlotka",
+    "character": "Man Watching TV",
+    "photo": null
+   },
+   {
+    "name": "Tomek Glowacki",
+    "character": "Man Watching TV",
+    "photo": null
+   },
+   {
+    "name": "Attila Kouvacs",
+    "character": "Man Watching TV",
+    "photo": null
+   },
+   {
+    "name": "Sean Miller",
+    "character": "Bank Manager",
+    "photo": null
+   },
+   {
+    "name": "Pat McGrath",
+    "character": "Drunk",
+    "photo": null
+   },
+   {
+    "name": "Praghosa",
+    "character": "Hari Krishna",
+    "photo": null
+   },
+   {
+    "name": "Kate Haugh",
+    "character": "Baby",
+    "photo": null
+   },
+   {
+    "name": "Senan Haugh",
+    "character": "Husband",
+    "photo": null
+   },
+   {
+    "name": "Catherine Hansard",
+    "character": "Singer at Party",
+    "photo": null
+   },
+   {
+    "name": "Pete Short",
+    "character": "Singer at Party",
+    "photo": null
+   },
+   {
+    "name": "Fergus O'Farrell",
+    "character": "Singer at Party",
+    "photo": null
+   },
+   {
+    "name": "Bob Hoban",
+    "character": "Shop Assistant Bogarts",
+    "photo": null
+   },
+   {
+    "name": "Martina Akindojctimi",
+    "character": "Person on Stoop",
+    "photo": null
+   },
+   {
+    "name": "Ruslan Mannanu",
+    "character": "Person on Stoop",
+    "photo": null
+   },
+   {
+    "name": "Francis Usanga",
+    "character": "Person on Stoop",
+    "photo": null
+   },
+   {
+    "name": "Prince Tylot Khumaho",
+    "character": "Person on Stoop",
+    "photo": null
+   },
+   {
+    "name": "Joe Adebe",
+    "character": "Person on Stoop",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "There's all your money. I'm just dying sick and all. Look, there's 20 cent. Look it. Look, don't fucking rob me. I'm down there trying to fucking make a living like anyone else. The two of us is on the same team, man. I'm sorry, right, I'm sorry, man. But you're right. You're rapid, you are. You want money, just fucking, just ask me for it. Don't have me chase you all the way up the street for it.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Batteries are pretty low, but it should work. I give it back. No problem. Keep it. I have to go now. I'll talk to you later. You don't want to get a cup of tea or something? I'd love to... just talk to you a bit more. I have responsibilities. I have to go home.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Now, so let me give you the tour. That is your live rooms in there. This is a new desk. You got your hard drive and you got your outboard gear. Now all in all we're talking about three grand for a weekend of...",
+    "speaker": null,
+    "source": "subtitles"
+   }
+  ],
+  "wikiquote": "Once (film)"
  },
  {
   "slug": "tmdb-466272",
