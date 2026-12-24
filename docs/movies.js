@@ -24111,6 +24111,212 @@ window.MOVIES = [
   "wikiquote": "Dune (2021 film)"
  },
  {
+  "slug": "tmdb-1170608",
+  "tmdb": "1170608",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "directors": [
+   "Denis Villeneuve"
+  ],
+  "cast": [
+   "Timothée Chalamet",
+   "Zendaya",
+   "Jason Momoa",
+   "Florence Pugh",
+   "Anya Taylor-Joy",
+   "Robert Pattinson",
+   "Dave Whitehead",
+   "Ida Brooke",
+   "Nakoa-Wolf Momoa",
+   "Javier Bardem",
+   "Isaach de Bankolé",
+   "Charlotte Rampling",
+   "Rebecca Ferguson",
+   "Hassam Ghancy",
+   "Oscar Isaac"
+  ],
+  "genres": [
+   "Science Fiction",
+   "Drama",
+   "Action"
+  ],
+  "countries": [
+   "USA",
+   "United Arab Emirates"
+  ],
+  "runtime": 151,
+  "tagline": "The epic conclusion.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+   "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+   "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+   "https://image.tmdb.org/t/p/w1280/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/dune-part-three/",
+  "rating": 7.4,
+  "roles": [
+   {
+    "name": "Timothée Chalamet",
+    "character": "Paul Atreides",
+    "photo": "https://image.tmdb.org/t/p/w185/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+   },
+   {
+    "name": "Zendaya",
+    "character": "Chani",
+    "photo": "https://image.tmdb.org/t/p/w185/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
+   },
+   {
+    "name": "Jason Momoa",
+    "character": "Hayt / Duncan Idaho",
+    "photo": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+   },
+   {
+    "name": "Florence Pugh",
+    "character": "Empress Irulan",
+    "photo": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+   },
+   {
+    "name": "Anya Taylor-Joy",
+    "character": "Alia Atreides",
+    "photo": "https://image.tmdb.org/t/p/w185/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
+   },
+   {
+    "name": "Robert Pattinson",
+    "character": "Scytale",
+    "photo": "https://image.tmdb.org/t/p/w185/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+   },
+   {
+    "name": "Dave Whitehead",
+    "character": "Guild Navigator (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
+   },
+   {
+    "name": "Ida Brooke",
+    "character": "Ghanima",
+    "photo": "https://image.tmdb.org/t/p/w185/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg"
+   },
+   {
+    "name": "Nakoa-Wolf Momoa",
+    "character": "Leto",
+    "photo": "https://image.tmdb.org/t/p/w185/y5dhw5L3M0ZVgaJm7qA67cQGOsJ.jpg"
+   },
+   {
+    "name": "Javier Bardem",
+    "character": "Stilgar",
+    "photo": "https://image.tmdb.org/t/p/w185/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+   },
+   {
+    "name": "Isaach de Bankolé",
+    "character": "Farok",
+    "photo": "https://image.tmdb.org/t/p/w185/aGjABQBgTA3tduuh54hzWx0aQ44.jpg"
+   },
+   {
+    "name": "Charlotte Rampling",
+    "character": "Reverend Mother Helen Gaius Mohiam",
+    "photo": "https://image.tmdb.org/t/p/w185/7fhg5FCcl0VfYERP5D0unpybqgx.jpg"
+   },
+   {
+    "name": "Rebecca Ferguson",
+    "character": "Lady Jessica",
+    "photo": "https://image.tmdb.org/t/p/w185/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+   },
+   {
+    "name": "Hassam Ghancy",
+    "character": "Otheym - Imperial Commander",
+    "photo": "https://image.tmdb.org/t/p/w185/6kjD4BGf0DvgQSwRVjzFLaFXfIk.jpg"
+   },
+   {
+    "name": "Oscar Isaac",
+    "character": "Duke Leto",
+    "photo": "https://image.tmdb.org/t/p/w185/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+   },
+   {
+    "name": "Christopher Walken",
+    "character": "Emperor Shaddam Corrino IV",
+    "photo": "https://image.tmdb.org/t/p/w185/ApgDL7nudR9T2GpjCG4vESgymO2.jpg"
+   },
+   {
+    "name": "Rebecca Calder",
+    "character": "Irulan's Maid #1",
+    "photo": "https://image.tmdb.org/t/p/w185/2pkBR7d9MMrgRUBopEc7kRP8ZJL.jpg"
+   },
+   {
+    "name": "Yaseen Aroussi",
+    "character": "Young Soldier #1",
+    "photo": "https://image.tmdb.org/t/p/w185/r7s664tLyRUVkd6VOX33Op06dcc.jpg"
+   },
+   {
+    "name": "Mehdi Meskar",
+    "character": "Young Soldier #2",
+    "photo": "https://image.tmdb.org/t/p/w185/3fI0vl6ifxJHkRtMEAll9z1X2P6.jpg"
+   },
+   {
+    "name": "Diyar Bozkurt",
+    "character": "Frightened Soldier #1",
+    "photo": "https://image.tmdb.org/t/p/w185/2Qng3MK8joRM5mAvZiLoKUWbgS0.jpg"
+   },
+   {
+    "name": "Adda Senani",
+    "character": "Frightened Soldier #2",
+    "photo": "https://image.tmdb.org/t/p/w185/l1z0QUvQin1N5MpkrTiPXbs2RtC.jpg"
+   },
+   {
+    "name": "Joseph Beddelem",
+    "character": "Blind Hero Veteran",
+    "photo": "https://image.tmdb.org/t/p/w185/3huFmzh7t8mQvDte7GK3s5Aiuiv.jpg"
+   },
+   {
+    "name": "Mohammed Faisal Mostafa",
+    "character": "Fremen Guerrilla",
+    "photo": null
+   },
+   {
+    "name": "Zaydun Khalaf",
+    "character": "Trafficker Leader",
+    "photo": "https://image.tmdb.org/t/p/w185/vZPMRDIfgxjnPGXtF9ysK8Mh5RJ.jpg"
+   },
+   {
+    "name": "Jean-Louis Loca",
+    "character": "Frightening Priest",
+    "photo": "https://image.tmdb.org/t/p/w185/kvDmmJ5C8Gbr13wgqVdwnKsWwg0.jpg"
+   },
+   {
+    "name": "Oxa Hazel",
+    "character": "Fremen Servant",
+    "photo": null
+   },
+   {
+    "name": "Fergus Craig",
+    "character": "Ground Technician",
+    "photo": "https://image.tmdb.org/t/p/w185/j6Wft1bUQKuuwGu2YJ5RAOjlgTq.jpg"
+   },
+   {
+    "name": "Arman Ansari",
+    "character": "Chatt",
+    "photo": null
+   },
+   {
+    "name": "Mohamed Ouali",
+    "character": "Imperial Guard",
+    "photo": "https://image.tmdb.org/t/p/w185/tEc3lzySB2rLi4Vnm59sc7znvfY.jpg"
+   },
+   {
+    "name": "Stanislava Nikolic",
+    "character": "Irulan's Maid",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "You promised that you would never take power into your own hands! You convinced me that this was your home, that I was your home!",
+    "speaker": "Chani"
+   }
+  ],
+  "wikiquote": "Dune: Part Three"
+ },
+ {
   "slug": "tmdb-693134",
   "tmdb": "693134",
   "title": "Dune: Part Two",
@@ -98938,6 +99144,223 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "True Detective"
+ },
+ {
+  "slug": "tmdb-1340206",
+  "tmdb": "1340206",
+  "title": "Tuner",
+  "year": 2025,
+  "directors": [
+   "Daniel Roher"
+  ],
+  "cast": [
+   "Leo Woodall",
+   "Dustin Hoffman",
+   "Lior Raz",
+   "Havana Rose Liu",
+   "Tovah Feldshuh",
+   "Gil Cohen",
+   "Nissan Sakira",
+   "Alisen Richmond-Peck",
+   "Ellyn Jameson",
+   "Tim Blair",
+   "Jean Yoon",
+   "Nicola Correia Damude",
+   "Amy Lee",
+   "David Reale",
+   "Graham Knox"
+  ],
+  "genres": [
+   "Crime",
+   "Romance",
+   "Music"
+  ],
+  "countries": [
+   "Canada",
+   "USA"
+  ],
+  "runtime": 108,
+  "tagline": "Everybody has one hidden talent.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+   "https://image.tmdb.org/t/p/w1280/sT5Inhc0aaReSZoufWgfJTQUbKp.jpg",
+   "https://image.tmdb.org/t/p/w1280/2f5Viug0j2jskSmeyhd89QYhqmS.jpg",
+   "https://image.tmdb.org/t/p/w1280/jLuDMKRriFxuGpPuESD1nEXCB8i.jpg",
+   "https://image.tmdb.org/t/p/w1280/rwqQn4F32WTyl1kRob86rRBCj90.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/tuner/",
+  "rating": 7.521,
+  "roles": [
+   {
+    "name": "Leo Woodall",
+    "character": "Niki White",
+    "photo": "https://image.tmdb.org/t/p/w185/aurLg09FobKlhY3fNLg2xyiNBaZ.jpg"
+   },
+   {
+    "name": "Dustin Hoffman",
+    "character": "Harry Horowitz",
+    "photo": "https://image.tmdb.org/t/p/w185/yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg"
+   },
+   {
+    "name": "Lior Raz",
+    "character": "Uri",
+    "photo": "https://image.tmdb.org/t/p/w185/6uHFnt0iZtcdTOXAXThqfQhuG5T.jpg"
+   },
+   {
+    "name": "Havana Rose Liu",
+    "character": "Ruthie",
+    "photo": "https://image.tmdb.org/t/p/w185/lqdialbfdj5l4KYMSlL4aausMaV.jpg"
+   },
+   {
+    "name": "Tovah Feldshuh",
+    "character": "Marla",
+    "photo": "https://image.tmdb.org/t/p/w185/c0VOkTP88UneW37YOBebtBhMHYF.jpg"
+   },
+   {
+    "name": "Gil Cohen",
+    "character": "Yoni",
+    "photo": "https://image.tmdb.org/t/p/w185/lHZi4fChatE5ul54xaAAWppQ8sR.jpg"
+   },
+   {
+    "name": "Nissan Sakira",
+    "character": "Benny",
+    "photo": "https://image.tmdb.org/t/p/w185/hGr4YLXaNZ6nWOOQ9Wih6QNqOU.jpg"
+   },
+   {
+    "name": "Alisen Richmond-Peck",
+    "character": "Mansion Homeowner",
+    "photo": "https://image.tmdb.org/t/p/w185/jKf27PDUjzz3rTxbDgC2IGctzik.jpg"
+   },
+   {
+    "name": "Ellyn Jameson",
+    "character": "Ellyn",
+    "photo": "https://image.tmdb.org/t/p/w185/yFqpEIrksO401nPXSKmt5nGBZyz.jpg"
+   },
+   {
+    "name": "Tim Blair",
+    "character": "Studio Manager",
+    "photo": "https://image.tmdb.org/t/p/w185/3oWIX1wp5OnF10bD1ToMf13nrKu.jpg"
+   },
+   {
+    "name": "Jean Yoon",
+    "character": "Dr. Madeline Richard",
+    "photo": "https://image.tmdb.org/t/p/w185/ce8sXtsy7HNGWG0xqSo4QTaghjM.jpg"
+   },
+   {
+    "name": "Nicola Correia Damude",
+    "character": "Brownstone Homeowner",
+    "photo": "https://image.tmdb.org/t/p/w185/dXCTl0yKbMzt6sDacI1rrt8lQv3.jpg"
+   },
+   {
+    "name": "Amy Lee",
+    "character": "Event Planner",
+    "photo": "https://image.tmdb.org/t/p/w185/qB0c9cnFzqqoT5b6EWoBiCZIcVn.jpg"
+   },
+   {
+    "name": "David Reale",
+    "character": "Travis Conway",
+    "photo": "https://image.tmdb.org/t/p/w185/6Mo33Tpd9Ou7nRjKjZ1iMBc2jq0.jpg"
+   },
+   {
+    "name": "Graham Knox",
+    "character": "Security Guard",
+    "photo": "https://image.tmdb.org/t/p/w185/tHZrICKaBAMClFR1Quv8DlPGGpj.jpg"
+   },
+   {
+    "name": "Alexandra Verma",
+    "character": "Cashier",
+    "photo": "https://image.tmdb.org/t/p/w185/m5apOaiWpImoIX33hndPxKpeoCP.jpg"
+   },
+   {
+    "name": "Bridget Lisbeth Gaines",
+    "character": "Judy in Ruthie's Orchestra",
+    "photo": null
+   },
+   {
+    "name": "Ari Cohen Mann",
+    "character": "Ari in Ruthie's Orchestra",
+    "photo": null
+   },
+   {
+    "name": "Jonnie Park",
+    "character": "Sung",
+    "photo": "https://image.tmdb.org/t/p/w185/lcIPg223TayLkrDvaizIOwSADQY.jpg"
+   },
+   {
+    "name": "Rek Lee",
+    "character": "Jinwoo",
+    "photo": "https://image.tmdb.org/t/p/w185/81Xk2aOTgEP9PjZ0smCrXP7Spcc.jpg"
+   },
+   {
+    "name": "C.S. Lee",
+    "character": "Yong",
+    "photo": "https://image.tmdb.org/t/p/w185/cjqzZKv7iCDk2o5Wp2TlhxuQi52.jpg"
+   },
+   {
+    "name": "Earl McLean Jr.",
+    "character": "Mr. Douglas",
+    "photo": null
+   },
+   {
+    "name": "Herbie Hancock",
+    "character": "Herbie Hancock",
+    "photo": "https://image.tmdb.org/t/p/w185/xjXWB5vdaiU9wUiOAkQeRY0cwob.jpg"
+   },
+   {
+    "name": "Abanoub Andraous",
+    "character": "Nurse",
+    "photo": "https://image.tmdb.org/t/p/w185/gORqr1Qfm0vE90OFssGKQUxCmLm.jpg"
+   },
+   {
+    "name": "Ty Kostyk",
+    "character": "Orderly",
+    "photo": null
+   },
+   {
+    "name": "Jean Reno",
+    "character": "Marius Maissner",
+    "photo": "https://image.tmdb.org/t/p/w185/mw0EZJYz3kiFq9fNxsML773gotF.jpg"
+   },
+   {
+    "name": "Dorren Lee",
+    "character": "Maissner Assistant",
+    "photo": "https://image.tmdb.org/t/p/w185/ge9mgrsnqAahwbsHJMX5lTuKtOU.jpg"
+   },
+   {
+    "name": "David Baik",
+    "character": "Ruthie's Orchestra / String Quartet",
+    "photo": null
+   },
+   {
+    "name": "Cameron Breiter",
+    "character": "Ruthie's Orchestra",
+    "photo": null
+   },
+   {
+    "name": "Lexie Jana Krakowski",
+    "character": "Ruthie's Orchestra / String Quartet",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Well, actually, yes, he was a child prodigy, but he doesn't play anymore because of his hearing condition. Maybe you can inspire him. Oh, okay. Thank you, Harry. She clearly has to go. I do, I gotta go. That's all right. Okay, so walk her to class. She doesn't want me to walk her to class. That's unnecessary, thank you. I can... Well, the menschy thing to do is at least carry her books.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "No, I never stole anything in my life. This is Niki. He is my tuning apprentice. He's more like my nephew, though we're not related. And I'll tell you one thing, he is very eligible, but he has a hearing condition, as you can see from his plugs, which are not hearing aids, although that's a common mistake. He's not being rude, it's doctor's orders.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Oh, am I glad to see you. You owe me a steak dinner. You carried her books. We actually brought you some donuts, but the nurse confiscated them. Fucking vultures. A pain in the ass. She's eating my donuts as we speak. Niki, go get the box. Niki, don't listen to him. Sorry, Harry. Marla's in charge. You used to be on my side.",
+    "speaker": null,
+    "source": "subtitles"
+   }
+  ],
+  "wikiquote": null
  },
  {
   "slug": "tmdb-77950",
