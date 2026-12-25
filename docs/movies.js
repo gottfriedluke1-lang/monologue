@@ -82676,6 +82676,226 @@ window.MOVIES = [
   "wikiquote": "The Holdovers"
  },
  {
+  "slug": "tmdb-1581",
+  "tmdb": "1581",
+  "title": "The Holiday",
+  "year": 2006,
+  "directors": [
+   "Nancy Meyers"
+  ],
+  "cast": [
+   "Cameron Diaz",
+   "Kate Winslet",
+   "Jude Law",
+   "Jack Black",
+   "Eli Wallach",
+   "Edward Burns",
+   "Rufus Sewell",
+   "Miffy Englefield",
+   "Emma Pritchard",
+   "Sarah Parish",
+   "Shannyn Sossamon",
+   "Bill Macy",
+   "Shelley Berman",
+   "Kathryn Hahn",
+   "John Krasinski"
+  ],
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 136,
+  "tagline": "It's Christmas Eve and we are going to go celebrate being young and being alive.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+   "https://image.tmdb.org/t/p/w1280/21XirPDxumRORqlCFmamwUNrPLV.jpg",
+   "https://image.tmdb.org/t/p/w1280/2fGBiVAkqMGWOrrWpkinBANeqyC.jpg",
+   "https://image.tmdb.org/t/p/w1280/6JsSj8Km9Nj9m20YiAT8QqXK6cH.jpg",
+   "https://image.tmdb.org/t/p/w1280/x1bxL87uvmdcZxGkKPjn0c7wjWM.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/the-holiday/",
+  "rating": 7.099,
+  "roles": [
+   {
+    "name": "Cameron Diaz",
+    "character": "Amanda",
+    "photo": "https://image.tmdb.org/t/p/w185/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
+   },
+   {
+    "name": "Kate Winslet",
+    "character": "Iris",
+    "photo": "https://image.tmdb.org/t/p/w185/cPRq7uH3PIFcHilP15BrMKunink.jpg"
+   },
+   {
+    "name": "Jude Law",
+    "character": "Graham",
+    "photo": "https://image.tmdb.org/t/p/w185/6UadpSbfC39WMChAcdnNunzwDxv.jpg"
+   },
+   {
+    "name": "Jack Black",
+    "character": "Miles",
+    "photo": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+   },
+   {
+    "name": "Eli Wallach",
+    "character": "Arthur",
+    "photo": "https://image.tmdb.org/t/p/w185/tX1kYpW1K8XjEA3i9FXrgFqNAaw.jpg"
+   },
+   {
+    "name": "Edward Burns",
+    "character": "Ethan",
+    "photo": "https://image.tmdb.org/t/p/w185/pTLdPUSxDUcdmvy91LGCF3pk0AM.jpg"
+   },
+   {
+    "name": "Rufus Sewell",
+    "character": "Jasper",
+    "photo": "https://image.tmdb.org/t/p/w185/yc2EWyg45GO03YqDttaEhjvegiE.jpg"
+   },
+   {
+    "name": "Miffy Englefield",
+    "character": "Sophie",
+    "photo": "https://image.tmdb.org/t/p/w185/bE1hlUbNbaCSjioRPqg5TbLlfUS.jpg"
+   },
+   {
+    "name": "Emma Pritchard",
+    "character": "Olivia",
+    "photo": null
+   },
+   {
+    "name": "Sarah Parish",
+    "character": "Hannah",
+    "photo": "https://image.tmdb.org/t/p/w185/5GmD0kvvZH6TOEoIxkzj0U1ItUP.jpg"
+   },
+   {
+    "name": "Shannyn Sossamon",
+    "character": "Maggie",
+    "photo": "https://image.tmdb.org/t/p/w185/h7oiKMaoq0J5DM3PBZxffF9uJo4.jpg"
+   },
+   {
+    "name": "Bill Macy",
+    "character": "Ernie",
+    "photo": "https://image.tmdb.org/t/p/w185/gs6oJkNvogz8mr1azGiPBNY0yyw.jpg"
+   },
+   {
+    "name": "Shelley Berman",
+    "character": "Norman",
+    "photo": "https://image.tmdb.org/t/p/w185/2BSAgiQ1vuD7I04mteW0BGw89ro.jpg"
+   },
+   {
+    "name": "Kathryn Hahn",
+    "character": "Bristol",
+    "photo": "https://image.tmdb.org/t/p/w185/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg"
+   },
+   {
+    "name": "John Krasinski",
+    "character": "Ben",
+    "photo": "https://image.tmdb.org/t/p/w185/pmVGDb6Yl6OyFcHVGbu1EYNfyFK.jpg"
+   },
+   {
+    "name": "Alex O'Loughlin",
+    "character": "Kissing Couple",
+    "photo": "https://image.tmdb.org/t/p/w185/l3Cd7jD3r3TLkqWaDijmK7GgWxo.jpg"
+   },
+   {
+    "name": "Odette Annable",
+    "character": "Kissing Couple",
+    "photo": "https://image.tmdb.org/t/p/w185/zbEaTdg8a7USjfH5LxaU2U3W6Zb.jpg"
+   },
+   {
+    "name": "Bundle Williams",
+    "character": "Girl in Pub",
+    "photo": null
+   },
+   {
+    "name": "Suzanne Dizon",
+    "character": "Newspaper Party Guest",
+    "photo": null
+   },
+   {
+    "name": "Terry Diab",
+    "character": "Night Editor",
+    "photo": "https://image.tmdb.org/t/p/w185/6dIiCTIAyPL0gufJpap750X8D2t.jpg"
+   },
+   {
+    "name": "Kenneth Danziger",
+    "character": "Editor",
+    "photo": null
+   },
+   {
+    "name": "Hope Riley",
+    "character": "Sarah Smith-Alcott",
+    "photo": "https://image.tmdb.org/t/p/w185/mFjpWkam1nx1MIfurS7dh9OVTH0.jpg"
+   },
+   {
+    "name": "Gilbert Esquivel",
+    "character": "Gardener",
+    "photo": null
+   },
+   {
+    "name": "Steven Bruns",
+    "character": "Couple on Plane",
+    "photo": null
+   },
+   {
+    "name": "Nikki Novak",
+    "character": "Couple on Plane",
+    "photo": "https://image.tmdb.org/t/p/w185/pd8J9sZTopKutgnxGmzEj2NDiBS.jpg"
+   },
+   {
+    "name": "Judith Drake",
+    "character": "Woman on Plane",
+    "photo": "https://image.tmdb.org/t/p/w185/7ou1hID0A4rmixEx2QDib97Pkgh.jpg"
+   },
+   {
+    "name": "Pamela Dunlap",
+    "character": "Woman on Plane",
+    "photo": "https://image.tmdb.org/t/p/w185/CfBYRQX351JEt7TdIyP8TXL1FK.jpg"
+   },
+   {
+    "name": "Hal Douglas",
+    "character": "Movie Trailer Narrator (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/yMgGDqeFcc8HXoZfvzoa9oZnIa8.jpg"
+   },
+   {
+    "name": "Jay Simpson",
+    "character": "Limo Driver",
+    "photo": "https://image.tmdb.org/t/p/w185/4UDQaaRqvMqPwJbUxJVZ7u6P7Wt.jpg"
+   },
+   {
+    "name": "Siobhan Pestano",
+    "character": "Couple with Dog",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Listen... I know it's hard to believe when people say \"I know how you feel\"... but I actually know how you feel. You see, I was... seeing someone, back in London. We work for the same newspaper. Then I found he was seeing this other girl, Sarah, from the circulation department on the 19th floor. It turned out he wasn't in love with me like I thought. What I'm trying to say is... I understand feeling as small and insignificant as humanely possible. How it can actually ache in places you didn't know you had inside you. It doesn't matter how many new haircuts you get, or gyms you join, or how many glasses of chardonnay you drink with your girlfriends, you still go to bed every night going over every detail and wonder what you did wrong or how you could have misunderstood. And how in the hell, for that brief moment, you could think that you were that happy. And sometimes you can even convince yourself that he'll see the light and show up at your door. And after all that... however long \"all that\" may be... you'll go somewhere new. And you'll meet people who make you feel worthwhile again. And little pieces of your soul will finally come back. And all that fuzzy stuff, those years of your life that you wasted... that will eventually begin to fade.",
+    "speaker": "Iris"
+   },
+   {
+    "text": "I have another scenario for you – I'm in love with you. I apologize for the blunt delivery, but as problematic as this fact may be, I'm in love... with YOU. I'm not feeling this because you're leaving, and not because it feels good to feel this way... which, by the way, it does, or did before you went off like that. I can't figure out the mathematics of this, I just know I love you. I can't believe how many times I'm saying it! And I never thought I'd feel this way again, so that's pretty phenomenal. And I realize that I come as a package deal: three for the price of one. I know my package, perhaps in the light of day, isn't all that wonderful, but I finally know what I want and that, in itself, is a miracle. And what I want is YOU.",
+    "speaker": "Graham"
+   },
+   {
+    "text": "Oh my God! I thought I was talking to Graham! Can you just hold, please? I'm terribly sorry. (switches again) I can't believe you had sex with Amanda! The one thing she asked me was, 'Are there any men in your town?', and I assured her that there were not. And then you meet her and immediately get into her knickers!",
+    "speaker": "Iris"
+   },
+   {
+    "text": "I've lived here for 47 years. Back then, there were only six houses on this block. Every year, they tear another one down. Not that I blame them. They weren't that great to begin with. But that's how I got confused. I didn't recognize one house.",
+    "speaker": "Arthur"
+   },
+   {
+    "text": "Because you're hoping you're wrong. And every time she does something that tells you she's no good, you ignore it. And every time she comes through and surprises you, she wins you over, and you lose that argument with yourself, that she's not for you.",
+    "speaker": "Iris"
+   }
+  ],
+  "wikiquote": "The Holiday"
+ },
+ {
   "slug": "tmdb-70160",
   "tmdb": "70160",
   "title": "The Hunger Games",
@@ -97418,6 +97638,225 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "Toy Story 4"
+ },
+ {
+  "slug": "tmdb-1621",
+  "tmdb": "1621",
+  "title": "Trading Places",
+  "year": 1983,
+  "directors": [
+   "John Landis"
+  ],
+  "cast": [
+   "Dan Aykroyd",
+   "Eddie Murphy",
+   "Ralph Bellamy",
+   "Don Ameche",
+   "Denholm Elliott",
+   "Jamie Lee Curtis",
+   "Paul Gleason",
+   "Frank Oz",
+   "Jim Belushi",
+   "Kristin Holby",
+   "Alfred Drake",
+   "Bo Diddley",
+   "Al Franken",
+   "Tom Davis",
+   "Maurice Woods"
+  ],
+  "genres": [
+   "Comedy"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 116,
+  "tagline": "They're not just getting rich... They're getting even.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3FO1kbQmRlU1H6Kmn7sTfmd7mw9.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/3FO1kbQmRlU1H6Kmn7sTfmd7mw9.jpg",
+   "https://image.tmdb.org/t/p/w1280/gZa4qT32fooqBvQYqqw44fh7tZy.jpg",
+   "https://image.tmdb.org/t/p/w1280/6Yn0N1BUYTBJDH7FyDKdHzDXarw.jpg",
+   "https://image.tmdb.org/t/p/w1280/775Dc7LfAnIv2NxZe4lIVP63w7B.jpg",
+   "https://image.tmdb.org/t/p/w1280/aUghmDIPOduwtVY22yk69CruKKg.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/trading-places/",
+  "rating": 7.24,
+  "roles": [
+   {
+    "name": "Dan Aykroyd",
+    "character": "Louis Winthorpe III",
+    "photo": "https://image.tmdb.org/t/p/w185/iVMmeVJx8IpCEjlGBZWzIWvX5Qo.jpg"
+   },
+   {
+    "name": "Eddie Murphy",
+    "character": "Billy Ray Valentine",
+    "photo": "https://image.tmdb.org/t/p/w185/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
+   },
+   {
+    "name": "Ralph Bellamy",
+    "character": "Randolph Duke",
+    "photo": "https://image.tmdb.org/t/p/w185/vC6cdrUUewgurTlVXt36eRAtQKb.jpg"
+   },
+   {
+    "name": "Don Ameche",
+    "character": "Mortimer Duke",
+    "photo": "https://image.tmdb.org/t/p/w185/p2Q0LE3SECDvb5W2yAvvfRtzIyo.jpg"
+   },
+   {
+    "name": "Denholm Elliott",
+    "character": "Coleman",
+    "photo": "https://image.tmdb.org/t/p/w185/qqgkT4QMMUbiFztfcUVLPYRXAxD.jpg"
+   },
+   {
+    "name": "Jamie Lee Curtis",
+    "character": "Ophelia",
+    "photo": "https://image.tmdb.org/t/p/w185/eb0lIt32WwrjtCULe5z6l9eBf06.jpg"
+   },
+   {
+    "name": "Paul Gleason",
+    "character": "Clarence Beeks",
+    "photo": "https://image.tmdb.org/t/p/w185/a7PJofFcVpDxw2wAak1d56J7L4k.jpg"
+   },
+   {
+    "name": "Frank Oz",
+    "character": "Corrupt Cop",
+    "photo": "https://image.tmdb.org/t/p/w185/mb2JbT8s6LIgaxj6QTph0NW1pmI.jpg"
+   },
+   {
+    "name": "Jim Belushi",
+    "character": "Harvey",
+    "photo": "https://image.tmdb.org/t/p/w185/wIvFYH110ER7ukwR0qryQJJDQYH.jpg"
+   },
+   {
+    "name": "Kristin Holby",
+    "character": "Penelope Witherspoon",
+    "photo": "https://image.tmdb.org/t/p/w185/mKAawXYcJS3E1FomiN7UuOKQdZZ.jpg"
+   },
+   {
+    "name": "Alfred Drake",
+    "character": "President of Exchange",
+    "photo": "https://image.tmdb.org/t/p/w185/vDPLdlpfWz29cfe9PEXfvc6uFNx.jpg"
+   },
+   {
+    "name": "Bo Diddley",
+    "character": "Pawnbroker",
+    "photo": "https://image.tmdb.org/t/p/w185/wEvWkvFJU7DAl74d6mvZJDv6ceq.jpg"
+   },
+   {
+    "name": "Al Franken",
+    "character": "Baggage Handler #1",
+    "photo": "https://image.tmdb.org/t/p/w185/yQj4vgh6PHyupMe3mFeDaCNHfCq.jpg"
+   },
+   {
+    "name": "Tom Davis",
+    "character": "Baggage Handler #2",
+    "photo": "https://image.tmdb.org/t/p/w185/y7UogeVR1wdqQOmLc39FAj2dxHl.jpg"
+   },
+   {
+    "name": "Maurice Woods",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "Richard D. Fisher, Jr.",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "Anthony DiSabatino",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "Bonnie Behrend",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "Sunnie Merrill",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "James Newell",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "Mary St. John",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "Bonnie Tremena",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "David Schwartz",
+    "character": "Duke & Duke Employee",
+    "photo": null
+   },
+   {
+    "name": "Tom Degidon",
+    "character": "Duke Domestic",
+    "photo": null
+   },
+   {
+    "name": "William Magerman",
+    "character": "Duke Domestic",
+    "photo": null
+   },
+   {
+    "name": "Alan Dellay",
+    "character": "Duke Domestic",
+    "photo": null
+   },
+   {
+    "name": "Florence Anglin",
+    "character": "Duke Domestic",
+    "photo": null
+   },
+   {
+    "name": "Ray D'Amore",
+    "character": "Duke Domestic",
+    "photo": null
+   },
+   {
+    "name": "Bobra Suiter",
+    "character": "Duke Domestic",
+    "photo": null
+   },
+   {
+    "name": "Herb Peterson",
+    "character": "Duke Domestic",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Okay, pork belly prices have been dropping all morning, which means that everybody is waiting for it to hit rock bottom, so they can buy cheap and go long - which means that the people who own the pork belly contracts are goin' batshit. They're thinking, \"Hey, we're losin' all our goddamn money, and Christmas is around the corner, and I ain't gonna have no money to buy my son the G.I. Joe with the kung-fu grip, right? And my wife ain't gonna f... my wife ain't gonna make love to me 'cuz I ain't got no money, right?\" So they're panicking right now, they're screaming, \"SELL! SELL!\" 'Cuz they don't wanna lose all their money, right? They're panicking out there right now! I can feel it! They out there!",
+    "speaker": "Billy Ray"
+   },
+   {
+    "text": "Think big, think positive, never show any sign of weakness. Always go for the throat. Buy low, sell high. Fear - that's the other guy's problem. Nothing you have ever experienced will prepare you for the absolute carnage you are about to witness. The Super Bowl, the World Series - hah, they don't know what pressure is. In this building, it's either kill or be killed. You make no friends in the pits and you take no prisoners. One minute you're up half a million in soybeans and the next, boom, your kids don't go to college and they've repossessed your Bentley. Are you with me?",
+    "speaker": "Louis"
+   },
+   {
+    "text": "May I have your attention please? There is something vile that has never reared its ugly head in our two hundred and seven years of existence. There is a thief in the Heritage Club. And by \"thief,\" I do not mean the ordinary street punk our own Winthorpe had the courage to stand up to yesterday. Mild applause No, this thief is 100 times lower. And without further ado, may I introduce Mr. Clarence Beeks of Lyndhurst Security?",
+    "speaker": "Heritage Club President"
+   },
+   {
+    "text": "We are commodities brokers, William. Now, what are commodities? Commodities are agricultural products. Like coffee, that you had for breakfast, … wheat, which is used to make bread, … pork bellies, which is used to make bacon - which you might find in a bacon, lettuce, and tomato sandwich. And then there are other commodities, like frozen orange juice, … and gold. Though, of course, gold doesn't grow on trees like oranges. Clear so far?",
+    "speaker": "Randolph"
+   },
+   {
+    "text": "Good, William! Now, some of our clients are speculating that the price of gold will rise in the future. And we have other clients who are speculating that the price of gold will fall. They place their orders with us, and we buy, or sell, their gold for them.",
+    "speaker": "Randolph"
+   }
+  ],
+  "wikiquote": "Trading Places"
  },
  {
   "slug": "tmdb-1241983",
