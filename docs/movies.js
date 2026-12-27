@@ -103714,6 +103714,212 @@ window.MOVIES = [
   "wikiquote": null
  },
  {
+  "slug": "tmdb-791523",
+  "tmdb": "791523",
+  "title": "Wildwood",
+  "year": 2026,
+  "directors": [
+   "Travis Knight"
+  ],
+  "cast": [
+   "Peyton Elizabeth Lee",
+   "Jacob Tremblay",
+   "Carey Mulligan",
+   "Mahershala Ali",
+   "Richard E. Grant",
+   "Angela Bassett",
+   "Awkwafina",
+   "Amandla Stenberg",
+   "Tom Waits",
+   "Charlie Day",
+   "Blythe Danner",
+   "Jake Johnson",
+   "Maya Erskine",
+   "Rob Delaney",
+   "Jemaine Clement"
+  ],
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure",
+   "Family"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 132,
+  "tagline": "How far would you go for those you love?",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+   "https://image.tmdb.org/t/p/w1280/9nj4hBccBXBIrUpW7HHvrsownz2.jpg",
+   "https://image.tmdb.org/t/p/w1280/78R00KAKlasWHJOUnKynItIQvuD.jpg",
+   "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "https://image.tmdb.org/t/p/w1280/nOkYbOWYqQ6WRhOVfrWCPjejLHi.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/wildwood-2026/",
+  "rating": 8.2,
+  "roles": [
+   {
+    "name": "Peyton Elizabeth Lee",
+    "character": "Prue McKeel (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/ligDkFcgi5dE5SQpiaPX67FU1wy.jpg"
+   },
+   {
+    "name": "Jacob Tremblay",
+    "character": "Curtis Mehlberg (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg"
+   },
+   {
+    "name": "Carey Mulligan",
+    "character": "Alexandra (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
+   },
+   {
+    "name": "Mahershala Ali",
+    "character": "Brenden (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
+   },
+   {
+    "name": "Richard E. Grant",
+    "character": "Owl Rex (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+   },
+   {
+    "name": "Angela Bassett",
+    "character": "The General (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/tKnuviliyeKNGlo26IU5gIrJAtd.jpg"
+   },
+   {
+    "name": "Awkwafina",
+    "character": "Septima (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
+   },
+   {
+    "name": "Amandla Stenberg",
+    "character": "Niamh (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg"
+   },
+   {
+    "name": "Tom Waits",
+    "character": "Maksim (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg"
+   },
+   {
+    "name": "Charlie Day",
+    "character": "Dmitri (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg"
+   },
+   {
+    "name": "Blythe Danner",
+    "character": "The Seer (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/5fJM6RZXYKAd0ayRwB7osEAQ8YR.jpg"
+   },
+   {
+    "name": "Jake Johnson",
+    "character": "Mr. McKeel (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+   },
+   {
+    "name": "Maya Erskine",
+    "character": "Mrs. McKeel / Darla Thennis (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/ewWPWtwf3em6Fs094d0X54rzide.jpg"
+   },
+   {
+    "name": "Rob Delaney",
+    "character": "Samuel (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/xirfT1znRkkughLiPemKu3NhkKQ.jpg"
+   },
+   {
+    "name": "Jemaine Clement",
+    "character": "Roger Swindon (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/6eiNbeurpHb2fxIeT0RrJ0wRI25.jpg"
+   },
+   {
+    "name": "Tantoo Cardinal",
+    "character": "Iphigenia (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/rxhjfygJlPwztf36iRI7UDn5dr7.jpg"
+   },
+   {
+    "name": "Marc Evan Jackson",
+    "character": "Lars Svik (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/4TWP0nlhkxkZ5XzzZuz3RCoZjFX.jpg"
+   },
+   {
+    "name": "Ólafur Darri Ólafsson",
+    "character": "Seamus (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/5ZlxkgsiKh9d4fWzR23sDf8d3HO.jpg"
+   },
+   {
+    "name": "Len Cariou",
+    "character": "Richard (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/9VJeCcxHkPkN4xH4izmwYHXRMy2.jpg"
+   },
+   {
+    "name": "Arthur Knight",
+    "character": "Mac McKeel (voice)",
+    "photo": null
+   },
+   {
+    "name": "Jamie Sara Lewis",
+    "character": "Maid (voice)",
+    "photo": null
+   },
+   {
+    "name": "Ridley Knight",
+    "character": "Angus the Archer (voice)",
+    "photo": null
+   },
+   {
+    "name": "Jeannie Elias",
+    "character": "Busybody (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/iG0KyGZ5aFaUVMsbxP3Wd3v0mnn.jpg"
+   },
+   {
+    "name": "Colleen O'Shaughnessey",
+    "character": "Ember (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/y3Kl5tCX1XD6uyL9wefTRbEXTwj.jpg"
+   },
+   {
+    "name": "Andrew Morgado",
+    "character": "Coyote Soldier / Crowd (Adult) (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/or0uFYnXsFs5td9GYRukUN56sRy.jpg"
+   },
+   {
+    "name": "Paul Guyet",
+    "character": "Coyote Soldier (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/fPIagPjIFfv16VpgPK0521G0zip.jpg"
+   },
+   {
+    "name": "Imari Williams",
+    "character": "Coyote Soldier / Crowd (Adult) (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/qbz13nNK9Owz1kt52XWK7y9Xu3q.jpg"
+   },
+   {
+    "name": "Clé Bennett",
+    "character": "Warden Coyote (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/1q3tnlfS56wuzjBDf9ahhG169aP.jpg"
+   },
+   {
+    "name": "Patrick Labyorteaux",
+    "character": "Labyorteaux Wild Pig Cabbie (voice)",
+    "photo": "https://image.tmdb.org/t/p/w185/dTuCfBnVH8csjSo8FrOdaOjpegA.jpg"
+   },
+   {
+    "name": "William Knight",
+    "character": "Wounded Bandit (voice)",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Understand, Curtis. If you are keen to hold a weapon in your hand, know what it means to use it.",
+    "speaker": "Alexandra"
+   }
+  ],
+  "wikiquote": "Wildwood (film)"
+ },
+ {
   "slug": "tmdb-395834",
   "tmdb": "395834",
   "title": "Wind River",
