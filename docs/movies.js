@@ -24785,6 +24785,227 @@ window.MOVIES = [
   "wikiquote": null
  },
  {
+  "slug": "tmdb-162",
+  "tmdb": "162",
+  "title": "Edward Scissorhands",
+  "year": 1990,
+  "directors": [
+   "Tim Burton"
+  ],
+  "cast": [
+   "Johnny Depp",
+   "Winona Ryder",
+   "Dianne Wiest",
+   "Anthony Michael Hall",
+   "Kathy Baker",
+   "Robert Oliveri",
+   "Conchata Ferrell",
+   "Caroline Aaron",
+   "Dick Anthony Williams",
+   "O-Lan Jones",
+   "Vincent Price",
+   "Alan Arkin",
+   "Susan Blommaert",
+   "Linda Perri",
+   "John Davidson"
+  ],
+  "genres": [
+   "Fantasy",
+   "Drama",
+   "Romance"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 105,
+  "tagline": "Innocence is what he knows. Beauty is what she sees.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
+   "https://image.tmdb.org/t/p/w1280/3Nn5BOM1EVw1IYrv6MsbOS6N1Ol.jpg",
+   "https://image.tmdb.org/t/p/w1280/7thByWPvItpZXJN3msp1lKydKYM.jpg",
+   "https://image.tmdb.org/t/p/w1280/zzHFGJazeLXcOWWebiu5zFadHKX.jpg",
+   "https://image.tmdb.org/t/p/w1280/1ix063R9GzSsG0Z4r3qH0LoAgSD.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/edward-scissorhands/",
+  "rating": 7.718,
+  "roles": [
+   {
+    "name": "Johnny Depp",
+    "character": "Edward Scissorhands",
+    "photo": "https://image.tmdb.org/t/p/w185/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
+   },
+   {
+    "name": "Winona Ryder",
+    "character": "Kim",
+    "photo": "https://image.tmdb.org/t/p/w185/8RVrlgtua8b53wmK7oZAAkm0N5O.jpg"
+   },
+   {
+    "name": "Dianne Wiest",
+    "character": "Peg",
+    "photo": "https://image.tmdb.org/t/p/w185/p9mfzY68FtEbedOMNB5X4eBShhx.jpg"
+   },
+   {
+    "name": "Anthony Michael Hall",
+    "character": "Jim",
+    "photo": "https://image.tmdb.org/t/p/w185/nLthzoCuNxxd3KteIrnnMg1066G.jpg"
+   },
+   {
+    "name": "Kathy Baker",
+    "character": "Joyce",
+    "photo": "https://image.tmdb.org/t/p/w185/34zuI0qWTD5jdqmJRtPwaW70JcQ.jpg"
+   },
+   {
+    "name": "Robert Oliveri",
+    "character": "Kevin",
+    "photo": "https://image.tmdb.org/t/p/w185/nVQaZ3cBGPXYzPheCoYpCV2Vz7I.jpg"
+   },
+   {
+    "name": "Conchata Ferrell",
+    "character": "Helen",
+    "photo": "https://image.tmdb.org/t/p/w185/1CuSudlDbvrhFSpXPckzlMfzLiJ.jpg"
+   },
+   {
+    "name": "Caroline Aaron",
+    "character": "Marge",
+    "photo": "https://image.tmdb.org/t/p/w185/7nnic1Dao3XoScrwX7Ac39N2BC1.jpg"
+   },
+   {
+    "name": "Dick Anthony Williams",
+    "character": "Officer Allen",
+    "photo": "https://image.tmdb.org/t/p/w185/bmbeMlCaH2FIO7ahDsrOrOJIzMh.jpg"
+   },
+   {
+    "name": "O-Lan Jones",
+    "character": "Esmeralda",
+    "photo": "https://image.tmdb.org/t/p/w185/urRA3z6QFJdiKEXGsQlUy3yvoZH.jpg"
+   },
+   {
+    "name": "Vincent Price",
+    "character": "The Inventor",
+    "photo": "https://image.tmdb.org/t/p/w185/7JIv7U5kwveryP7hrPYgHlKea4d.jpg"
+   },
+   {
+    "name": "Alan Arkin",
+    "character": "Bill",
+    "photo": "https://image.tmdb.org/t/p/w185/p4UB1MjbsdHEZCKCiEcvppHTTvd.jpg"
+   },
+   {
+    "name": "Susan Blommaert",
+    "character": "Tinka",
+    "photo": "https://image.tmdb.org/t/p/w185/pAzu79y0zHGaPfZNsT6t2ywTfzs.jpg"
+   },
+   {
+    "name": "Linda Perri",
+    "character": "Cissy",
+    "photo": "https://image.tmdb.org/t/p/w185/6ywUuXoG7TtCNIU8DqI83G2kxvh.jpg"
+   },
+   {
+    "name": "John Davidson",
+    "character": "Host-TV",
+    "photo": "https://image.tmdb.org/t/p/w185/aKZ1uTIXgjhsUXxMNMyQ2ishVyO.jpg"
+   },
+   {
+    "name": "Biff Yeager",
+    "character": "George",
+    "photo": "https://image.tmdb.org/t/p/w185/z74HHf0EsD7Lv5g2LJZrAGDUWiE.jpg"
+   },
+   {
+    "name": "Marti Greenberg",
+    "character": "Suzanne",
+    "photo": "https://image.tmdb.org/t/p/w185/hgWraCkwtrdU4R0yBJTzl24mqvH.jpg"
+   },
+   {
+    "name": "Bryan Larkin",
+    "character": "Max",
+    "photo": null
+   },
+   {
+    "name": "John McMahon",
+    "character": "Denny",
+    "photo": null
+   },
+   {
+    "name": "Victoria Price",
+    "character": "TV Newswoman",
+    "photo": "https://image.tmdb.org/t/p/w185/l7gva2bgj3tWElQL2KUCvUAeLf6.jpg"
+   },
+   {
+    "name": "Stuart Lancaster",
+    "character": "Retired Man",
+    "photo": null
+   },
+   {
+    "name": "Gina Gallagher",
+    "character": "Granddaughter",
+    "photo": null
+   },
+   {
+    "name": "Aaron Lustig",
+    "character": "Psychologist",
+    "photo": "https://image.tmdb.org/t/p/w185/1MoV1alXiNWep56G597kiBm1gj7.jpg"
+   },
+   {
+    "name": "Alan Fudge",
+    "character": "Loan Officer",
+    "photo": "https://image.tmdb.org/t/p/w185/9oBfOFlcDMSy32NddmsRdKM3Rt9.jpg"
+   },
+   {
+    "name": "Steven Brill",
+    "character": "Dishwasher Man",
+    "photo": "https://image.tmdb.org/t/p/w185/bhWId1JKFtFECSJPCYo9DbXeOaS.jpg"
+   },
+   {
+    "name": "Peter Palmer",
+    "character": "Editor",
+    "photo": "https://image.tmdb.org/t/p/w185/oOvqrpYIqiVt3YhbCjmUWVcSFCD.jpg"
+   },
+   {
+    "name": "Marc Macaulay",
+    "character": "Reporter",
+    "photo": "https://image.tmdb.org/t/p/w185/89ms2YkIxl3LYOKojcKLTmmI8BB.jpg"
+   },
+   {
+    "name": "Carmen J. Alexander",
+    "character": "Reporter",
+    "photo": null
+   },
+   {
+    "name": "Brett Rice",
+    "character": "Reporter",
+    "photo": "https://image.tmdb.org/t/p/w185/4OTUfCVDOsCFQoQwiNE8deDFxKW.jpg"
+   },
+   {
+    "name": "Andrew B. Clark",
+    "character": "Beefy Man",
+    "photo": null
+   }
+  ],
+  "monologues": [
+   {
+    "text": "The years spent in isolation have not equipped him with the tools necessary to judge right from wrong. He's had no context. He's been completely without guidance. Furthermore, his work - the garden sculptures, hairstyles and so forth - indicate that he's a highly imaginative... uh... character. It seems clear that his awareness of what we call reality is radically underdeveloped.",
+    "speaker": "Psychologist"
+   },
+   {
+    "text": "Edward, I can't tell you how thrilled I am, I'm just as pleased as punch. This whole beauty parlor venture is gonna teach you volumes and nothing like running your own business. I've never done it myself, but from what I gather it's the greatest satisfaction a working man can have.",
+    "speaker": "Bill"
+   },
+   {
+    "text": "I don't know, not for sure. But I believe he is. You see, before he came down here, it never snowed. And afterwards, it did. If he weren't up there now... I don't think it would be snowing. Sometimes, you can still catch me dancing in it.",
+    "speaker": "Kim"
+   },
+   {
+    "text": "Are you alone? Do you live up here all by yourself? What happened to your face? No, I won't hurt you. But at the very least, let me give you a good astringent. And this will help to prevent infection. What's your name?",
+    "speaker": "Peg"
+   },
+   {
+    "text": "Why are you hiding back there? You don't have to hide from me - I'm Peg Boggs, your local Avon representative and I'm as harmless as cherry pie... Oh - I can see that I've disturbed you. I'll just be going now...",
+    "speaker": "Peg"
+   }
+  ],
+  "wikiquote": "Edward Scissorhands"
+ },
+ {
   "slug": "tmdb-559969",
   "tmdb": "559969",
   "title": "El Camino: A Breaking Bad Movie",
@@ -80270,6 +80491,221 @@ window.MOVIES = [
    },
    {
     "text": "I was transferred to the States about nine months ago, and we've yet to find a permanent caregiver for Trevor. The transition's been difficult, to say the least. The flight over was the first time he'd ever been on a plane and-- Well, let's just say, he's never really been one to relish being outside of his house, let alone 30,000 feet in the air, or here in another country.",
+    "speaker": null,
+    "source": "subtitles"
+   }
+  ],
+  "wikiquote": null
+ },
+ {
+  "slug": "tmdb-1457866",
+  "tmdb": "1457866",
+  "title": "The Further Mis-Adventures of Cliff Booth",
+  "year": 2026,
+  "directors": [
+   "David Fincher"
+  ],
+  "cast": [
+   "Brad Pitt",
+   "Elizabeth Debicki",
+   "Scott Caan",
+   "Yahya Abdul-Mateen II",
+   "Carla Gugino",
+   "Peter Weller",
+   "Matt Groove",
+   "JB Tadena",
+   "Corey Fogelmanis",
+   "Karren Karagulian",
+   "Timothy Olyphant",
+   "Nicholas Hammond",
+   "Peter Macon",
+   "Lauren Glazier",
+   "Ian Buchanan"
+  ],
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 143,
+  "tagline": "Penniless, pitiless... principled.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+   "https://image.tmdb.org/t/p/w1280/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
+   "https://image.tmdb.org/t/p/w1280/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+   "https://image.tmdb.org/t/p/w1280/7C5r61yp3OQT65QpAM2k41X1JKc.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/the-further-mis-adventures-of-cliff-booth/",
+  "rating": 7.4,
+  "roles": [
+   {
+    "name": "Brad Pitt",
+    "character": "Cliff Booth",
+    "photo": "https://image.tmdb.org/t/p/w185/aaqbRmiOMSs392Tpkfs3mSW4eKg.jpg"
+   },
+   {
+    "name": "Elizabeth Debicki",
+    "character": "Karen Crosby",
+    "photo": "https://image.tmdb.org/t/p/w185/rQfaJSFkOWDrANc1G6liK9O4wy3.jpg"
+   },
+   {
+    "name": "Scott Caan",
+    "character": "Charlie Peters",
+    "photo": "https://image.tmdb.org/t/p/w185/67V8YrMglGzvuTOZGpqygDhNK1z.jpg"
+   },
+   {
+    "name": "Yahya Abdul-Mateen II",
+    "character": "Hot Rod Harrison",
+    "photo": "https://image.tmdb.org/t/p/w185/aBDebGZs2pAucyaK4EhHVJGm0Xu.jpg"
+   },
+   {
+    "name": "Carla Gugino",
+    "character": "Toni Becka",
+    "photo": "https://image.tmdb.org/t/p/w185/xKPwDM7wIxi9RghhTJRDWgbkz25.jpg"
+   },
+   {
+    "name": "Peter Weller",
+    "character": "Gus Booth",
+    "photo": "https://image.tmdb.org/t/p/w185/ok3XJSPL1VFS2bYY2Y34V3qPbP6.jpg"
+   },
+   {
+    "name": "Matt Groove",
+    "character": "Eddie Verdusco",
+    "photo": "https://image.tmdb.org/t/p/w185/hXRrRlaGVJoTZJhc91EgqaejO7X.jpg"
+   },
+   {
+    "name": "JB Tadena",
+    "character": "Fernando Verdusco",
+    "photo": "https://image.tmdb.org/t/p/w185/s8lHuO8F75rWxI0RCS9wfb56mON.jpg"
+   },
+   {
+    "name": "Corey Fogelmanis",
+    "character": "Joey",
+    "photo": "https://image.tmdb.org/t/p/w185/rgguWL7TKDJbCz6e55gZltH3Vxf.jpg"
+   },
+   {
+    "name": "Karren Karagulian",
+    "character": "Chicken Hawk",
+    "photo": "https://image.tmdb.org/t/p/w185/rxyx8OFgShe0Kolptm5LpbsOUJj.jpg"
+   },
+   {
+    "name": "Timothy Olyphant",
+    "character": "Jim Stacy",
+    "photo": "https://image.tmdb.org/t/p/w185/ccQzw9I1BYBv0HHVJr4cvAWjtkI.jpg"
+   },
+   {
+    "name": "Nicholas Hammond",
+    "character": "Sam Wanamaker",
+    "photo": "https://image.tmdb.org/t/p/w185/H1OuDU9pbRxgdrfXtXPZvQX8KU.jpg"
+   },
+   {
+    "name": "Peter Macon",
+    "character": "Julius Caesar the 4th",
+    "photo": "https://image.tmdb.org/t/p/w185/jF4jzgtWB2NAJ6BfVTSDQOlOHLr.jpg"
+   },
+   {
+    "name": "Lauren Glazier",
+    "character": "Raquel",
+    "photo": "https://image.tmdb.org/t/p/w185/eGkiSkxzrJlg2eowMLIgFEV2oL5.jpg"
+   },
+   {
+    "name": "Ian Buchanan",
+    "character": "Teddy",
+    "photo": "https://image.tmdb.org/t/p/w185/dGsA1qgqa0CJTIbhZ4sKsF6BlO1.jpg"
+   },
+   {
+    "name": "Barry Livingston",
+    "character": "Assistant Director",
+    "photo": "https://image.tmdb.org/t/p/w185/3zcKDmYcOv18c4VxIoPqLuQbmen.jpg"
+   },
+   {
+    "name": "Emily Alyn Lind",
+    "character": "Club Girl",
+    "photo": "https://image.tmdb.org/t/p/w185/oyamam9VmA6KsBCNUPLK8BfseVH.jpg"
+   },
+   {
+    "name": "Jim Cummings",
+    "character": "Oliver Babcock",
+    "photo": "https://image.tmdb.org/t/p/w185/hN40vFQgOUWUOPtD5yiSIMRPqol.jpg"
+   },
+   {
+    "name": "Hannah Christine Shetler",
+    "character": "Janet",
+    "photo": "https://image.tmdb.org/t/p/w185/gbRIcvJWtqGqaGwQReCzPqTYAKq.jpg"
+   },
+   {
+    "name": "Kennady Schneider",
+    "character": "Performative Dancer #1",
+    "photo": null
+   },
+   {
+    "name": "Kamonie Davis",
+    "character": "Performative Dancer #2",
+    "photo": null
+   },
+   {
+    "name": "Monique Watson",
+    "character": "Gogo Dancer #1",
+    "photo": null
+   },
+   {
+    "name": "Nina Cid",
+    "character": "Gogo Dancer #2",
+    "photo": null
+   },
+   {
+    "name": "Camryn Bridges",
+    "character": "Gogo Danger #3",
+    "photo": "https://image.tmdb.org/t/p/w185/eBw030xDe72HcNDWtp1RXFAcZql.jpg"
+   },
+   {
+    "name": "Yindra Zayas",
+    "character": "Yvette",
+    "photo": "https://image.tmdb.org/t/p/w185/apSUCLQiVuRKi6FnoqBmlmF6uWn.jpg"
+   },
+   {
+    "name": "Eric Watson",
+    "character": "Assassin with Roses",
+    "photo": null
+   },
+   {
+    "name": "Dan Dargan Carter",
+    "character": "Chauffeur",
+    "photo": null
+   },
+   {
+    "name": "Terrence Julien",
+    "character": "Othello",
+    "photo": "https://image.tmdb.org/t/p/w185/dmM4wPEF6xikbQ5sk3odcfha9dI.jpg"
+   },
+   {
+    "name": "Jalil Jay Lynch",
+    "character": "NYPD Undercover #1",
+    "photo": null
+   },
+   {
+    "name": "Paul Carafotes",
+    "character": "NYPD Undercover #2",
+    "photo": "https://image.tmdb.org/t/p/w185/snbFp9cOcPENH9ky6VKy38To6fC.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Fuck them real good and fuck them real good real often. You know, you smiling, but that shit is harder than it sounds. You can't fuck them like you fucking your girlfriend. That's fucking for fun. This is work, nigga. For work, they fuck strangers for money. For work, you fuck them for money. And trust me, nigga, they harder to please. Which means you gonna have to fuck them when you don't wanna fuck them. And you have to fuck them good. The more bitches you got, the more fucking you're gonna have to do. Ain't no sleeping on this job. The spell will be broken. And when the spell is broken, shit. It ain't like, \"Okay, I'll go work at JCPenney.\" No, nigga. When the spell is broken… \"…that fucking bitch hates you and wants to see you dead.\" Maybe she try to steal your shit. Maybe she calls her father.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "I don't know how to thank you. I'll tell you how to thank me. Try to be a little more careful with these hustlers. You get in this jam again, you're on your own. Well, I've learned my lesson. Till the next time. Next time, don't call me. Go to a bathhouse, for Christ's sake. Maybe they don't look like young Speed Racer there, but seven times out of ten, they're gonna be less conniving than Astro Burger rough-trade boy and his scumbag sidekick, Chicken Hawk. And maybe don't take off the wedding ring. I can't get hard when I wear the ring. I feel guilty. Don't get hard, then. You're the catcher, not the pitcher. I should never have burdened you with that.",
+    "speaker": null,
+    "source": "subtitles"
+   },
+   {
+    "text": "Let me walk you out the door, Snot. White man ain't safe by hisself in this neighborhood. Y'all hang back, fellas. This chump is leaving. Let me give you a piece of friendly advice, Snot. You need to hightail it. I live here, Hawkins. Well, go to Frisco, go to Carmel, go to Castroville and eat yourself an artichoke. But you need to get your behind out of the City of Angels. Let me give you a piece of not-so-friendly advice. Stay the hell away from Loretta Brown, and you and your goons stay the hell out of the Carolina West. Now, now, I've simply been in conversation with Loretta to acquire her property. Nope, that's not true. You're trying to muscle her.",
     "speaker": null,
     "source": "subtitles"
    }
