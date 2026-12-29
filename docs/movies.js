@@ -79458,6 +79458,215 @@ window.MOVIES = [
   "wikiquote": null
  },
  {
+  "slug": "tmdb-1955",
+  "tmdb": "1955",
+  "title": "The Elephant Man",
+  "year": 1980,
+  "directors": [
+   "David Lynch"
+  ],
+  "cast": [
+   "Anthony Hopkins",
+   "John Hurt",
+   "Anne Bancroft",
+   "John Gielgud",
+   "Wendy Hiller",
+   "Freddie Jones",
+   "Michael Elphick",
+   "Hannah Gordon",
+   "Helen Ryan",
+   "John Standing",
+   "Dexter Fletcher",
+   "Lesley Dunlop",
+   "Phoebe Nicholls",
+   "Pat Gorman",
+   "Claire Davenport"
+  ],
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "countries": [
+   "USA",
+   "UK"
+  ],
+  "runtime": 124,
+  "tagline": "A true story of courage and human dignity.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/yiwSVKLj1iJlzY11g8mlFcMe7gY.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/yiwSVKLj1iJlzY11g8mlFcMe7gY.jpg",
+   "https://image.tmdb.org/t/p/w1280/hKpzq3U7X1C1lqnYh0WQwlPyxO5.jpg",
+   "https://image.tmdb.org/t/p/w1280/6huSptAsqYg3wbsi1jbMognSgmp.jpg",
+   "https://image.tmdb.org/t/p/w1280/5gIXSXJQt8HZELJnXTjnkG5GQrU.jpg",
+   "https://image.tmdb.org/t/p/w1280/uqxRkPyGmZm8w33ihjXCorP29LO.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/the-elephant-man/",
+  "rating": 8.056,
+  "roles": [
+   {
+    "name": "Anthony Hopkins",
+    "character": "Frederick Treves",
+    "photo": "https://image.tmdb.org/t/p/w185/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
+   },
+   {
+    "name": "John Hurt",
+    "character": "John Merrick",
+    "photo": "https://image.tmdb.org/t/p/w185/bjNSzt1d7uK3q5PbtFXUJrRt4qg.jpg"
+   },
+   {
+    "name": "Anne Bancroft",
+    "character": "Mrs Kendal",
+    "photo": "https://image.tmdb.org/t/p/w185/ydabiabIsMBe2HsNmx43gBpqzxx.jpg"
+   },
+   {
+    "name": "John Gielgud",
+    "character": "Carr Gomm",
+    "photo": "https://image.tmdb.org/t/p/w185/rSyG2ypOnMVOuGtDJMYt5VV1bMr.jpg"
+   },
+   {
+    "name": "Wendy Hiller",
+    "character": "Mothershead",
+    "photo": "https://image.tmdb.org/t/p/w185/psF8n2DRp0UCsmUBnRKwu6YmMoA.jpg"
+   },
+   {
+    "name": "Freddie Jones",
+    "character": "Bytes",
+    "photo": "https://image.tmdb.org/t/p/w185/mWozC9kZFNhxoRSCBvmykROmMGB.jpg"
+   },
+   {
+    "name": "Michael Elphick",
+    "character": "Night Porter",
+    "photo": "https://image.tmdb.org/t/p/w185/otQhbUmgPUKc5u2HYPjtVALuy89.jpg"
+   },
+   {
+    "name": "Hannah Gordon",
+    "character": "Mrs Treves",
+    "photo": "https://image.tmdb.org/t/p/w185/sGVO0uSINiYb0RkYHazF1nJIzgf.jpg"
+   },
+   {
+    "name": "Helen Ryan",
+    "character": "Princess Alex",
+    "photo": "https://image.tmdb.org/t/p/w185/ad2e0mxVGaCfiIITqMcejtRlzwe.jpg"
+   },
+   {
+    "name": "John Standing",
+    "character": "Fox",
+    "photo": "https://image.tmdb.org/t/p/w185/hQpTeZDljWR2F9n1PcL7sXilwCE.jpg"
+   },
+   {
+    "name": "Dexter Fletcher",
+    "character": "Bytes' Boy",
+    "photo": "https://image.tmdb.org/t/p/w185/gCmb47jus3aKjylqAIi3yEZA9jd.jpg"
+   },
+   {
+    "name": "Lesley Dunlop",
+    "character": "Nora",
+    "photo": "https://image.tmdb.org/t/p/w185/7X82PruKzTrgge15UKOiFagqYyp.jpg"
+   },
+   {
+    "name": "Phoebe Nicholls",
+    "character": "Merrick's Mother",
+    "photo": "https://image.tmdb.org/t/p/w185/d8kT2SmUGPwYJBVapftuX2EQHRr.jpg"
+   },
+   {
+    "name": "Pat Gorman",
+    "character": "Fairground Bobby",
+    "photo": null
+   },
+   {
+    "name": "Claire Davenport",
+    "character": "Fat Lady",
+    "photo": null
+   },
+   {
+    "name": "Orla Pederson",
+    "character": "Skeleton Man",
+    "photo": null
+   },
+   {
+    "name": "Patsy Smart",
+    "character": "Distraught Woman",
+    "photo": null
+   },
+   {
+    "name": "Frederick Treves",
+    "character": "Alderman",
+    "photo": "https://image.tmdb.org/t/p/w185/jXRjkpr4rcY1FF5tB7FEHaiHmHa.jpg"
+   },
+   {
+    "name": "Stromboli",
+    "character": "Fire Eater",
+    "photo": null
+   },
+   {
+    "name": "Richard Hunter",
+    "character": "Hodges",
+    "photo": null
+   },
+   {
+    "name": "James Cormack",
+    "character": "Pierce",
+    "photo": null
+   },
+   {
+    "name": "Robert Lewis Bush",
+    "character": "Messenger",
+    "photo": "https://image.tmdb.org/t/p/w185/30VNSupVYIyTBEusLjLBw0415H1.jpg"
+   },
+   {
+    "name": "Roy Evans",
+    "character": "Cabman",
+    "photo": null
+   },
+   {
+    "name": "Joan Rhodes",
+    "character": "Cook",
+    "photo": null
+   },
+   {
+    "name": "Nula Conwell",
+    "character": "Nurse Kathleen",
+    "photo": "https://image.tmdb.org/t/p/w185/oXrXYmiSRNk36Bj5s45bYiu3BJL.jpg"
+   },
+   {
+    "name": "Tony London",
+    "character": "Young Porter",
+    "photo": null
+   },
+   {
+    "name": "Alfie Curtis",
+    "character": "Milkman",
+    "photo": "https://image.tmdb.org/t/p/w185/omAYPXQAaBz2KhiaZXdh4CW3UTY.jpg"
+   },
+   {
+    "name": "Bernadette Milnes",
+    "character": "1st Fighting Woman",
+    "photo": null
+   },
+   {
+    "name": "Brenda Kempner",
+    "character": "2nd Fighting Woman",
+    "photo": null
+   },
+   {
+    "name": "Carol Harrison",
+    "character": "Tart",
+    "photo": "https://image.tmdb.org/t/p/w185/AoHhPGlnXOCmmz0U6BOES1J2bIh.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Life!... is full of surprises. Consider the fate of this creature's poor mother, struck down in the fourth month of her maternal condition by an elephant, a wild elephant. Struck down!... on an uncharted African isle. The result is plain to see... Ladies and gentlemen... The terrible... Elephant... Man!",
+    "speaker": "Bytes"
+   },
+   {
+    "text": "I bathed him, I fed him, and I cleaned up after him, didn't I? And I see that my nurses do the same. And if loving kindness can be called care and practical concern, then I did show him loving kindness, and I am not ashamed to admit it!",
+    "speaker": "Mrs. Mothershead"
+   }
+  ],
+  "wikiquote": "The Elephant Man (film)"
+ },
+ {
   "slug": "tmdb-1891",
   "tmdb": "1891",
   "title": "The Empire Strikes Back",
@@ -85172,6 +85381,220 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "The Lion King 1½"
+ },
+ {
+  "slug": "tmdb-1847",
+  "tmdb": "1847",
+  "title": "The Long Goodbye",
+  "year": 1973,
+  "directors": [
+   "Robert Altman"
+  ],
+  "cast": [
+   "Elliott Gould",
+   "Nina van Pallandt",
+   "Sterling Hayden",
+   "Mark Rydell",
+   "Henry Gibson",
+   "David Arkin",
+   "Jim Bouton",
+   "Warren Berlinger",
+   "Jo Ann Brody",
+   "Stephen Coit",
+   "Jack Knight",
+   "Pepe Callahan",
+   "Vincent Palmieri",
+   "Pancho Córdova",
+   "Enrique Lucero"
+  ],
+  "genres": [
+   "Mystery",
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "countries": [
+   "USA"
+  ],
+  "runtime": 112,
+  "tagline": "Nothing says goodbye like a bullet…",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/eXCKkX8LVo1vRK4GhVoo0bA8jHM.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/eXCKkX8LVo1vRK4GhVoo0bA8jHM.jpg",
+   "https://image.tmdb.org/t/p/w1280/g3KOnOycUThwV4PRjtiAK0CuzID.jpg",
+   "https://image.tmdb.org/t/p/w1280/fMsvyKj7BrcK5ko4r9x6EuTC21M.jpg",
+   "https://image.tmdb.org/t/p/w1280/Tdi0AAak5vTx4VsHjbwTkELnGr.jpg",
+   "https://image.tmdb.org/t/p/w1280/9rm4TX4m6RHa5DbXDuRlVoawFU9.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/the-long-goodbye/",
+  "rating": 7.445,
+  "roles": [
+   {
+    "name": "Elliott Gould",
+    "character": "Philip Marlowe",
+    "photo": "https://image.tmdb.org/t/p/w185/vqjRBbuqXOvalAx5JZEaWx6kQOw.jpg"
+   },
+   {
+    "name": "Nina van Pallandt",
+    "character": "Eileen Wade",
+    "photo": "https://image.tmdb.org/t/p/w185/8eUeOcWHczbpFGYyYtYTgZC7WES.jpg"
+   },
+   {
+    "name": "Sterling Hayden",
+    "character": "Roger Wade",
+    "photo": "https://image.tmdb.org/t/p/w185/dCTe6BsGSp9QTcva2Pz4wbxxYMY.jpg"
+   },
+   {
+    "name": "Mark Rydell",
+    "character": "Marty Augustine",
+    "photo": "https://image.tmdb.org/t/p/w185/jnv40T7RTervb0jHzkh9bJFtQvH.jpg"
+   },
+   {
+    "name": "Henry Gibson",
+    "character": "Dr. Verringer",
+    "photo": "https://image.tmdb.org/t/p/w185/xY6Pdj051Hg0Uw7uP1Zddk8lecD.jpg"
+   },
+   {
+    "name": "David Arkin",
+    "character": "Harry",
+    "photo": "https://image.tmdb.org/t/p/w185/mz1AcRQkarakA3OdOeYVgnqVsh5.jpg"
+   },
+   {
+    "name": "Jim Bouton",
+    "character": "Terry Lennox",
+    "photo": "https://image.tmdb.org/t/p/w185/xruij3VWMMpCX5X9HrAzmuV3Mzq.jpg"
+   },
+   {
+    "name": "Warren Berlinger",
+    "character": "Morgan",
+    "photo": "https://image.tmdb.org/t/p/w185/cyQbiCXyWsHNSQa2OLRjgBpn4Ip.jpg"
+   },
+   {
+    "name": "Jo Ann Brody",
+    "character": "Jo Ann Eggenweiler",
+    "photo": null
+   },
+   {
+    "name": "Stephen Coit",
+    "character": "Detective Farmer",
+    "photo": null
+   },
+   {
+    "name": "Jack Knight",
+    "character": "Mabel",
+    "photo": "https://image.tmdb.org/t/p/w185/8FPcLAlqmBDyfwUDcJvF1Fw7Jxy.jpg"
+   },
+   {
+    "name": "Pepe Callahan",
+    "character": "Pepe",
+    "photo": null
+   },
+   {
+    "name": "Vincent Palmieri",
+    "character": "Vince",
+    "photo": null
+   },
+   {
+    "name": "Pancho Córdova",
+    "character": "Doctor",
+    "photo": "https://image.tmdb.org/t/p/w185/3aqUNccGsDMMt1tkwdueXl5hIUY.jpg"
+   },
+   {
+    "name": "Enrique Lucero",
+    "character": "Jeffe",
+    "photo": "https://image.tmdb.org/t/p/w185/73ptY5OLhr1xHZZn2pWrt0KI2qd.jpg"
+   },
+   {
+    "name": "Rutanya Alda",
+    "character": "Rutanya Sweet",
+    "photo": "https://image.tmdb.org/t/p/w185/qSNz7ZRKkHCdwyShapgm8aqibx.jpg"
+   },
+   {
+    "name": "Tammy Shaw",
+    "character": "Dancer",
+    "photo": null
+   },
+   {
+    "name": "Jack Riley",
+    "character": "Riley",
+    "photo": "https://image.tmdb.org/t/p/w185/wxkTQp3bl50tRTD3KGDL3dqH3Y3.jpg"
+   },
+   {
+    "name": "Ken Sansom",
+    "character": "Colony Guard",
+    "photo": "https://image.tmdb.org/t/p/w185/2pvv1gFv5V0IlLY6rBz0Y4YLMyc.jpg"
+   },
+   {
+    "name": "Jerry Jones",
+    "character": "Detective Green",
+    "photo": "https://image.tmdb.org/t/p/w185/onzQuSYe0iUofjhH9Sf6kl5Zfp6.jpg"
+   },
+   {
+    "name": "John Davies",
+    "character": "Det. Dayton",
+    "photo": null
+   },
+   {
+    "name": "Rodney Moss",
+    "character": "Supermarket Clerk",
+    "photo": null
+   },
+   {
+    "name": "Sybil Scotford",
+    "character": "Real Estate Lady",
+    "photo": null
+   },
+   {
+    "name": "Herb Kerns",
+    "character": "Herbie",
+    "photo": null
+   },
+   {
+    "name": "Robert Altman",
+    "character": "Ambulance Driver  (uncredited)",
+    "photo": "https://image.tmdb.org/t/p/w185/wB1R6patGi35oaxKU5PWEGJlIZg.jpg"
+   },
+   {
+    "name": "David Carradine",
+    "character": "Dave aka Socrates  (uncredited)",
+    "photo": "https://image.tmdb.org/t/p/w185/1X2GlkMKS9FIG1kGou7o6LRqAjz.jpg"
+   },
+   {
+    "name": "Carl Gottlieb",
+    "character": "Wade Party Guest  (uncredited)",
+    "photo": "https://image.tmdb.org/t/p/w185/tXsKWTANoQLwLyXTUteuDcDIc8b.jpg"
+   },
+   {
+    "name": "George Wyner",
+    "character": "Cop at Beach  (uncredited)",
+    "photo": "https://image.tmdb.org/t/p/w185/2c5axrzorErAwJ6Qts8o79r9Z6r.jpg"
+   },
+   {
+    "name": "Leslie McRay",
+    "character": "Lucille  (uncredited)",
+    "photo": "https://image.tmdb.org/t/p/w185/a7citEFvp2i6cKV0EfgDPTuL07j.jpg"
+   },
+   {
+    "name": "Arnold Schwarzenegger",
+    "character": "Hood in Augustine's Office (uncredited)",
+    "photo": "https://image.tmdb.org/t/p/w185/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Look at that face. Is that a face for a magazine cover? The profile. You're beautiful, and I love you. I sleep with a lot of women; I make love to you. The single most important person in my life, next to my family. Is that right, Pepe? Huh? Get her out of here! Now, that's someone I love! And you I don't even like! You got an assignment, cheapie: find my money!",
+    "speaker": "Marty Augustine"
+   },
+   {
+    "text": "You know, this son of a bitch - let me tell you one thing about this bastard. He is the epitome of what's wrong - with this world - he really is actually, 'cause he pretends to cure people. Can you cure people?",
+    "speaker": "Roger Wade"
+   },
+   {
+    "text": "Let me tell you something else. It's a minor crime, to kill your wife. The major crime is that he stole my money. Your friend stole my money, and the penalty for that is capital punishment.",
+    "speaker": "Marty Augustine"
+   }
+  ],
+  "wikiquote": "The Long Goodbye (film)"
  },
  {
   "slug": "tmdb-604079",
@@ -98733,6 +99156,206 @@ window.MOVIES = [
    }
   ],
   "wikiquote": "Training Day"
+ },
+ {
+  "slug": "tmdb-627",
+  "tmdb": "627",
+  "title": "Trainspotting",
+  "year": 1996,
+  "directors": [
+   "Danny Boyle"
+  ],
+  "cast": [
+   "Ewan McGregor",
+   "Ewen Bremner",
+   "Jonny Lee Miller",
+   "Kevin McKidd",
+   "Robert Carlyle",
+   "Kelly Macdonald",
+   "Peter Mullan",
+   "James Cosmo",
+   "Eileen Nicholas",
+   "Susan Vidler",
+   "Pauline Lynch",
+   "Shirley Henderson",
+   "Stuart McQuarrie",
+   "Irvine Welsh",
+   "Dale Winton"
+  ],
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "countries": [
+   "UK"
+  ],
+  "runtime": 94,
+  "tagline": "Choose life.",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/Aw0z8bUhGljT0ots6udf1MTLEMi.jpg",
+  "stills": [
+   "https://image.tmdb.org/t/p/w1280/Aw0z8bUhGljT0ots6udf1MTLEMi.jpg",
+   "https://image.tmdb.org/t/p/w1280/wUc83y8kXNdRK66o0HU5X8eBri4.jpg",
+   "https://image.tmdb.org/t/p/w1280/dkfBKDUIWP1peEszdqK10MkMZCP.jpg",
+   "https://image.tmdb.org/t/p/w1280/e9GbzPawXDFvLwSseCXpHkbCyAP.jpg",
+   "https://image.tmdb.org/t/p/w1280/xbk4yCvG9k6Z5gfPqcNM5DG6x3d.jpg"
+  ],
+  "lb": "https://letterboxd.com/gottfriedl/film/trainspotting/",
+  "rating": 7.957,
+  "roles": [
+   {
+    "name": "Ewan McGregor",
+    "character": "Renton",
+    "photo": "https://image.tmdb.org/t/p/w185/q2UDxfwWnmXTB7khOUF3J9puBVP.jpg"
+   },
+   {
+    "name": "Ewen Bremner",
+    "character": "Spud",
+    "photo": "https://image.tmdb.org/t/p/w185/7ZayRqxxy5JsQpiUPA0iVeRHny6.jpg"
+   },
+   {
+    "name": "Jonny Lee Miller",
+    "character": "Sick Boy",
+    "photo": "https://image.tmdb.org/t/p/w185/otCQdDtnrMvZ5tPC62zLx0SaXeR.jpg"
+   },
+   {
+    "name": "Kevin McKidd",
+    "character": "Tommy",
+    "photo": "https://image.tmdb.org/t/p/w185/KtmEKOSehmQ35JfGjEjpqlypbP.jpg"
+   },
+   {
+    "name": "Robert Carlyle",
+    "character": "Begbie",
+    "photo": "https://image.tmdb.org/t/p/w185/dLNeFPfJACiCiUz3oEdAjeKIwvZ.jpg"
+   },
+   {
+    "name": "Kelly Macdonald",
+    "character": "Diane",
+    "photo": "https://image.tmdb.org/t/p/w185/k0yVocTnTMWlNdaeOO7YRViCdhO.jpg"
+   },
+   {
+    "name": "Peter Mullan",
+    "character": "Swanney",
+    "photo": "https://image.tmdb.org/t/p/w185/dvu5PWJK6Vv4xnYyMzdMvH73Laj.jpg"
+   },
+   {
+    "name": "James Cosmo",
+    "character": "Renton's Father",
+    "photo": "https://image.tmdb.org/t/p/w185/4QZnZ3wyGALVuwZ70HdXZk4O14W.jpg"
+   },
+   {
+    "name": "Eileen Nicholas",
+    "character": "Renton's Mother",
+    "photo": "https://image.tmdb.org/t/p/w185/icQ5zOv7kcCoV1jn6DBDQSN0oPP.jpg"
+   },
+   {
+    "name": "Susan Vidler",
+    "character": "Allison",
+    "photo": "https://image.tmdb.org/t/p/w185/AhTD7RyJu7rA2pN0h5gMl7xp5CK.jpg"
+   },
+   {
+    "name": "Pauline Lynch",
+    "character": "Lizzy",
+    "photo": "https://image.tmdb.org/t/p/w185/odGBNBtLPSdaVpbTaouPrMCi3iJ.jpg"
+   },
+   {
+    "name": "Shirley Henderson",
+    "character": "Gail",
+    "photo": "https://image.tmdb.org/t/p/w185/ufyhBJUrG3h4BrLNN8gMuYGhJd6.jpg"
+   },
+   {
+    "name": "Stuart McQuarrie",
+    "character": "Gavin",
+    "photo": "https://image.tmdb.org/t/p/w185/uK7JmNrNrHUvueKyIvNrN1SlHKO.jpg"
+   },
+   {
+    "name": "Irvine Welsh",
+    "character": "Mikey Forrester",
+    "photo": "https://image.tmdb.org/t/p/w185/gD0sVr8SrqK6xhIzpP2Kckca0oS.jpg"
+   },
+   {
+    "name": "Dale Winton",
+    "character": "Game Show Host",
+    "photo": "https://image.tmdb.org/t/p/w185/tE57M71ZTzu5vwi0d5j1pSJ6Gm9.jpg"
+   },
+   {
+    "name": "Keith Allen",
+    "character": "Dealer",
+    "photo": "https://image.tmdb.org/t/p/w185/1azvWtgKZ9u8oadJdsykij62X1z.jpg"
+   },
+   {
+    "name": "Kevin Allen",
+    "character": "Andreas",
+    "photo": "https://image.tmdb.org/t/p/w185/busner5mygmmpKaFiw2fuIMlZ6g.jpg"
+   },
+   {
+    "name": "Annie Louise Ross",
+    "character": "Gail's Mother",
+    "photo": "https://image.tmdb.org/t/p/w185/evAd1W9iFZDR2f9XQgzGyLntmaX.jpg"
+   },
+   {
+    "name": "Billy Riddoch",
+    "character": "Gail's Father",
+    "photo": "https://image.tmdb.org/t/p/w185/qem8bd8iEJEgYRsUtSJGuQ6W1K3.jpg"
+   },
+   {
+    "name": "Fiona Bell",
+    "character": "Diane's Mother",
+    "photo": "https://image.tmdb.org/t/p/w185/cuybiYzQ5GBQSBG7HgToCLUdwQf.jpg"
+   },
+   {
+    "name": "Vincent Friell",
+    "character": "Diane's Father",
+    "photo": "https://image.tmdb.org/t/p/w185/n8vHpcCIoSVyPbw1zodpwd4wApj.jpg"
+   },
+   {
+    "name": "Hugh Ross",
+    "character": "Man",
+    "photo": "https://image.tmdb.org/t/p/w185/496ibxHVihO7l9RqwiacAwPZeqC.jpg"
+   },
+   {
+    "name": "Victor Eadie",
+    "character": "Man",
+    "photo": "https://image.tmdb.org/t/p/w185/4I5Z2ncqiVdPdtmrZphCpqKbo9u.jpg"
+   },
+   {
+    "name": "Kate Donnelly",
+    "character": "Woman",
+    "photo": "https://image.tmdb.org/t/p/w185/9f7FTHenLdEAZf29Onci4u0lLA3.jpg"
+   },
+   {
+    "name": "Finlay Welsh",
+    "character": "Sheriff",
+    "photo": "https://image.tmdb.org/t/p/w185/t9nx1vyBq5ZiL32QCNsTWm2MXBV.jpg"
+   },
+   {
+    "name": "Eddie Nestor",
+    "character": "Estate Agent",
+    "photo": "https://image.tmdb.org/t/p/w185/o0MmDQpO2TUvODt7R0ttixpAXpI.jpg"
+   }
+  ],
+  "monologues": [
+   {
+    "text": "Now, I've justified this to myself in all sorts of ways. It wasn't a big deal, just a minor betrayal. Or we'd outgrown each other, you know, that sort of thing. But let's face it, I ripped them off - my so-called mates. But Begbie, I couldn't give a shite about him. And Sick Boy; well, he'd have done the same to me, if he'd only thought of it first. And Spud; well...okay, I felt sorry for Spud - he never hurt anybody. So why did I do it? I could offer a million answers - all false. The truth is that I'm a bad person. But, that's gonna change - I'm going to change. This is the last of that sort of thing. Now I'm cleaning up and I'm moving on, going straight and choosing life. I'm looking forward to it already. I'm gonna be just like you. The job, the family, the fucking big television, the washing machine, the car, the compact disc and electric tin opener, good health, low cholesterol, dental insurance, mortgage, starter home, leisure wear, luggage, three piece suite, DIY, game shows, junk food, children, walks in the park, nine to five, good at golf, washing the car, choice of sweaters, family Christmas, indexed pension, tax exemption, clearing gutters, getting by, looking ahead, the day you die.",
+    "speaker": "Renton"
+   },
+   {
+    "text": "Picture the scene. The other fucking week there, down the fucking Volley with Tommy, playing pool. I'm playing like Paul fucking Newman by the way. Giving the boy here the tanning of a lifetime. So it comes to the end, to the last shot, the deciding ball of the whole tournament. I'm on the black and he's sitting in the corner looking all fucking biscuit-arsed. When this hard cunt comes in, obviously fucking fancied himself, like, starts staring at me. Looking at me, like right fucking at me, as if to say, \"Come ahead, square go.\" You ken me. I'm not the type of cunt that goes looking for fucking bother, like, but at the end of the day I'm the cunt with a pool cue, and he can get the fat end in his puss any time he fucking wanted like. So I squares up, casual like. What does the hard cunt do? Or the so-called hard cunt? Shites it. Puts down his drink, turns, and gets the fuck out of there. And after that, well, the game was mine.",
+    "speaker": "Begbie"
+   },
+   {
+    "text": "Choose life. Choose a job. Choose a career. Choose a family. Choose a fucking big television. Choose washing machines, cars, compact disc players, and electrical tin openers. Choose good health, low cholesterol and dental insurance. Choose fixed-interest mortgage repayments. Choose a starter home. Choose your friends. Choose leisure wear and matching luggage. Choose a three piece suite on hire purchase in a range of fucking fabrics. Choose DIY and wondering who the fuck you are on a Sunday morning. Choose sitting on that couch watching mind-numbing spirit-crushing game shows, stuffing fucking junk food into your mouth. Choose rotting away at the end of it all, pissing your last in a miserable home, nothing more than an embarrassment to the selfish, fucked-up brats you have spawned to replace yourselves. Choose your future. Choose life... But why would I want to do a thing like that? I chose not to choose life. I chose something else. And the reasons? There are no reasons. Who needs reasons when you've got heroin?",
+    "speaker": "Renton"
+   },
+   {
+    "text": "People think it's all about misery and desperation and death and all that shite, which is not to be ignored. But what they forget is the pleasure of it. Otherwise we wouldn't do it. After all, we're not fucking stupid. At least, we're not that fucking stupid. Take the best orgasm you ever had, multiply it by a thousand, and you're still nowhere near it. When you're on junk, you have only one worry: scoring. When you're off it, you are suddenly obliged to worry about all sorts of other shite. Got no money: can't get pissed. Got money: drinking too much. Can't get a bird: no chance of a ride. Got a bird: too much hassle. You have to worry about bills, about food, about some football team that never fucking wins, about human relationships, and all the things that really don't matter when you've got a sincere and truthful junk habit.",
+    "speaker": "Renton"
+   },
+   {
+    "text": "Relinquishing junk, stage one: preparation. For this you will need: one room which you will not leave. Soothing music. Tomato soup, ten tins of. Mushroom soup, eight tins of, for consumption cold. Ice cream, vanilla, large tub of. Magnesia, milk of, one bottle. Paracetamol. Mouthwash. Vitamins. Mineral water. Lucozade. Pornography. One mattress, one bucket for urine, one for feces, and one for vomitus. One television, and one bottle of Valium, which I've already procured from my mother who is, in her own domestic and socially acceptable way, also a drug addict. And now I'm ready. All I need is one final hit to soothe the pain while Valium takes effect.",
+    "speaker": "Renton"
+   }
+  ],
+  "wikiquote": "Trainspotting (film)"
  },
  {
   "slug": "tmdb-206563",
